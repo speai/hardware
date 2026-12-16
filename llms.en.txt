@@ -2,7 +2,7 @@
 
 > A fact directory organised by category, with an official source on every entry. Built for quick lookups.
 
-72 entries.
+74 entries.
 
 - [Directory](https://hardware.specul.com/index.html)
 - [How to use](https://hardware.specul.com/about.html)
@@ -79,3 +79,5 @@
 - [NVIDIA Vera Rubin NVL72 (rack)](https://hardware.specul.com/nvidia-vera-rubin-nvl72.html) — Answers what a Rubin-generation rack delivers in compute, HBM and availability. 
 - [Axelera Titania](https://hardware.specul.com/axelera-titania.html) — Answers whether datacenter MoE and long-context inference can avoid a liquid-coo
 - [MemryX MX3+](https://hardware.specul.com/memryx-mx3-plus.html) — Answers how much larger MX3+ is than MX3 and when it arrives. The vendor gives r
+- [Weiyun 1000Pro](https://hardware.specul.com/weiyun-1000pro.html) — Answers whether a 2U box can run an 800B-class model locally. Official figures: 
+- [Weiyun 1000Ultra](https://hardware.specul.com/weiyun-1000ultra.html) — Answers whether a 3.2T-class model can run fully parameter-resident on one machi

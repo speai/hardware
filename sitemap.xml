@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hardware.specul.com/</loc></url>
+  <url><loc>https://hardware.specul.com/index.html</loc></url>
   <url><loc>https://hardware.specul.com/about.html</loc></url>
   <url><loc>https://hardware.specul.com/path.html</loc></url>
   <url><loc>https://hardware.specul.com/amd-instinct-mi210.html</loc></url>
@@ -75,45 +75,8 @@
   <url><loc>https://hardware.specul.com/nvidia-vera-rubin-nvl72.html</loc></url>
   <url><loc>https://hardware.specul.com/axelera-titania.html</loc></url>
   <url><loc>https://hardware.specul.com/memryx-mx3-plus.html</loc></url>
-  <url><loc>https://hardware.specul.com/2026.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/aliyun.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/aws.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/azure.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/baseten.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/china.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/coreweave.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/crusoe.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/fireworks.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/fluidstack.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/gcp.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/general.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/gpu-specialist.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/guides/billing-modes.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/guides/compare-gpu-price.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/guides/compliance-residency.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/guides/storage-egress.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/huawei-cloud.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/lambda.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/modal.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/nebius.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/nscale.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/oracle.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/paperspace.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/prime-intellect.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/replicate.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/runpod.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/serverless.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/sesterce.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/tencent-cloud.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/tensorwave.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/together.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/vast-ai.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/volcengine.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/cloud/voltage-park.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/tco.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/use-cases.html</loc><lastmod>2026-11-25</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/en/2026.html</loc></url>
+  <url><loc>https://hardware.specul.com/weiyun-1000pro.html</loc></url>
+  <url><loc>https://hardware.specul.com/weiyun-1000ultra.html</loc></url>
   <url><loc>https://hardware.specul.com/en/about.html</loc></url>
   <url><loc>https://hardware.specul.com/en/amd-helios.html</loc></url>
   <url><loc>https://hardware.specul.com/en/amd-instinct-mi210.html</loc></url>
@@ -147,6 +110,7 @@
   <url><loc>https://hardware.specul.com/en/google-tpu7x.html</loc></url>
   <url><loc>https://hardware.specul.com/en/groq-lpu.html</loc></url>
   <url><loc>https://hardware.specul.com/en/hailo-8.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/</loc></url>
   <url><loc>https://hardware.specul.com/en/intel-gaudi3.html</loc></url>
   <url><loc>https://hardware.specul.com/en/intel-gpu-d270.html</loc></url>
   <url><loc>https://hardware.specul.com/en/memryx-mx3-plus.html</loc></url>
@@ -190,44 +154,6 @@
   <url><loc>https://hardware.specul.com/en/unitree-g1.html</loc></url>
   <url><loc>https://hardware.specul.com/en/unitree-go2.html</loc></url>
   <url><loc>https://hardware.specul.com/en/use-cases.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/aliyun.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/aws.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/azure.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/baseten.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/china.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/coreweave.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/crusoe.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/fireworks.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/fluidstack.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/gcp.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/general.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/gpu-specialist.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/guides/billing-modes.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/guides/compare-gpu-price.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/guides/compliance-residency.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/guides/storage-egress.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/huawei-cloud.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/lambda.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/modal.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/nebius.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/nscale.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/oracle.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/paperspace.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/prime-intellect.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/replicate.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/runpod.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/serverless.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/sesterce.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/tencent-cloud.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/tensorwave.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/together.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/vast-ai.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/volcengine.html</loc></url>
-  <url><loc>https://hardware.specul.com/en/cloud/voltage-park.html</loc></url>
-  <url><loc>https://hardware.specul.com/weiyun-1000pro.html</loc></url>
-  <url><loc>https://hardware.specul.com/weiyun-1000ultra.html</loc></url>
   <url><loc>https://hardware.specul.com/en/weiyun-1000pro.html</loc></url>
   <url><loc>https://hardware.specul.com/en/weiyun-1000ultra.html</loc></url>
 </urlset>
