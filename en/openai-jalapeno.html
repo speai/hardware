@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>OpenAI Jalapeño (first in-house inference chip) | Compute</title>
@@ -17,7 +16,8 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<script src="/brand.js?v=56ca1930681b"></script>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <link href="/hardware.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"OpenAI Jalapeño (first in-house inference chip) | Compute","description":"No public price · No public unit price on the official page; these usually sell as systems, cloud instances or on request, so dealer quotes are not…","url":"https://hardware.specul.com/en/openai-jalapeno.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
@@ -33,14 +33,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
 <span class="brand-name" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -58,24 +58,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/openai-jalapeno.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/openai-jalapeno.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -101,21 +101,21 @@
 <h1>OpenAI Jalapeño (first in-house inference chip)</h1>
 <p class="fx-price-note">No public price · No public unit price on the official page; these usually sell as systems, cloud instances or on request, so dealer quotes are not presented as official.</p>
 <p class="fx-entry-lead">Answers whether OpenAI has its own silicon and how far it has gone. Jalapeño is OpenAI's first Intelligence Processor, designed for LLM inference: OpenAI designs it, Broadcom handles silicon implementation and networking, and Celestica builds boards and racks. Engineering samples already run GPT-5.3-Codex-Spark in the lab at production target frequency and power; design-to-tape-out took nine months; initial deployment is planned for the end of 2026, expanding over following years.<br/>It does not claim: OpenAI has not published HBM capacity, compute, power, process node or unit price; "substantially better performance per watt than today's state of the art" is OpenAI's early-test claim and the detailed technical report is still to come; end-2026 is an initial deployment plan, not volume production; Jalapeño is not sold or rented externally and first serves OpenAI's own models and products.</p>
-<section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>定位 / role</dt><dd>LLM 推理</dd></div><div><dt>设计 / design</dt><dd>OpenAI</dd></div><div><dt>硅实现与网络 / silicon &amp; network</dt><dd>Broadcom（含 Tomahawk 网络芯片）</dd></div><div><dt>板卡与机架 / boards &amp; racks</dt><dd>Celestica</dd></div><div><dt>进度 / progress</dt><dd>工程样片以量产目标频率/功耗运行 GPT-5.3-Codex-Spark</dd></div><div><dt>开发周期 / cycle</dt><dd>设计到流片 9 个月</dd></div><div><dt>部署 / deployment</dt><dd>2026 年底初步部署，后续扩至吉瓦级</dd></div><div><dt>公开规格 / public specs</dt><dd>官方未披露 HBM / 算力 / 功耗 / 制程</dd></div><div><dt>状态 / status</dt><dd>2026-06-24 发布</dd></div></dl></section>
+<section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>Role</dt><dd>LLM Inference</dd></div><div><dt>Design</dt><dd>OpenAI</dd></div><div><dt>Silicon implementation and network</dt><dd>Broadcom (including Tomahawk network chips)</dd></div><div><dt>Boards &amp; Racks</dt><dd>Celestica</dd></div><div><dt>Progress</dt><dd>Engineering sample runs GPT-5.3-Codex-Spark at production-target frequency/power.</dd></div><div><dt>Development cycle / cycle</dt><dd>Design to tape-out takes 9 months</dd></div><div><dt>Deployment</dt><dd>Initial deployment by the end of 2026, later expanding to the gigawatt level</dd></div><div><dt>Public specs / public specs</dt><dd>Officially not revealing HBM / compute / power / process</dd></div><div><dt>Status</dt><dd>Release on 2026-06-24</dd></div></dl></section>
 <section class="fx-entry-sec"><h2>What the source says</h2><figure class="fx-evidence">
-<blockquote>OpenAI 與 Broadcom（NASDAQ: AVGO）今日發佈 Jalapeño，這是 OpenAI 首款 Intelligence Processor（智能處理器）：一款按 OpenAI 對 LLM 推理未來願景而設計的加速器。</blockquote>
+<blockquote>OpenAI and Broadcom (NASDAQ: AVGO) today launched Jalapeño, OpenAI’s first Intelligence Processor: an accelerator designed according to OpenAI’s vision for the future of LLM inference.</blockquote>
 <figcaption><span class="fx-ev-n">1</span> <a href="https://openai.com/zh-Hant-HK/index/openai-broadcom-jalapeno-inference-chip/" rel="noopener">https://openai.com/zh-Hant-HK/index/openai-broadcom-jalapeno-inference-chip/</a></figcaption>
 </figure>
 <figure class="fx-evidence">
-<blockquote>Jalapeño 晶片的工程樣本已在實驗室以量產目標頻率與功耗運行機器學習（ML）工作負載，包括 GPT‑5.3‑Codex‑Spark。</blockquote>
+<blockquote>Engineering samples of the Jalapeño chip have already run machine learning (ML) workloads in the lab at production-target frequencies and power, including GPT‑5.3‑Codex‑Spark.</blockquote>
 <figcaption><span class="fx-ev-n">2</span> <a href="https://openai.com/zh-Hant-HK/index/openai-broadcom-jalapeno-inference-chip/" rel="noopener">https://openai.com/zh-Hant-HK/index/openai-broadcom-jalapeno-inference-chip/</a></figcaption>
 </figure>
 <figure class="fx-evidence">
-<blockquote>Jalapeño 從初步設計到製造流片僅用九個月便共同開發完成</blockquote>
+<blockquote>Jalapeño went from initial design to chip production in just nine months through joint development.</blockquote>
 <figcaption><span class="fx-ev-n">3</span> <a href="https://openai.com/zh-Hant-HK/index/openai-broadcom-jalapeno-inference-chip/" rel="noopener">https://openai.com/zh-Hant-HK/index/openai-broadcom-jalapeno-inference-chip/</a></figcaption>
 </figure>
 <figure class="fx-evidence">
-<blockquote>該平台計劃於 2026 年底前初步部署，並在其後數年擴展</blockquote>
+<blockquote>This platform plans to have an initial deployment by the end of 2026, with expansion over the following years.</blockquote>
 <figcaption><span class="fx-ev-n">4</span> <a href="https://openai.com/zh-Hant-HK/index/openai-broadcom-jalapeno-inference-chip/" rel="noopener">https://openai.com/zh-Hant-HK/index/openai-broadcom-jalapeno-inference-chip/</a></figcaption>
 </figure></section>
 <section class="fx-entry-sec"><h2>Source and licence</h2>
@@ -163,7 +163,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>

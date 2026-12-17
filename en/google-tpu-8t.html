@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Google TPU 8t (training) | Compute</title>
@@ -17,7 +16,8 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<script src="/brand.js?v=56ca1930681b"></script>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <link href="/hardware.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Google TPU 8t (training) | Compute","description":"No public price · No public unit price on the official page; these usually sell as systems, cloud instances or on request, so dealer quotes are not…","url":"https://hardware.specul.com/en/google-tpu-8t.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
@@ -33,14 +33,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
 <span class="brand-name" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -58,24 +58,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/google-tpu-8t.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/google-tpu-8t.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -101,7 +101,7 @@
 <h1>Google TPU 8t (training)</h1>
 <p class="fx-price-note">No public price · No public unit price on the official page; these usually sell as systems, cloud instances or on request, so dealer quotes are not presented as official.</p>
 <p class="fx-entry-lead">Answers which chip handles training in Google's eighth-generation TPU line, and how large a pod gets. TPU 8t and 8i split the generation: 8t uses 3D Torus plus Virgo, scales to 9,600 chips and 2 PB of shared HBM per pod, and delivers 121 FP4 exaflops; Google says that is nearly 3x the compute per pod over the previous generation and aims to cut frontier-model development from months to weeks.<br/>It does not claim: the launch page publishes pod-level figures only, not per-chip HBM capacity or per-chip FP4 throughput; the widely repeated 216GB / 128MB SRAM / 12.6 PF figures are third-party reporting and are not written here. 121 EFLOPS is an FP4 pod total, not a single chip; 9,600 chips is the 8t pod size, not a single-cluster ceiling (Google separately says Virgo can scale to a million chips in one logical cluster). No public pricing or independent measurement.</p>
-<section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>定位 / role</dt><dd>大规模预训练</dd></div><div><dt>Pod 规模 / pod size</dt><dd>9,600 chips</dd></div><div><dt>共享显存 / shared HBM</dt><dd>2 PB per pod</dd></div><div><dt>Pod 算力 / pod compute</dt><dd>121 EFLOPS FP4</dd></div><div><dt>Scale-up 带宽 / scale-up</dt><dd>19.2 Tb/s per chip</dd></div><div><dt>Scale-out 带宽 / scale-out</dt><dd>400 Gb/s per chip</dd></div><div><dt>主机 / host</dt><dd>Google Axion（Arm）</dd></div><div><dt>网络 / network</dt><dd>3D Torus + Virgo</dd></div><div><dt>状态 / status</dt><dd>2026-04-22 发布；官方称 2026 年内 GA</dd></div></dl></section>
+<section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>Role</dt><dd>Large-scale pretraining</dd></div><div><dt>pod size</dt><dd>9,600 chips</dd></div><div><dt>Shared VRAM / Shared HBM</dt><dd>2 PB per pod</dd></div><div><dt>pod compute</dt><dd>121 EFLOPS FP4</dd></div><div><dt>scale-up bandwidth</dt><dd>19.2 Tb/s per chip</dd></div><div><dt>Scale-out bandwidth / scale-out</dt><dd>400 Gb/s per chip</dd></div><div><dt>Host / host</dt><dd>Google Axion（Arm）</dd></div><div><dt>Network</dt><dd>3D Torus + Virgo</dd></div><div><dt>Status</dt><dd>Released on 2026-04-22; officially GA claimed within 2026</dd></div></dl></section>
 <section class="fx-entry-sec"><h2>What the source says</h2><figure class="fx-evidence">
 <blockquote>Today at Google Cloud Next, we are introducing the eighth generation of Google's custom Tensor Processor Unit (TPU), coming soon with two distinct, purpose-built architectures for training and inference: TPU 8t and TPU 8i.</blockquote>
 <figcaption><span class="fx-ev-n">1</span> <a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/" rel="noopener">https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/</a></figcaption>
@@ -167,7 +167,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>
