@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
+<script src="/brand.js?v=56ca1930681b"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Nineteen 2026 specs, with capacity, bandwidth and…</title>
@@ -17,11 +17,11 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
-  <link rel="stylesheet" href="../u26.css?v=d60e521e91f6" />
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
+<link href="/u26.css?v=d60e521e91f6" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Nineteen 2026 specs, with capacity, bandwidth and…","description":"December's Trainium3SR, Trainium4, Kyber Galaxy space compute, DeepSeek Ascend inference and the MI500 teaser, plus earlier MN-Core L2000, Titania…","url":"https://hardware.specul.com/en/2026.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
-<link href="https://hardware.specul.com/2026.html" hreflang="zh-CN" rel="alternate"/><link href="https://hardware.specul.com/en/2026.html" hreflang="en" rel="alternate"/><link href="https://hardware.specul.com/2026.html" hreflang="x-default" rel="alternate"/><meta content="Nineteen 2026 specs, with capacity, bandwidth and…" name="twitter:title"/><meta content="December's Trainium3SR, Trainium4, Kyber Galaxy space compute, DeepSeek Ascend inference and the MI500 teaser, plus earlier MN-Core L2000, Titania…" name="twitter:description"/><meta content="noindex,follow" name="robots"/></head>
+<meta content="Nineteen 2026 specs, with capacity, bandwidth and…" name="twitter:title"/><meta content="December's Trainium3SR, Trainium4, Kyber Galaxy space compute, DeepSeek Ascend inference and the MI500 teaser, plus earlier MN-Core L2000, Titania…" name="twitter:description"/><link href="https://hardware.specul.com/2026.html" hreflang="zh-CN" rel="alternate"/><link href="https://hardware.specul.com/en/2026.html" hreflang="en" rel="alternate"/><link href="https://hardware.specul.com/2026.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
@@ -33,14 +33,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
 <span class="brand-name" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -58,24 +58,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/2026.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/2026.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -107,42 +107,42 @@
 <line class="vz-axis" x1="120" x2="120" y1="10" y2="54"></line>
 <circle cx="120" cy="22" r="6" style="fill:var(--cat-rose)"></circle>
 <text class="vz-t-strong" x="140" y="27">PFN MN-Core L2000</text>
-<text class="vz-t-dim" x="140" y="47">推理 ASIC / 研发</text>
+<text class="vz-t-dim" x="140" y="47">Inference ASIC / R&amp;D</text>
 <text class="vz-t-dim" text-anchor="end" x="104" y="75">2026-11-12</text>
 <line class="vz-axis" x1="120" x2="120" y1="58" y2="102"></line>
 <circle cx="120" cy="70" r="6" style="fill:var(--cat-rose)"></circle>
 <text class="vz-t-strong" x="140" y="75">Axelera Titania</text>
-<text class="vz-t-dim" x="140" y="95">推理加速 / 芯粒</text>
+<text class="vz-t-dim" x="140" y="95">Inference acceleration / chip particle</text>
 <text class="vz-t-dim" text-anchor="end" x="104" y="123">2026-11-12</text>
 <line class="vz-axis" x1="120" x2="120" y1="106" y2="150"></line>
 <circle cx="120" cy="118" r="6" style="fill:var(--cat-rose)"></circle>
 <text class="vz-t-strong" x="140" y="123">AMD MI450X</text>
-<text class="vz-t-dim" x="140" y="143">加速卡</text>
+<text class="vz-t-dim" x="140" y="143">Accelerator Card</text>
 <text class="vz-t-dim" text-anchor="end" x="104" y="171">2026-07-23</text>
 <line class="vz-axis" x1="120" x2="120" y1="154" y2="198"></line>
 <circle cx="120" cy="166" r="6" style="fill:var(--cat-rose)"></circle>
 <text class="vz-t-strong" x="140" y="171">AMD MI455X</text>
-<text class="vz-t-dim" x="140" y="191">加速卡</text>
+<text class="vz-t-dim" x="140" y="191">Accelerator Card</text>
 <text class="vz-t-dim" text-anchor="end" x="104" y="219">2026-04-22</text>
 <line class="vz-axis" x1="120" x2="120" y1="202" y2="246"></line>
 <circle cx="120" cy="214" r="6" style="fill:var(--cat-rose)"></circle>
 <text class="vz-t-strong" x="140" y="219">Google TPU7x（Ironwood）</text>
-<text class="vz-t-dim" x="140" y="239">加速卡 / ASIC</text>
+<text class="vz-t-dim" x="140" y="239">Accelerator Card / ASIC</text>
 <text class="vz-t-dim" text-anchor="end" x="104" y="267">2026</text>
 <line class="vz-axis" x1="120" x2="120" y1="250" y2="294"></line>
 <circle cx="120" cy="262" r="6" style="fill:var(--cat-rose)"></circle>
 <text class="vz-t-strong" x="140" y="267">NVIDIA Rubin</text>
-<text class="vz-t-dim" x="140" y="287">加速卡</text>
+<text class="vz-t-dim" x="140" y="287">Accelerator Card</text>
 <text class="vz-t-dim" text-anchor="end" x="104" y="315">2026</text>
 <line class="vz-axis" x1="120" x2="120" y1="298" y2="342"></line>
 <circle cx="120" cy="310" r="6" style="fill:var(--cat-rose)"></circle>
 <text class="vz-t-strong" x="140" y="315">NVIDIA B300</text>
-<text class="vz-t-dim" x="140" y="335">加速卡</text>
+<text class="vz-t-dim" x="140" y="335">Accelerator Card</text>
 <text class="vz-t-dim" text-anchor="end" x="104" y="363">2026</text>
 <line class="vz-axis" x1="120" x2="120" y1="346" y2="390"></line>
 <circle cx="120" cy="358" r="6" style="fill:var(--cat-rose)"></circle>
 <text class="vz-t-strong" x="140" y="363">AMD Helios</text>
-<text class="vz-t-dim" x="140" y="383">整机 / 机架</text></svg><figcaption>By release / launch date, newest first; Helios is a rack entry and PFN L2000 is a development milestone.</figcaption></figure>
+<text class="vz-t-dim" x="140" y="383">Whole system / chassis</text></svg><figcaption>By release / launch date, newest first; Helios is a rack entry and PFN L2000 is a development milestone.</figcaption></figure>
 <div class="u26-grid">
 <article class="u26-card" id="hygon-dcu-4g">
 <div class="u26-meta"><span class="u26-badge">2026-12-14</span><span class="u26-tag"></span></div>
@@ -165,7 +165,7 @@
 <div class="u26-meta"><span class="u26-badge">2026-12-13</span><span class="u26-tag">Server / RISC-V</span></div>
 <h2>ZTE R6910 G4: first RISC-V enterprise AI server with Everest 200</h2>
 <p class="u26-p">ZTE showed the R6910 G4 at the 2026 RISC-V Industry Conference: its first RISC-V enterprise AI server with the Everest 200 CPU (RVA23), native AI acceleration, PCIe 6 and CXL 3.</p>
-<dl class="u26-dl"><dt>CPU</dt><dd>珠峰 200（RVA23）</dd><dt>Interfaces</dt><dd>原生 AI 加速 / PCIe 6 / CXL 3</dd><dt>Positioning</dt><dd>训练与科学计算</dd></dl>
+<dl class="u26-dl"><dt>CPU</dt><dd>Everest 200 (RVA23)</dd><dt>Interfaces</dt><dd>Native AI acceleration / PCIe 6 / CXL 3</dd><dt>Positioning</dt><dd>Training and scientific computing</dd></dl>
 <div class="u26-block"><b>Why it matters</b><p>RISC-V moving from dev boards to enterprise AI servers is an open-ISA milestone in HPC; PCIe 6 + CXL 3 signals data-centre-grade workloads.</p></div>
 <div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>A conference showpiece is not a production commitment; performance and ecosystem maturity await verification.</p></div>
 <p class="u26-src">Sources：<a href="https://daily.ai225.com/daily/2026-12-13" rel="noopener" target="_blank">AI225 AI Daily (12-13)</a></p>
@@ -173,8 +173,8 @@
 <div class="u26-meta"><span class="u26-badge">2026-12-12</span><span class="u26-tag">DPU / domestic chip</span></div>
 <h2>Yisixin C3000: first fully domestic DPU lit, 28nm dual-100G</h2>
 <p class="u26-p">Yisixin lit its C3000 on 11 December, billed as the first fully domestic DPU smart-NIC chip on a domestic 28nm process with dual 100G ports; partners cover RISC-V IP, high-speed Ethernet, SerDes and PCIe controllers. Volume ramp expected H2 2027.</p>
-<dl class="u26-dl"><dt>Process</dt><dd>国产 28nm 成熟制程</dd><dt>Network</dt><dd>双 100G 接口</dd><dt>Ecosystem</dt><dd>芯来 / 妙芯微 / 景略：RISC-V IP、以太网、SerDes、PCIe</dd><dt>Ramp</dt><dd>2027 下半年起量</dd></dl>
-<div class="u26-block"><b>Why it matters</b><p>DPUs are key for data-centre offload and network acceleration; a fully domestic light-up signals supply-chain progress for domestic clouds and信创 scenarios, with 28nm balancing supply stability and cost.</p></div>
+<dl class="u26-dl"><dt>Process</dt><dd>Domestic 28nm mature process</dd><dt>Network</dt><dd>Dual 100G Ports</dd><dt>Ecosystem</dt><dd>Xinnai / Miaoxinwei / Jinglue: RISC-V IP, Ethernet, SerDes, PCIe</dd><dt>Ramp</dt><dd>Scaling up in the second half of 2027</dd></dl>
+<div class="u26-block"><b>Why it matters</b><p>DPUs are key for data-center offload and network acceleration; a fully domestic light-up signals supply-chain progress for domestic clouds and Xinchuang scenarios, with 28nm balancing supply stability and cost.</p></div>
 <div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>"First fully domestic" is vendor wording; the industry has no single domestication standard. The 2027 ramp is a plan, not a commitment.</p></div>
 <p class="u26-src">Sources：<a href="https://www.ithome.com/" rel="noopener" target="_blank">IT Home (second-hand, 12-12)</a> · <a href="https://tokenfly.club/zh/daily" rel="noopener" target="_blank">TokenFly Daily</a></p>
 </article><article class="u26-card" id="asus-ugen-b65-super">
@@ -189,7 +189,7 @@
 <div class="u26-meta"><span class="u26-badge">2026-12-01</span><span class="u26-tag">Inference system / cloud chip</span></div>
 <h2>AWS Trainium3SR: a dedicated SRAM chip takes over decode, Ergo hits 2,200 tok/s</h2>
 <p class="u26-p">AWS introduced Trainium3SR at re:Invent on 1 December: Trainium3 handles prefill while a dedicated SRAM-based chip handles decode, removing the HBM bottleneck of reading weights for every generated token. Ergo exceeds 400 tokens/s on Trainium3 alone and reaches 2,200 tokens/s with both chips (Turbo mode, limited preview, pricing not announced).</p>
-<dl class="u26-dl"><dt>Approach</dt><dd>Trainium3（Prefill）+ SRAM 专芯片（Decode）</dd><dt>Speed</dt><dd>Ergo：Trainium3 &gt;400 tok/s；双芯片 2200 tok/s（Turbo）</dd><dt>Status</dt><dd>即日起有限预览，容量逐月增加；Turbo 定价未公布</dd><dt>Stack</dt><dd>双芯片 + scale-out 互联 + 推理 SDK</dd></dl>
+<dl class="u26-dl"><dt>Approach</dt><dd>Trainium3 (Prefill) + SRAM Custom Chip (Decode)</dd><dt>Speed</dt><dd>Ergo: Trainium3 &gt;400 tok/s; Dual Chip 2200 tok/s (Turbo)</dd><dt>Status</dt><dd>Limited preview starting today, capacity increasing monthly; Turbo pricing not announced.</dd><dt>Stack</dt><dd>Dual-chip + scale-out interconnect + inference SDK</dd></dl>
 <div class="u26-block"><b>Why it matters</b><p>It represents an inference-optimisation route distinct from "stack more HBM bandwidth": split prefill and decode across two memory media. For teams evaluating cloud inference cost and latency, Ergo's numbers on this stack are one December reference point — valid only inside the Bedrock stack.</p></div>
 <div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>2,200 tok/s is a vendor figure for Ergo on the combined Trainium3 + Trainium3SR stack in a limited Turbo preview, with no published price; it is not general throughput. The SRAM approach is a system-level design, not a separately purchasable chip. It does not claim to replace HBM or to deliver 5x speedup for every model.</p></div>
 <p class="u26-src">Sources：<a href="https://www.aboutamazon.es/noticias/aws/amazon-presenta-trainium3sr" rel="noopener" target="_blank">About Amazon official (ES)</a> · <a href="https://twitter.com/amazon/status/2127827093786407362" rel="noopener" target="_blank">Amazon official launch (X)</a></p>
@@ -197,7 +197,7 @@
 <div class="u26-meta"><span class="u26-badge">2026-12-01</span><span class="u26-tag">Training / inference chip</span></div>
 <h2>AWS Trainium4: 10x compute, 5x bandwidth, shipping H2 2027</h2>
 <p class="u26-p">AWS updated Trainium4 on 1 December: 10x compute, 5x memory bandwidth, 2x memory capacity and 2x energy efficiency over Trainium3, exceeding last year's 6x compute / 4x bandwidth target. A new CPTC quantisation technique cut KV cache to 1/3.5 in AWS tests while preserving quality. Shipping is planned for H2 2027.</p>
-<dl class="u26-dl"><dt>Compute</dt><dd>10× Trainium3</dd><dt>Bandwidth</dt><dd>5× Trainium3</dd><dt>Capacity</dt><dd>2× Trainium3</dd><dt>Efficiency</dt><dd>2× Trainium3</dd><dt>KV cache</dt><dd>CPTC 量化降至 1/3.5（厂商测试）</dd><dt>Shipping</dt><dd>2027 下半年</dd></dl>
+<dl class="u26-dl"><dt>Compute</dt><dd>10× Trainium3</dd><dt>Bandwidth</dt><dd>5× Trainium3</dd><dt>Capacity</dt><dd>2× Trainium3</dd><dt>Efficiency</dt><dd>2× Trainium3</dd><dt>KV cache</dt><dd>CPTC quantization reduced to 1/3.5 (vendor test)</dd><dt>Shipping</dt><dd>Second half of 2027</dd></dl>
 <div class="u26-block"><b>Why it matters</b><p>Trainium4 raises the previous generation's targets across the board and gives a concrete KV-cache compression figure for the first time — directly relevant to long-context concurrency cost. For 2027 capacity planning, it is a key node on AWS's roadmap.</p></div>
 <div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>All multiples are pre-ship vendor targets/test results, not measurements of a purchasable product; the 1/3.5 CPTC figure comes from AWS in-house tests and was not independently reproduced. Shipping is H2 2027, so it cannot inform a 2026 purchase. AWS's claim that AI agents took part in chip design and produced a roughly 30% more energy-efficient circuit is a vendor statement.</p></div>
 <p class="u26-src">Sources：<a href="https://www.aboutamazon.es/noticias/aws/amazon-presenta-trainium3sr" rel="noopener" target="_blank">About Amazon official (ES)</a> · <a href="https://www.cna.com.tw/news/ait/202612020025.aspx" rel="noopener" target="_blank">Central News Agency (12-02, second-hand)</a></p>
@@ -205,7 +205,7 @@
 <div class="u26-meta"><span class="u26-badge">2026-12-01</span><span class="u26-tag">Space compute / reference architecture</span></div>
 <h2>NVIDIA Kyber Galaxy: a space-computing platform codesigned with SpaceX</h2>
 <p class="u26-p">At GTC Washington on 1 December NVIDIA announced NVIDIA Space Computing and the Kyber Galaxy infrastructure, codesigned with SpaceX: a space-qualified form of Vera Rubin NVL72 (72 Rubin GPUs + 36 Vera CPUs over NVLink), radiation-tolerant, single-event-upset recoverable, low-outgassing and cableless, at one-third the footprint of the ground version for the same compute density.</p>
-<dl class="u26-dl"><dt>Core</dt><dd>Vera Rubin NVL72：72 Rubin GPU + 36 Vera CPU</dd><dt>Form</dt><dd>太空级：抗辐射、单粒子翻转恢复、低释气、无线缆</dd><dt>Density</dt><dd>同等算力为地面版 1/3 体积</dd><dt>Power</dt><dd>太阳能供电；液冷 + 可展开散热器</dd><dt>Software</dt><dd>同一 CUDA 平台；GeoNeMo、cuGeo、cuRF 地理空间库</dd></dl>
+<dl class="u26-dl"><dt>Core</dt><dd>Vera Rubin NVL72：72 Rubin GPU + 36 Vera CPU</dd><dt>Form</dt><dd>Space-grade: radiation-resistant, single-event upset recovery, low outgassing, cable-free.</dd><dt>Density</dt><dd>Same computing power at only 1/3 the size of the desktop version</dd><dt>Power</dt><dd>Solar powered; Liquid cooling + expandable radiator</dd><dt>Software</dt><dd>Same CUDA platform; GeoNeMo, cuGeo, cuRF geospatial libraries</dd></dl>
 <div class="u26-block"><b>Why it matters</b><p>It moves "orbital data centres" from concept to reference architecture: use abundant solar power and radiative cooling in space to take Earth-side inference and bring geospatial AI closer to where data is generated. For teams watching the geography of compute and satellite data processing, it is an explicit December roadmap statement.</p></div>
 <div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>Kyber Galaxy is a reference architecture and ecosystem programme, not a deployed or purchasable product; the official press release is forward-looking, with words such as "will" and "plans". There is no delivery date, cost or reliability data. The SpaceX side depends on unverified premises such as full Starship reuse and Starmind satellites.</p></div>
 <p class="u26-src">Sources：<a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Vera-Rubin-NVL72-Space-Computing-Platform-in-Partnership-With-SpaceX/default.aspx" rel="noopener" target="_blank">NVIDIA investor relations press release (official)</a></p>
@@ -213,7 +213,7 @@
 <div class="u26-meta"><span class="u26-badge">2026-12-01</span><span class="u26-tag">Inference framework / domestic compute</span></div>
 <h2>DeepSeek open-sources production-grade DeepInfer code for Ascend</h2>
 <p class="u26-p">On 1 December DeepSeek open-sourced production-grade DeepInfer inference code for Huawei Ascend under Apache-2.0, supporting DeepSeek-V4.1-Flash and NVIDIA SM100 GPUs. The vendor says the release systematically optimised core operators, communication and memory management, inference flow and scheduling, and already serves large-scale V4.1 Flash traffic in production.</p>
-<dl class="u26-dl"><dt>Licence</dt><dd>Apache-2.0</dd><dt>Model</dt><dd>DeepSeek-V4.1-Flash</dd><dt>Hardware</dt><dd>华为昇腾 950 系列 NPU；英伟达 SM100 GPU</dd><dt>Latency</dt><dd>昇腾 950DT：平均 98K 输入下 P50 首字 277ms、单流 138 tok/s</dd><dt>Economics</dt><dd>闲时每加速器每小时约 118 元（英伟达 SM100 对照 47.5 美元）</dd></dl>
+<dl class="u26-dl"><dt>Licence</dt><dd>Apache-2.0</dd><dt>Model</dt><dd>DeepSeek-V4.1-Flash</dd><dt>Hardware</dt><dd>Huawei Ascend 950 series NPU; NVIDIA SM100 GPU</dd><dt>Latency</dt><dd>Ascend 950DT: avg 98K input with P50 first token 277ms, single stream 138 tok/s</dd><dt>Economics</dt><dd>During idle times, each accelerator costs about 118 CNY per hour (NVIDIA SM100 comparison: 47.5 USD).</dd></dl>
 <div class="u26-block"><b>Why it matters</b><p>Its significance is not "it runs" but "economics validated under real production traffic": domestic compute enters the comparison with production-grade, checkable operating figures rather than offline benchmarks. For teams assessing whether Ascend can carry large-model inference, this is December's most important set of reference numbers.</p></div>
 <div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>This release is offline inference only; distributed KV cache, prefill/decode separation and cross-replica balancing are not fully open-sourced (KV-cache management and balancing stay closed due to tight coupling with internal infrastructure), so outside teams must build those parts themselves. The revenue/latency figures are vendor production snapshots for specific configurations and time windows — not profit margins and not equivalent to platform price-performance; the vendor's own figures show NVIDIA prefill/decode throughput still well above Ascend.</p></div>
 <p class="u26-src">Sources：<a href="https://www.toutiao.com/article/7714941480921612836/" rel="noopener" target="_blank">Science and Technology Daily (12-03)</a> · <a href="https://www.bkeconomy.com/detail-1796135035129958.html" rel="noopener" target="_blank">Beijing News (12-01)</a> · <a href="https://www.toutiao.com/article/7714881172169409075/" rel="noopener" target="_blank">CLS / STAR Market Daily (12-03, with boundary notes)</a></p>
@@ -221,7 +221,7 @@
 <div class="u26-meta"><span class="u26-badge">2026-12-01</span><span class="u26-tag">Preview / accelerator</span></div>
 <h2>AMD teases MI500: a thousand-fold claim over MI300X</h2>
 <p class="u26-p">AMD teased MI500 on 1 December, claiming a 1,000x AI performance gain over MI300X and showing a commercial humanoid robot. This site records it as a preview, not a shipping product.</p>
-<dl class="u26-dl"><dt>Claim</dt><dd>相对 MI300X 1000× AI 性能（公司口径）</dd><dt>Status</dt><dd>预告；无完整规格与上市时间</dd></dl>
+<dl class="u26-dl"><dt>Claim</dt><dd>Relative to MI300X, 1000× AI performance (company claim)</dd><dt>Status</dt><dd>Preview; no full specs or release date</dd></dl>
 <div class="u26-block"><b>Why it matters</b><p>It is recorded here so that the 2027 procurement discussion can trace when and by whom this claim was made — not as a procurement basis.</p></div>
 <div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>The 1,000x figure is a company claim with no third-party verification, full specification or clear shipping date; "performance" may be defined differently across generations, so it cannot be compared directly with any vendor's peak figure or read as real throughput. Sources are media reports of the event; no directly verifiable AMD official spec page was located.</p></div>
 <p class="u26-src">Sources：<a href="https://voice.hupu.com/bbs/636753717" rel="noopener" target="_blank">Hupu second-hand report (12-01)</a> · <a href="https://cj.sina.cn/articles/view/1901447125/7155c7d500101p2f4" rel="noopener" target="_blank">Sina Finance (12-01, second-hand)</a></p>
@@ -229,13 +229,13 @@
 <div class="u26-meta"><span class="u26-badge">2026-11-26</span><span class="u26-tag">System / inference</span></div>
 <h2>Weiyun 1000Pro / 1000Ultra: 800B / 3.2T on one machine</h2>
 <p class="u26-p">Official product pages are live: 1000Pro reaches up to 13 PFLOPS with optional GPUs, 1.28 TB memory, under 1 kW inference power, 2U, up to 800B parameters on one machine; 1000Ultra reaches up to 47.5 PFLOPS, 4.66 TB memory, 8U/12U, up to 3.2T parameters on one machine. Price and delivery are not published; launch-report prices are omitted.</p>
-<dl class="u26-dl"><dt>Form</dt><dd>2U / 8U–12U 整机</dd><dt>Peak</dt><dd>13 / 47.5 PFLOPS（选配 GPU）</dd><dt>Memory</dt><dd>1.28 TB / 4.66 TB</dd><dt>Per-machine</dt><dd>800B / 3.2T 全参数</dd></dl>
-<p class="u26-src">Sources：<a href="https://weiyuncreation.com/zh-CN/products/server/wy1000-pro" rel="noopener" target="_blank">威云 1000Pro</a> · <a href="https://weiyuncreation.com/zh-CN/products/server/wy1000-ultra" rel="noopener" target="_blank">威云 1000Ultra</a> · <a href="https://hardware.specul.com/en/weiyun-1000pro.html">site profile</a></p>
+<dl class="u26-dl"><dt>Form</dt><dd>2U / 8U–12U Complete Machine</dd><dt>Peak</dt><dd>13 / 47.5 PFLOPS (optional GPU)</dd><dt>Memory</dt><dd>1.28 TB / 4.66 TB</dd><dt>Per-machine</dt><dd>800B / 3.2T full parameters</dd></dl>
+<p class="u26-src">Sources：<a href="https://weiyuncreation.com/zh-CN/products/server/wy1000-pro" rel="noopener" target="_blank">Weiyun 1000Pro</a> · <a href="https://weiyuncreation.com/zh-CN/products/server/wy1000-ultra" rel="noopener" target="_blank">Weiyun 1000Ultra</a> · <a href="https://hardware.specul.com/en/weiyun-1000pro.html">site profile</a></p>
 </article><article class="u26-card" id="pfn-mn-core-l2000">
 <div class="u26-meta"><span class="u26-badge">2026-11-17</span><span class="u26-tag">Inference ASIC / development</span></div>
 <h2>PFN MN-Core L2000: targeting double the memory bandwidth</h2>
 <p class="u26-p">PFN and SEMIFIVE are co-developing the L2000 series, the next generation of AI inference chips, targeting more than twice the memory bandwidth of L1000. It continues the 3D-stacked logic + DRAM route, with tape-out planned for Q1 2027. It is not a shipping product; L1000 itself is planned for 2027.</p>
-<dl class="u26-dl"><dt>Approach</dt><dd>3D 堆叠逻辑芯片 + DRAM；内存带宽优先</dd><dt>Target</dt><dd>内存带宽 &gt; MN-Core L1000 两倍</dd><dt>Status</dt><dd>2027Q1 tape-out；尚未流片 / 上市</dd><dt>Partner</dt><dd>PFN + SEMIFIVE；逻辑芯片由三星代工</dd></dl>
+<dl class="u26-dl"><dt>Approach</dt><dd>3D stacked logic chips + DRAM; memory bandwidth prioritized</dd><dt>Target</dt><dd>Memory bandwidth &gt; twice that of MN-Core L1000</dd><dt>Status</dt><dd>2027 Q1 tape-out; not yet fabricated / released</dd><dt>Partner</dt><dd>PFN + SEMIFIVE; logic chips manufactured by Samsung</dd></dl>
 <div class="u26-block"><b>Why it matters</b><p>Inference is shifting from compute to memory bandwidth; PFN makes “double bandwidth” the first goal of L2000 rather than pushing TOPS. It is a useful architecture sample for non-GPU inference, 3D stacking and efficiency — but tape-out is in 2027, so it cannot inform a 2026 procurement decision.</p></div>
 <div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>“Double bandwidth” is a design target, not a measurement; tape-out is not volume production, and volume production is not a software ecosystem. PFN has not published TOPS, power, price or system specs. It does not claim to replace GPUs or to be purchasable in 2026.</p></div>
 <p class="u26-src">Sources：<a href="https://www.preferred.jp/en/news/pr20261116" rel="noopener" target="_blank">PFN official news (EN)</a> · <a href="https://www.preferred.jp/ja/news/pr20261116" rel="noopener" target="_blank">PFN official news (JP)</a></p>
@@ -243,7 +243,7 @@
 <div class="u26-meta"><span class="u26-badge">2026-11-12</span><span class="u26-tag">Inference / chiplet</span></div>
 <h2>Axelera Titania: 2.5 PF FP8 / 128GB LPDDR6</h2>
 <p class="u26-p">A datacenter-class AIPU: two third-generation D-IMC chiplets in one SiP, 400W, 2.5 PFLOPS FP8; 128GB LPDDR6 at 2.45TB/s with 128MB shared SRAM; 32 RISC-V cores and multi-format codecs. Volume production is targeted for Q3 2027, with over $300M in orders claimed.</p>
-<dl class="u26-dl"><dt>Form</dt><dd>2 chiplet / 1 SiP；PCIe AIC 或 OCP OAM</dd><dt>Compute</dt><dd>2.5 PFLOPS FP8；MXFP4 / MXFP8</dd><dt>Memory</dt><dd>128GB LPDDR6；2.45TB/s；128MB 共享 SRAM</dd><dt>Power</dt><dd>400W 设计功耗</dd><dt>Status</dt><dd>2027Q3 量产目标；2026 仅发布架构</dd></dl>
+<dl class="u26-dl"><dt>Form</dt><dd>2 chiplets / 1 SiP; PCIe AIC or OCP OAM</dd><dt>Compute</dt><dd>2.5 PFLOPS FP8；MXFP4 / MXFP8</dd><dt>Memory</dt><dd>128GB LPDDR6; 2.45TB/s; 128MB shared SRAM</dd><dt>Power</dt><dd>400W design power</dd><dt>Status</dt><dd>Mass production target Q3 2027; architecture release only in 2026</dd></dl>
 <div class="u26-block"><b>Why it matters</b><p>It fits 128GB per card and a 1.6T MoE into an air-cooled 4U eight-card server rather than a liquid-cooled rack; for teams with constrained facilities that still want a large local MoE, it is a different cost/power route from GPUs.</p></div>
 <div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>2.5 PF is FP8 peak while the 1.6T MoE figure is a capacity claim at FP4; they cannot be mixed. Orders and per-watt/TCO claims are vendor figures without independent measurement. In 2026 only the architecture is announced; silicon is targeted for Q3 2027, and software/model coverage remains unproven. It does not claim current availability or a general GPU replacement.</p></div>
 <p class="u26-src">Sources：<a href="https://axelera.ai/news/axelera-ai-unveils-titania-architecture-hpc-class-ai-responsiveness-without-liquid-cooled-racks-targeting-110b-underserved-market" rel="noopener" target="_blank">Axelera official announcement</a> · <a href="https://axelera.ai/" rel="noopener" target="_blank">Axelera product page</a></p>
@@ -267,7 +267,7 @@
 <div class="u26-meta"><span class="u26-badge">2026-04-22</span><span class="u26-tag">Accelerator / ASIC</span></div>
 <h2>Google TPU7x (Ironwood): 192GiB / 7.38TB/s</h2>
 <p class="u26-p">Seventh-generation TPU: 192GiB HBM3E per chip, about 7.38TB/s, 4614 TFLOPS FP8 / 2307 TFLOPS BF16; 9,216 chips per pod; ICI 1.2TB/s; JAX / PyTorch supported, TensorFlow not.</p>
-<dl class="u26-dl"><dt>chip</dt><dd>192GiB HBM3E</dd><dt>BW</dt><dd>约 7.38TB/s</dd><dt>FP8</dt><dd>4614 TFLOPS</dd><dt>Pod</dt><dd>9,216 chips</dd><dt>frameworks</dt><dd>JAX / PyTorch</dd></dl>
+<dl class="u26-dl"><dt>chip</dt><dd>192GiB HBM3E</dd><dt>BW</dt><dd>About 7.38 TB/s</dd><dt>FP8</dt><dd>4614 TFLOPS</dd><dt>Pod</dt><dd>9,216 chips</dd><dt>frameworks</dt><dd>JAX / PyTorch</dd></dl>
 <div class="u26-block"><b>Why it matters</b><p>The most complete non-GPU option: per-chip capacity, pod scale and interconnect are public. For large-scale training with a JAX/PyTorch stack, it is a real alternative to GPUs.</p></div>
 <div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>Pod scale is not per-card throughput; 4614 TF is FP8 peak. The docs explicitly say TensorFlow is unsupported, so migration cost is separate. TPUs and GPUs cannot be compared through the same CUDA-ecosystem logic.</p></div>
 <p class="u26-src">Sources：<a href="https://docs.cloud.google.cn/tpu/docs/tpu7x" rel="noopener" target="_blank">Google Cloud TPU7x docs</a></p>
@@ -283,7 +283,7 @@
 <div class="u26-meta"><span class="u26-badge">2026</span><span class="u26-tag">Accelerator</span></div>
 <h2>NVIDIA B300: 288GB HBM3e / 8TB/s</h2>
 <p class="u26-p">Blackwell Ultra per GPU: 288GB HBM3e, 8TB/s, 15 PFLOPS dense NVFP4, 160 SM / 640 Tensor Cores, up to 1,400W.</p>
-<dl class="u26-dl"><dt>HBM</dt><dd>288GB HBM3e</dd><dt>BW</dt><dd>8TB/s</dd><dt>NVFP4 dense</dt><dd>15 PFLOPS</dd><dt>TGP</dt><dd>最高 1,400W</dd></dl>
+<dl class="u26-dl"><dt>HBM</dt><dd>288GB HBM3e</dd><dt>BW</dt><dd>8TB/s</dd><dt>NVFP4 dense</dt><dd>15 PFLOPS</dd><dt>TGP</dt><dd>Up to 1,400W</dd></dl>
 <div class="u26-block"><b>Why it matters</b><p>It is the “previous generation but mature” option still shipping in 2026; it shares 288GB with Rubin but differs in HBM generation, bandwidth and NVFP4 compute — a practical choice driven by supply and cost.</p></div>
 <div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>15 PF is dense NVFP4 and cannot be compared directly with Rubin’s 50 PF inference figure. 1,400W is max TGP; real power varies with workload.</p></div>
 <p class="u26-src">Sources：<a href="https://developer.nvidia.com/blog/inside-nvidia-blackwell-ultra-the-chip-powering-the-ai-factory-era" rel="noopener" target="_blank">NVIDIA Blackwell Ultra blog</a></p>
@@ -327,7 +327,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>

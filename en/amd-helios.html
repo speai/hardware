@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>AMD Helios rack | Compute</title>
@@ -17,7 +16,8 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<script src="/brand.js?v=56ca1930681b"></script>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <link href="/hardware.css" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"AMD Helios rack | Compute","description":"No public price · No public unit price on the official page; these usually sell as systems, cloud instances or on request, so dealer quotes are not…","url":"https://hardware.specul.com/en/amd-helios.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
@@ -33,14 +33,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
 <span class="brand-name" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -58,24 +58,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/amd-helios.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<a aria-label="Switch to Chinese" class="icon-btn" href="/amd-helios.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="Switch to Chinese">ZH</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -101,7 +101,7 @@
 <h1>AMD Helios rack</h1>
 <p class="fx-price-note">No public price · No public unit price on the official page; these usually sell as systems, cloud instances or on request, so dealer quotes are not presented as official.</p>
 <p class="fx-entry-lead">Answers how much HBM and FP8/FP4 compute one rack holds, not a single card. The official 31 TB is the sum of 72 MI455X GPUs; 1.4 EF FP8 and 2.9 EF FP4 are rack-level figures too. Confirm whether the configuration is 72 MI455X or MI450X — their per-card memory differs.<br/>It does not claim: a single-chip comparison; a guarantee that buying the rack means running at peak; power, cooling and facility constraints are separate.</p>
-<section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>GPU 数量 / GPUs</dt><dd>72× AMD Instinct MI455X 或 MI450X</dd></div><div><dt>HBM 合计 / total HBM</dt><dd>31 TB HBM4（MI455X 配置）</dd></div><div><dt>FP8 算力 / FP8</dt><dd>1.4 EFLOPS（整机架）</dd></div><div><dt>FP4 算力 / FP4</dt><dd>2.9 EFLOPS（整机架）</dd></div><div><dt>互联 / interconnect</dt><dd>AMD Infinity Fabric；UALoE / UALink</dd></div><div><dt>形态 / form</dt><dd>机架级（rackscale）</dd></div></dl></section>
+<section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>Number of GPUs / GPUs</dt><dd>72× AMD Instinct MI455X or MI450X</dd></div><div><dt>Total HBM / total HBM</dt><dd>31 TB HBM4 (MI455X configuration)</dd></div><div><dt>FP8 computing power / FP8</dt><dd>1.4 EFLOPS (full rack)</dd></div><div><dt>FP4 compute power / FP4</dt><dd>2.9 EFLOPS (full rack)</dd></div><div><dt>Interconnect</dt><dd>AMD Infinity Fabric；UALoE / UALink</dd></div><div><dt>Form</dt><dd>Rackscale</dd></div></dl></section>
 <section class="fx-entry-sec"><h2>What the source says</h2><figure class="fx-evidence">
 <blockquote>The portfolio spans the AMD Helios™ rackscale solution powered by 72 AMD Instinct MI455X or MI450X GPUs</blockquote>
 <figcaption><span class="fx-ev-n">1</span> <a href="https://www.amd.com/en/products/accelerators/instinct/mi400.html" rel="noopener">https://www.amd.com/en/products/accelerators/instinct/mi400.html</a></figcaption>
@@ -159,7 +159,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>

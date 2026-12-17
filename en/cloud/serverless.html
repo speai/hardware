@@ -1,7 +1,8 @@
 <!DOCTYPE html>
+
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
+<script src="/brand.js?v=56ca1930681b"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Serverless &amp; hosted inference | Compute</title>
@@ -17,7 +18,7 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <style>:root { --accent: #f59e0b; }</style>
 <link href="/sections.css" rel="stylesheet"/>
@@ -34,14 +35,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
-<span class="brand-name" id="markName">Speculative Speculation</span>
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -59,24 +60,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/cloud/serverless.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<button aria-label="Switch language" class="icon-btn" id="langBtn" title="Switch language" type="button">EN</button>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -100,69 +101,69 @@
 <header class="sec-head">
 <p class="eyebrow">Compute · Cloud · Serverless &amp; hosted inference</p>
 <h1>Serverless &amp; hosted inference</h1>
-<p class="lede">按秒或按 token 计费，冷启动与并发要实测；适合突发与 API 化。 这一页收 5 家；点进单卡看计费、区域、存储出网、合规与核验入口。</p>
+<p class="lede">Billed per second or by token; cold start and concurrency must be tested; Suitable for burst and API-based applications. This page includes 5 companies; Click on single card to view billing, region, storage outbound, compliance, and verification portals.</p>
 </header>
-<div class="sec-nav"><a href="index.html">← 全部云算力</a><a href="../index.html">硬件站</a></div>
+<div class="sec-nav"><a href="index.html">← All cloud computing</a><a href="../index.html">Hardware site</a></div>
 <div class="sec-grid"><article class="sec-card">
-<div class="sec-card-top"><span class="sec-tag">Serverless / 托管推理</span><span class="sec-badge">H100 </span></div>
+<div class="sec-card-top"><span class="sec-tag">Serverless / Managed Inference</span><span class="sec-badge">H100 </span></div>
 <h3><a href="/en/cloud/modal.html">Modal</a></h3>
 <p>H100 / A100 / L40S / T4</p>
 <dl class="sec-facts">
-<div><dt>计费</dt><dd>按秒计费</dd></div>
-<div><dt>区域</dt><dd>美国、欧洲</dd></div>
-<div><dt>最低消费</dt><dd>无最低消费，按用量</dd></div>
-<div><dt>核验</dt><dd>2026-11-19</dd></div>
+<div><dt>Billing</dt><dd>Pay by the second</dd></div>
+<div><dt>Region</dt><dd>USA, Europe</dd></div>
+<div><dt>Minimum spend</dt><dd>No minimum consumption, pay by usage</dd></div>
+<div><dt>Verified</dt><dd>2026-11-19</dd></div>
 </dl>
-<p class="sec-caveat">按秒计费，含冷启动；GPU 与 CPU/内存分开计。以官网价格页为准（2026-11-19 核验入口）。</p>
-<a class="sec-link" href="/en/cloud/modal.html">看服务商卡 →</a>
+<p class="sec-caveat">Charged by the second, including cold start; GPU and CPU/memory are billed separately. Refer to the official price page (2026-11-19 verification entry).</p>
+<a class="sec-link" href="/en/cloud/modal.html">View provider card →</a>
 </article><article class="sec-card">
-<div class="sec-card-top"><span class="sec-tag">Serverless / 托管推理</span><span class="sec-badge">H100 </span></div>
+<div class="sec-card-top"><span class="sec-tag">Serverless / Managed Inference</span><span class="sec-badge">H100 </span></div>
 <h3><a href="/en/cloud/baseten.html">Baseten</a></h3>
-<p>H100 / A100 / L40S / 多卡</p>
+<p>H100 / A100 / L40S / Multi-GPU</p>
 <dl class="sec-facts">
-<div><dt>计费</dt><dd>按分钟/按月</dd></div>
-<div><dt>区域</dt><dd>美国为主</dd></div>
-<div><dt>最低消费</dt><dd>托管方案有月费</dd></div>
-<div><dt>核验</dt><dd>2026-11-19</dd></div>
+<div><dt>Billing</dt><dd>By minute / by month</dd></div>
+<div><dt>Region</dt><dd>Primarily US</dd></div>
+<div><dt>Minimum spend</dt><dd>Hosted solutions have monthly fees</dd></div>
+<div><dt>Verified</dt><dd>2026-11-19</dd></div>
 </dl>
-<p class="sec-caveat">按分钟/月度托管；模型托管与专用部署两档。以官网价格页为准（2026-11-19 核验入口）。</p>
-<a class="sec-link" href="/en/cloud/baseten.html">看服务商卡 →</a>
+<p class="sec-caveat">Charged per minute / monthly hosting; two tiers: model hosting and dedicated deployment. Refer to the official price page (verified 2026-11-19).</p>
+<a class="sec-link" href="/en/cloud/baseten.html">View provider card →</a>
 </article><article class="sec-card">
-<div class="sec-card-top"><span class="sec-tag">Serverless / 托管推理</span><span class="sec-badge">H100 </span></div>
+<div class="sec-card-top"><span class="sec-tag">Serverless / Managed Inference</span><span class="sec-badge">H100 </span></div>
 <h3><a href="/en/cloud/together.html">Together AI</a></h3>
-<p>H100 / H200 / A100 / GPU 集群</p>
+<p>H100 / H200 / A100 / GPU Cluster</p>
 <dl class="sec-facts">
-<div><dt>计费</dt><dd>按 token / 按小时</dd></div>
-<div><dt>区域</dt><dd>美国为主</dd></div>
-<div><dt>最低消费</dt><dd>按用量，无最低消费（企业合同另算）</dd></div>
-<div><dt>核验</dt><dd>2026-11-19</dd></div>
+<div><dt>Billing</dt><dd>By token / by hour</dd></div>
+<div><dt>Region</dt><dd>Primarily US</dd></div>
+<div><dt>Minimum spend</dt><dd>Based on usage, no minimum consumption (calculated separately in enterprise contracts)</dd></div>
+<div><dt>Verified</dt><dd>2026-11-19</dd></div>
 </dl>
-<p class="sec-caveat">按 token 或 GPU 小时；不同模型与上下文长度价格不同。以官网价格页为准（2026-11-19 核验入口）。</p>
-<a class="sec-link" href="/en/cloud/together.html">看服务商卡 →</a>
+<p class="sec-caveat">Billed by token or GPU hour; different models and context lengths cost differently. Refer to the official price page (verified 2026-11-19).</p>
+<a class="sec-link" href="/en/cloud/together.html">View provider card →</a>
 </article><article class="sec-card">
-<div class="sec-card-top"><span class="sec-tag">Serverless / 托管推理</span><span class="sec-badge">H100 </span></div>
+<div class="sec-card-top"><span class="sec-tag">Serverless / Managed Inference</span><span class="sec-badge">H100 </span></div>
 <h3><a href="/en/cloud/fireworks.html">Fireworks AI</a></h3>
-<p>H100 / H200 / A100 / 专用推理集群</p>
+<p>H100 / H200 / A100 / dedicated inference cluster</p>
 <dl class="sec-facts">
-<div><dt>计费</dt><dd>按 token / 按小时</dd></div>
-<div><dt>区域</dt><dd>美国为主</dd></div>
-<div><dt>最低消费</dt><dd>按用量，无最低消费（企业合同另算）</dd></div>
-<div><dt>核验</dt><dd>2026-11-19</dd></div>
+<div><dt>Billing</dt><dd>By token / by hour</dd></div>
+<div><dt>Region</dt><dd>Primarily US</dd></div>
+<div><dt>Minimum spend</dt><dd>Based on usage, no minimum consumption (calculated separately in enterprise contracts)</dd></div>
+<div><dt>Verified</dt><dd>2026-11-19</dd></div>
 </dl>
-<p class="sec-caveat">按 token 或按 GPU 小时；模型与精度不同价格不同。以官网价格页为准（2026-11-19 核验入口）。</p>
-<a class="sec-link" href="/en/cloud/fireworks.html">看服务商卡 →</a>
+<p class="sec-caveat">Pricing by token or GPU hour; different models and accuracy levels have different prices. Refer to the official website price page (verification as of 2026-11-19).</p>
+<a class="sec-link" href="/en/cloud/fireworks.html">View provider card →</a>
 </article><article class="sec-card">
-<div class="sec-card-top"><span class="sec-tag">Serverless / 托管推理</span><span class="sec-badge">H100 </span></div>
+<div class="sec-card-top"><span class="sec-tag">Serverless / Managed Inference</span><span class="sec-badge">H100 </span></div>
 <h3><a href="/en/cloud/replicate.html">Replicate</a></h3>
-<p>H100 / A100 / L40S / T4（按模型分配）</p>
+<p>H100 / A100 / L40S / T4 (allocated by model)</p>
 <dl class="sec-facts">
-<div><dt>计费</dt><dd>按秒计费</dd></div>
-<div><dt>区域</dt><dd>美国为主</dd></div>
-<div><dt>最低消费</dt><dd>按用量，无最低消费</dd></div>
-<div><dt>核验</dt><dd>2026-11-19</dd></div>
+<div><dt>Billing</dt><dd>Pay by the second</dd></div>
+<div><dt>Region</dt><dd>Primarily US</dd></div>
+<div><dt>Minimum spend</dt><dd>Pay as you go, no minimum spend</dd></div>
+<div><dt>Verified</dt><dd>2026-11-19</dd></div>
 </dl>
-<p class="sec-caveat">按秒计费，按硬件档位；冷启动与排队另计。以官网价格页为准（2026-11-19 核验入口）。</p>
-<a class="sec-link" href="/en/cloud/replicate.html">看服务商卡 →</a>
+<p class="sec-caveat">Charged per second, by hardware tier; Cold start and queuing charged separately. Subject to the official website price page (verification entry 2026-11-19).</p>
+<a class="sec-link" href="/en/cloud/replicate.html">View provider card →</a>
 </article></div>
 </div>
 </main>
@@ -194,7 +195,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>

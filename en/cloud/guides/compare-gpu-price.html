@@ -1,7 +1,8 @@
 <!DOCTYPE html>
+
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
+<script src="/brand.js?v=56ca1930681b"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Comparing cloud GPUs: align the units first | Compute</title>
@@ -17,7 +18,7 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <style>:root { --accent: #f59e0b; }</style>
 <link href="/sections.css" rel="stylesheet"/>
@@ -34,14 +35,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
-<span class="brand-name" id="markName">Speculative Speculation</span>
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -59,24 +60,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/cloud/guides/compare-gpu-price.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<button aria-label="Switch language" class="icon-btn" id="langBtn" title="Switch language" type="button">EN</button>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -100,16 +101,16 @@
 <header class="sec-detail">
 <p class="eyebrow">Compute · Cloud · Guide</p>
 <h1>Comparing cloud GPUs: align the units first</h1>
-<p class="sub">不要拿“每卡每小时”直接横比。整机起租、存储、出网、冷启动、可用性和合同期，都会把真实单价抬高或压低。</p>
+<p class="sub">Don’t directly compare “per card per hour.” Whole machine rental, storage, network egress, cold starts, availability, and contract terms all affect the real unit price.</p>
 </header>
-<div class="sec-nav"><a href="../index.html">← 全部云算力</a><a href="../../index.html">硬件站</a></div>
+<div class="sec-nav"><a href="../index.html">← All cloud computing</a><a href="../../index.html">Hardware site</a></div>
 <div class="sec-body">
-<h2>先分清四种报价口径</h2><p>按卡小时：常见于 GPU 专营云，适合估算训练。按整机小时：通用云常按 8 卡整机起租，单卡价要除以卡数再算。按 token：托管推理按输入/输出 token 计费，适合 API 调用。按月/合同：预留容量，单价低但有承诺期。</p><p>四种口径不能直接比。先把你的任务换算成同一口径：训练看 GPU 小时，推理看每百万 token 或每千次请求，实验看按秒。</p>
-<h2>把隐藏成本加进去</h2><p>存储：模型权重、数据集、容器镜像要占空间；有些平台按容量月费，有些按读写。出网：把结果拉回本地或传给用户，可能按 GB 计费。冷启动：Serverless 的冷启动会拖长尾延迟，也会增加计费秒数。</p><p>可用性：便宜的主机可能排队或中断；训练中断一次，重跑成本可能超过省下的租金。合规：敏感数据要选有 SOC 2 / 等保的区域，不能只看价格。</p>
-<h2>用一张表做同口径对比</h2><p>列：服务商、卡型、单卡显存、报价口径、单卡小时价、整机起租、存储/月、出网/GB、冷启动、最低消费、合同期、可用区、合规、核验日。</p><p>先按“任务总成本”算，不要按标价算。训练任务：卡时 × 数量 × 预计时长 + 存储 + 重跑余量；推理任务：每千次请求的 GPU 秒 + 冷启动 + 出网。</p>
-<h2>先小规模实测，再签长期</h2><p>用 1 台目标卡型跑一轮真实负载：启动时间、吞吐、显存占用、网络、存储读写、故障恢复。把实测数据回填到对比表，再决定按需还是预留。</p><p>合同前确认：卡型是否锁量、价格是否随市场调、超额怎么计、退订规则、数据迁出费用。</p>
+<h2>First, distinguish between the four pricing standards</h2><p>By card hours: Commonly used in GPU dedicated clouds, suitable for estimation training. By machine hours: General clouds usually start renting by 8 cards per unit, with the price per card divided by the number of cards. By token: Managed inference charges based on input/output tokens, suitable for API calls. Monthly/contract: Reserved capacity, low unit price but with commitment period.</p><p>The four metrics can’t be directly compared. First, convert your task to the same metric: training uses GPU hours, inference uses per million tokens or per thousand requests, experiments use seconds.</p>
+<h2>Include hidden costs</h2><p>Storage: model weights, datasets, container images take space; some platforms charge monthly by capacity, some by read/write. Outbound: pulling results back to local or delivering to users may be charged per GB. Cold start: serverless cold start prolongs tail latency and increases billed seconds.</p><p>Availability: Cheap hosts may queue or be interrupted; Training interrupted once may cost reruns more than the rent savings. Compliance: Sensitive data should be selected in SOC 2 / Classified Assurance zones, not just price.</p>
+<h2>Use one table for a standardized comparison</h2><p>Columns: Service provider, card type, single SIM GPU memory, quotation scope, hourly price per card, total device lease, storage/month, outbound network/GB, cold start, minimum charge, contract period, availability zone, compliance, verification date.</p><p>Calculate based on the "total task cost" first, not based on the listed price. Training task: × quantity × estimated duration + storage + rerun allowance; Inference task: GPU seconds per thousand requests + cold start + network departure.</p>
+<h2>Start with small-scale testing, then sign long-term</h2><p>Run a real workload with 1 target GPU: startup time, throughput, GPU memory usage, network, storage read/write, fault recovery. Fill the measured data back into the comparison table, then decide whether on-demand or reserved.</p><p>Confirm before the contract: whether the card type has quantity limits, whether prices fluctuate with the market, how overages are counted, cancellation rules, and data migration fees.</p>
 </div>
-<div class="sec-sources">参考：<a href="https://aws.amazon.com/ec2/pricing/on-demand/" rel="noopener" target="_blank">AWS EC2 GPU 价格</a> · <a href="https://cloud.google.com/compute/gpus-pricing" rel="noopener" target="_blank">GCP GPU 价格</a> · <a href="https://www.coreweave.com/pricing" rel="noopener" target="_blank">CoreWeave 价格</a> · <a href="https://www.runpod.io/pricing" rel="noopener" target="_blank">RunPod 价格</a></div>
+<div class="sec-sources">References:<a href="https://aws.amazon.com/ec2/pricing/on-demand/" rel="noopener" target="_blank">AWS EC2 GPU Pricing</a> · <a href="https://cloud.google.com/compute/gpus-pricing" rel="noopener" target="_blank">GCP GPU Pricing</a> · <a href="https://www.coreweave.com/pricing" rel="noopener" target="_blank">CoreWeave Pricing</a> · <a href="https://www.runpod.io/pricing" rel="noopener" target="_blank">RunPod Pricing</a></div>
 </div>
 </main>
 <footer class="site-footer foot-single">
@@ -140,7 +141,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>

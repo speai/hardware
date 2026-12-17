@@ -1,7 +1,8 @@
 <!DOCTYPE html>
+
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
+<script src="/brand.js?v=56ca1930681b"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Oracle Cloud | Compute</title>
@@ -17,7 +18,7 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <style>:root { --accent: #f59e0b; }</style>
 <link href="/sections.css" rel="stylesheet"/>
@@ -34,14 +35,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
-<span class="brand-name" id="markName">Speculative Speculation</span>
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -59,24 +60,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/cloud/oracle.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<button aria-label="Switch language" class="icon-btn" id="langBtn" title="Switch language" type="button">EN</button>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -100,34 +101,34 @@
 <header class="sec-detail">
 <p class="eyebrow">Compute · Cloud · General clouds</p>
 <h1>Oracle Cloud</h1>
-<p class="sub">OCI Compute GPU（H100 / A100 / B200，视区域）</p>
+<p class="sub">OCI Compute GPU (H100 / A100 / B200, depending on region)</p>
 </header>
 <div class="sec-nav"><a href="index.html">← All cloud compute</a><a href="/en/cloud/general.html">General clouds</a><a href="../index.html">Compute</a></div>
 <table class="sec-table">
-<tr><th>卡型</th><td>OCI Compute GPU（H100 / A100 / B200，视区域）</td></tr>
-<tr><th>计费</th><td>按小时计费，整机起租</td></tr>
-<tr><th>价格口径</th><td>按需与预留；GPU 多以整机或固定规格提供。以官网价目为准（2026-11-19 核验入口）。</td></tr>
-<tr><th>区域</th><td>全球多区域</td></tr>
-<tr><th>存储 / 出网</th><td>Block / File / Object Storage；出网按量</td></tr>
-<tr><th>合规</th><td>SOC 2、ISO 27001 等，视区域与服务而定</td></tr>
-<tr><th>最低消费</th><td>无最低消费；预留容量有承诺期</td></tr>
-<tr><th>核验日</th><td>2026-11-19</td></tr>
+<tr><th>GPU type</th><td>OCI Compute GPU (H100 / A100 / B200, depending on region)</td></tr>
+<tr><th>Billing</th><td>Billed by the hour, minimum for a whole machine</td></tr>
+<tr><th>Pricing basis</th><td>On-demand and reserved; GPUs are mostly offered as full machines or fixed specs. Refer to official price list (verification as of 2026-11-19).</td></tr>
+<tr><th>Region</th><td>Multiple global regions</td></tr>
+<tr><th>Storage / Egress</th><td>Block / File / Object Storage; pay-as-you-go for outbound</td></tr>
+<tr><th>Compliance</th><td>SOC 2, ISO 27001, etc., depending on region and service</td></tr>
+<tr><th>Minimum spend</th><td>No minimum consumption; reserved capacity comes with a commitment period</td></tr>
+<tr><th>Verified</th><td>2026-11-19</td></tr>
 </table>
 <div class="sec-body">
-<h2>怎么用这张卡</h2>
-<p>价格常有竞争力，但卡型与区域覆盖要逐区确认；适合有 Oracle 合同的团队。</p>
-<h2>适合什么、不适合什么</h2>
-<p><b>适合：</b>已有 Oracle 合同、价格敏感，且能逐区确认卡型覆盖。</p>
-<p><b>不适合：</b>需要广泛区域即时可用，或不愿逐区核对卡型与合同条款时。</p>
-<p class="sec-next"><a href="https://tools.specul.com/en/finder/">按任务筛 3 个候选 →</a>　·　<a href="https://tools.specul.com/en/guides/">看任务手册 →</a></p>
-<h2>下一步</h2>
+<h2>How to use this card</h2>
+<p>Prices are often competitive, but GPU types and regional coverage need to be confirmed for each region; suitable for teams with Oracle contracts.</p>
+<h2>What suits and what is not</h2>
+<p><b>Suitable for:</b>Already has Oracle contracts, price-sensitive, and can confirm card coverage by region.</p>
+<p><b>Not suitable for:</b>When you need wide-area immediate availability, or don't want to check card types and contract terms by region.</p>
+<p class="sec-next"><a href="https://tools.specul.com/en/finder/">Filter by task, 3 candidates →</a>　·　<a href="https://tools.specul.com/en/guides/">Open task playbook →</a></p>
+<h2>Next</h2>
 <ul>
-<li>打开官方价格页，按你的任务算“总成本”：卡时 + 存储 + 出网 + 冷启动 + 重跑。</li>
-<li>先用目标卡型跑一轮真实负载，再决定按需、包月还是预留。</li>
-<li>读 <a href="/en/cloud/guides/compare-gpu-price.html">云 GPU 怎么比价</a> / <a href="/en/cloud/guides/storage-egress.html">存储与出网</a>。</li>
+<li>Open the official pricing page and calculate the "total cost" based on your task: GPU-hours + storage + egress + cold start + rerun.</li>
+<li>First, run a round of real load with the target card type, then decide whether to use it on demand, monthly subscription, or reserve it.</li>
+<li>Read <a href="/en/cloud/guides/compare-gpu-price.html">How to compare cloud GPUs</a> / <a href="/en/cloud/guides/storage-egress.html">Storage and egress</a>。</li>
 </ul>
 </div>
-<div class="sec-sources">价格与规格入口：<a href="https://www.oracle.com/cloud/price-list/" rel="noopener" target="_blank">https://www.oracle.com/cloud/price-list/</a> · 文档：<a href="https://docs.oracle.com/en-us/iaas/Content/Compute/home.htm" rel="noopener" target="_blank">https://docs.oracle.com/en-us/iaas/Content/Compute/home.htm</a> · 核验日 2026-11-19</div>
+<div class="sec-sources">Price and spec entry:<a href="https://www.oracle.com/cloud/price-list/" rel="noopener" target="_blank">https://www.oracle.com/cloud/price-list/</a> · Documentation:<a href="https://docs.oracle.com/en-us/iaas/Content/Compute/home.htm" rel="noopener" target="_blank">https://docs.oracle.com/en-us/iaas/Content/Compute/home.htm</a> · Verified 2026-11-19</div>
 </div>
 </main>
 <footer class="site-footer foot-single">
@@ -158,7 +159,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>

@@ -1,7 +1,8 @@
 <!DOCTYPE html>
+
 <html data-lang="en" lang="en">
 <head>
-<script src="/brand.js?v=2348e91866d3"></script>
+<script src="/brand.js?v=56ca1930681b"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Compliance and data residency: decide where data may go |…</title>
@@ -17,7 +18,7 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=2348e91866d3" rel="stylesheet"/>
+<link href="/brand.css?v=56ca1930681b" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
 <style>:root { --accent: #f59e0b; }</style>
 <link href="/sections.css" rel="stylesheet"/>
@@ -34,14 +35,14 @@
 <a class="t-skip" href="#main">Skip to main content</a>
 <header class="site-header">
 <div class="container site-bar">
-<a class="brand" href="https://specul.com/en/" title="投机取巧">
+<a class="brand" href="https://specul.com/en/" title="Specul">
 <span aria-hidden="true" class="brand-dot"></span>
 <span class="brand-text">
-<span class="brand-name" id="markName">Speculative Speculation</span>
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">Speculative Speculation</span>
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="站点导航" class="nav-links">
+<nav aria-label="Site navigation" class="nav-links">
 <a href="https://specul.com/en/">Home</a>
 <a href="https://learn.specul.com/en/">Learn</a>
 <a href="https://tools.specul.com/en/">Tools</a>
@@ -59,24 +60,24 @@
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
 <span class="nav-tools">
 <a aria-label="Search" class="icon-btn" href="https://specul.com/en/search.html" title="Search all sites"><span aria-hidden="true">⌕</span></a>
-<button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<a aria-label="切换到中文" class="icon-btn" href="/cloud/guides/compliance-residency.html" hreflang="zh-CN" id="langBtn" lang="zh-CN" title="切换到中文">中文</a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<button aria-label="Switch language" class="icon-btn" id="langBtn" title="Switch language" type="button">EN</button>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-<button aria-controls="navDrawer" aria-expanded="false" aria-label="打开菜单" class="nav-burger" type="button">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
 <i></i><i></i><i></i>
 </button>
 </div>
 </header>
 <div class="nav-scrim"></div>
-<aside aria-hidden="true" aria-label="站点导航" class="nav-drawer" id="navDrawer">
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
 <div class="nav-drawer-h">
 <span class="brand-name">Speculative Speculation</span>
 <span class="brand-sub"></span>
-<button aria-label="关闭" class="nav-dclose" type="button">×</button>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
 <a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
@@ -100,16 +101,16 @@
 <header class="sec-detail">
 <p class="eyebrow">Compute · Cloud · Guide</p>
 <h1>Compliance and data residency: decide where data may go</h1>
-<p class="sub">云 GPU 选型不只是价格。数据能不能出境、能不能给第三方处理、出了事谁负责，要在签合同前写清。</p>
+<p class="sub">Choosing cloud GPUs isn’t just about price. Whether data can leave the country, be processed by a third party, and who’s responsible if something goes wrong should be clarified in the contract first.</p>
 </header>
-<div class="sec-nav"><a href="../index.html">← 全部云算力</a><a href="../../index.html">硬件站</a></div>
+<div class="sec-nav"><a href="../index.html">← All cloud computing</a><a href="../../index.html">Hardware site</a></div>
 <div class="sec-body">
-<h2>先分类数据</h2><p>公开数据、内部数据、个人信息、客户数据、敏感行业数据，处理要求不同。个人信息要看收集目的、告知同意、跨境传输与删除机制；客户数据要看合同里的处理者条款。</p><p>把“训练数据 / 推理输入 / 日志 / 模型权重”分开看。日志里可能含 prompt 与用户数据，不能当成普通运维日志。</p>
-<h2>数据驻留与跨境</h2><p>确认服务商在哪个区域存数据、备份到哪、技术支持能看到什么。跨区域复制、灾备、日志汇聚都可能构成跨境传输。</p><p>国内业务优先选境内区域与等保合规；跨境业务要评估目标国家/地区的法律与合同要求，不能只看服务商全球覆盖。</p>
-<h2>合同里要写的五件事</h2><p>数据处理者角色、允许的处理目的、子处理者清单、数据删除与返还、泄露通知时限。还有：服务商能否用你的数据训练自己的模型。</p><p>如果服务商把“匿名化/聚合数据”用于改进服务，要确认匿名化标准与再识别风险；不能默认同意。</p>
-<h2>技术侧的最小动作</h2><p>训练与推理环境隔离；密钥与数据分离；日志脱敏；访问最小权限；出网白名单；模型权重与数据集加密。</p><p>上线前做一次数据流图：数据从哪来、存哪、经过谁、去哪、多久删。数据流图比合规口号有用。</p>
+<h2>First, categorize the data</h2><p>Public data, internal data, personal data, client data, sensitive industry data have different handling requirements. For personal data, check collection purpose, notice and consent, cross-border transfer, and deletion mechanisms; for client data, check the processor clauses in the contract.</p><p>Separate "Training Data / Inference Input / Logs / Model Weights." Logs may contain prompts and user data, so they cannot be treated as regular operations logs.</p>
+<h2>Data residency and cross-border</h2><p>Confirm which region the service provider stores data, where backups are to, and what technical support can see. Cross-region replication, disaster recovery, and log aggregation can all constitute cross-border transfers.</p><p>For domestic business, prioritize domestic regions and compliance with classified insurance; Cross-border business must assess the legal and contractual requirements of the target country/region, not just the global coverage of the service provider.</p>
+<h2>Five things to include in the contract</h2><p>Who processes the data, allowed processing purposes, sub-processor list, data deletion and return, leakage notification deadlines. Also: whether the service provider can use your data to train their own models.</p><p>If a service provider uses 'anonymized/aggregated data' to improve services, you need to check the anonymization standards and re-identification risks; don’t just assume it’s okay.</p>
+<h2>Minimal actions from the tech side</h2><p>Separate training and inference environments; separate keys and data; desensitize logs; minimal access permissions; whitelist outbound network; encrypt model weights and datasets.</p><p>Make a data flow diagram before going live: where the data comes from, where it’s stored, who handles it, where it goes, and when it gets deleted. A data flow diagram is more useful than compliance slogans.</p>
 </div>
-<div class="sec-sources">参考：<a href="https://aws.amazon.com/compliance/" rel="noopener" target="_blank">AWS 合规中心</a> · <a href="https://learn.microsoft.com/azure/compliance/" rel="noopener" target="_blank">Azure 合规文档</a> · <a href="https://www.aliyun.com/product/security/compliance" rel="noopener" target="_blank">阿里云安全合规</a></div>
+<div class="sec-sources">References:<a href="https://aws.amazon.com/compliance/" rel="noopener" target="_blank">AWS Compliance Center</a> · <a href="https://learn.microsoft.com/azure/compliance/" rel="noopener" target="_blank">Azure compliance documents</a> · <a href="https://www.aliyun.com/product/security/compliance" rel="noopener" target="_blank">Alibaba Cloud security compliance</a></div>
 </div>
 </main>
 <footer class="site-footer foot-single">
@@ -140,7 +141,7 @@
 </nav>
 </div>
 </footer>
-<nav aria-label="快捷导航" class="nav-tabbar nav-tabbar-1row">
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
 <a href="https://specul.com/en/"><span aria-hidden="true" class="ti">◎</span>Home</a>
 <a href="https://learn.specul.com/en/"><span aria-hidden="true" class="ti">▤</span>Learn</a>
 <a href="https://tools.specul.com/en/"><span aria-hidden="true" class="ti">◈</span>Tools</a>
