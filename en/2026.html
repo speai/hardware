@@ -4,13 +4,13 @@
 <script src="/brand.js?v=ddc9b84ca3c0"></script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
-<title>Nineteen 2026 specs, with capacity, bandwidth and…</title>
+<title>Twenty-one 2026 specs, with capacity, bandwidth and…</title>
 <meta content="December's Trainium3SR, Trainium4, Kyber Galaxy space compute, DeepSeek Ascend inference and the MI500 teaser, plus earlier MN-Core L2000, Titania…" name="description"/>
 <link href="https://hardware.specul.com/en/2026.html" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="Compute" property="og:site_name"/>
 <meta content="https://hardware.specul.com/en/2026.html" property="og:url"/>
-<meta content="Nineteen 2026 specs, with capacity, bandwidth and…" property="og:title"/>
+<meta content="Twenty-one 2026 specs, with capacity, bandwidth and…" property="og:title"/>
 <meta content="December's Trainium3SR, Trainium4, Kyber Galaxy space compute, DeepSeek Ascend inference and the MI500 teaser, plus earlier MN-Core L2000, Titania…" property="og:description"/>
 <meta content="en_US" property="og:locale"/>
 <meta content="zh_CN" property="og:locale:alternate"/>
@@ -20,8 +20,8 @@
 <link href="/brand.css?v=ddc9b84ca3c0" rel="stylesheet"/>
 <link href="/u26.css?v=d60e521e91f6" rel="stylesheet"/>
 <link href="/site.css" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Nineteen 2026 specs, with capacity, bandwidth and…","description":"December's Trainium3SR, Trainium4, Kyber Galaxy space compute, DeepSeek Ascend inference and the MI500 teaser, plus earlier MN-Core L2000, Titania…","url":"https://hardware.specul.com/en/2026.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
-<meta content="Nineteen 2026 specs, with capacity, bandwidth and…" name="twitter:title"/><meta content="December's Trainium3SR, Trainium4, Kyber Galaxy space compute, DeepSeek Ascend inference and the MI500 teaser, plus earlier MN-Core L2000, Titania…" name="twitter:description"/><link href="https://hardware.specul.com/2026.html" hreflang="zh-CN" rel="alternate"/><link href="https://hardware.specul.com/en/2026.html" hreflang="en" rel="alternate"/><link href="https://hardware.specul.com/2026.html" hreflang="x-default" rel="alternate"/></head>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Twenty-one 2026 specs, with capacity, bandwidth and…","description":"December's Trainium3SR, Trainium4, Kyber Galaxy space compute, DeepSeek Ascend inference and the MI500 teaser, plus earlier MN-Core L2000, Titania…","url":"https://hardware.specul.com/en/2026.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
+<meta content="Twenty-one 2026 specs, with capacity, bandwidth and…" name="twitter:title"/><meta content="December's Trainium3SR, Trainium4, Kyber Galaxy space compute, DeepSeek Ascend inference and the MI500 teaser, plus earlier MN-Core L2000, Titania…" name="twitter:description"/><link href="https://hardware.specul.com/2026.html" hreflang="zh-CN" rel="alternate"/><link href="https://hardware.specul.com/en/2026.html" hreflang="en" rel="alternate"/><link href="https://hardware.specul.com/2026.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
      而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
@@ -96,8 +96,8 @@
 </aside>
 <main id="main">
 <section class="u26-hero"><div class="container">
-<p class="u26-kicker">Hardware · 2026 additions · 2026-12-14</p>
-<h1 class="u26-h1">Nineteen 2026 specs,<br/>with capacity, bandwidth and interconnect kept apart</h1>
+<p class="u26-kicker">Hardware · 2026 additions · 2026-12-17</p>
+<h1 class="u26-h1">Twenty-one 2026 specs,<br/>with capacity, bandwidth and interconnect kept apart</h1>
 <p class="u26-lede">December's Trainium3SR, Trainium4, Kyber Galaxy space compute, DeepSeek Ascend inference and the MI500 teaser, plus earlier MN-Core L2000, Titania, Rubin, B300, MI455X, MI450X, TPU7x and Helios. They are often flattened into “how many TOPS”; this page separates per-GPU capacity, bandwidth, interconnect, rack, development stage and previews.</p>
 <p class="u26-note">Vendor spec pages only; peaks are not measurements, and design targets are not production. NVFP4 and MXFP4 are not cross-compared, and per-GPU is not mixed with rack.</p>
 </div></section>
@@ -144,23 +144,41 @@
 <text class="vz-t-strong" x="140" y="363">AMD Helios</text>
 <text class="vz-t-dim" x="140" y="383">Whole system / chassis</text></svg><figcaption>By release / launch date, newest first; Helios is a rack entry and PFN L2000 is a development milestone.</figcaption></figure>
 <div class="u26-grid">
+<article class="u26-card" id="hygon-dcu-4g-launch">
+<div class="u26-meta"><span class="u26-badge">2026-12-15</span><span class="u26-tag">Domestic compute / formal launch</span></div>
+<h2>Hygon Shensuan-4 DCU-4G launches: 288GB memory, 7.2TB/s, diamond heat spreading</h2>
+<p class="u26-p">Hygon formally launched Shensuan-4 DCU-4G at HAIC 2026 in Beijing on 15 December: a chiplet design with native FP16/FP8 plus MXFP4/NVFP4, 288GB memory and 7.2TB/s memory bandwidth, using a diamond heat-spreading layer and diamond-composite heatsink, offered as a standard accelerator, air-cooled module and liquid-cooled module. It is paired with the HySwitch 2.0 interconnect switch chip, C86-4G/H CPUs, HSL 2.0 open bus and DAS 2.0 (supporting DeepSeek/GLM/Qwen/Kimi/Step/MiniMax). The software stack covers PyTorch/JAX/TensorFlow, vLLM/vllm-hcu, LightOp/AITER/Triton and FlashTrain/TileKernels/DeepEP/Mooncake. At the same event Sugon showed scaleX192 (192 S4000 chips, FP4 1.2 EFLOPS / FP8 0.6 EFLOPS, 55.3TB unified addressing).</p>
+<dl class="u26-dl"><dt>Memory</dt><dd>288GB; 7.2TB/s bandwidth (BAAI on-site summary)</dd><dt>Compute</dt><dd>FP32 98 TF; FP16 1.6 PF; FP8 3.15 PF; MXFP4/NVFP4 6.3 PF (dense/sparse not stated)</dd><dt>Transistors / power</dt><dd>290 billion transistors; 3,000W peak TDP (BAAI summary)</dd><dt>Form</dt><dd>Standard card, air-cooled module, liquid-cooled module</dd><dt>Interconnect</dt><dd>HySwitch 2.0, HSL 2.0; DAS 2.0</dd><dt>Stack</dt><dd>PyTorch/JAX/TF; vLLM/vllm-hcu; AITER/Triton; DeepEP/Mooncake</dd></dl>
+<div class="u26-block"><b>Why it matters</b><p>This fills in the formal-launch details after the 14 December announcement: memory capacity/bandwidth, FP4 compute and cooling now have public numbers, and can be compared side by side with B300 (288GB, 8TB/s, 15PF NVFP4, 1,400W TGP) for procurement.</p></div>
+<div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>On-site specs come from BAAI's summary and media reports; Hygon has not disclosed the HBM generation or foundry. The 6.3 PF FP4 figure does not state dense or sparse and is not directly comparable with B300's 15PF dense; 3,000W TDP and 1,400W TGP are different power measures. The chip is still in customer sampling and ecosystem adaptation, not shipping at scale, with no price or launch date; an LPDDR version is expected in 2027–2028.</p></div>
+<p class="u26-src">Sources：<a href="http://tech.gmw.cn/2026-12/15/content_39154939.htm" rel="noopener" target="_blank">Guangming (12-15)</a> · <a href="https://www.eet-china.com/info/75994.html" rel="noopener" target="_blank">EET-China on-site report</a> · <a href="https://hub.baai.ac.cn/view/60708" rel="noopener" target="_blank">BAAI Hub (on-site specs)</a></p>
+</article>
+<article class="u26-card" id="samsung-hbm4e-2027q1">
+<div class="u26-meta"><span class="u26-badge">2026-12-15</span><span class="u26-tag">Memory / HBM4E</span></div>
+<h2>Samsung HBM4E mass production tipped for March 2027: 12-high 48GB for Vera Rubin Ultra</h2>
+<p class="u26-p">Seoul Economic Daily reported on 15 December, relayed by TechPowerUp and Digitimes, that Samsung has pulled HBM4E mass production forward by about three months to March 2027 to support NVIDIA's Vera Rubin Ultra. A 12-high HBM4E stack is 48GB (33% more than HBM4), with up to 16Gbps per pin and 3.6–4TB/s per stack (reports differ), built on 1c DRAM and a 4nm base die with 16% better energy efficiency and 14% lower thermal resistance; the average selling price is about 15% above HBM4. New P4 cleanroom capacity opens in October 2026 and P5 targets 1H 2028; Samsung mass-produced HBM4 in February 2026 and shipped 12-high HBM4E samples in May 2026.</p>
+<dl class="u26-dl"><dt>Capacity</dt><dd>12-high 48GB (33% above HBM4 8-high 36GB)</dd><dt>Bandwidth</dt><dd>Up to 16Gbps per pin; 3.6–4TB/s per stack (reports differ)</dd><dt>Process</dt><dd>1c DRAM + 4nm base die</dd><dt>Power</dt><dd>16% better efficiency; 14% lower thermal resistance</dd><dt>ASP</dt><dd>About 15% above HBM4</dd><dt>Timeline</dt><dd>Mass production tipped for March 2027 (was 1H 2027); P5 targets 1H 2028</dd></dl>
+<div class="u26-block"><b>Why it matters</b><p>HBM4E is a key bottleneck for the Vera Rubin Ultra generation: 48GB per stack and higher pin rates determine how much context and how many weights fit per GPU. Earlier mass production could raise 2027 supercomputing and inference-cluster supply expectations.</p></div>
+<div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>The report comes from Korean media; neither Samsung nor NVIDIA has officially confirmed it; bandwidth is reported as both 3.6 and 4TB/s; pricing, yields and customer allocation are undisclosed; the production date may move again and is not a procurement commitment.</p></div>
+<p class="u26-src">Sources：<a href="https://www.digitimes.com/news/a20261215VL216/samsung-hbm-hbm4-production-2027.html?chid=10" rel="noopener" target="_blank">Digitimes (12-15)</a> · <a href="https://wap.stockstar.com/detail/IG2026121500017337" rel="noopener" target="_blank">Stockstar</a> · <a href="http://m.toutiao.com/group/7719446179658678834/" rel="noopener" target="_blank">Toutiao relay</a></p>
+</article>
 <article class="u26-card" id="hygon-dcu-4g">
-<div class="u26-meta"><span class="u26-badge">2026-12-14</span><span class="u26-tag"></span></div>
-<h2></h2>
-<p class="u26-p"></p>
-<dl class="u26-dl"><dt></dt><dd></dd><dt></dt><dd></dd><dt></dt><dd></dd><dt></dt><dd></dd></dl>
-<div class="u26-block"><b></b><p></p></div>
-<div class="u26-block u26-boundary"><b></b><p></p></div>
-<p class="u26-src">：<a href="https://static.cninfo.com.cn/finalpage/2026-12-15/1225725460.PDF" rel="noopener" target="_blank"></a></p>
+<div class="u26-meta"><span class="u26-badge">2026-12-14</span><span class="u26-tag">Domestic compute / announcement</span></div>
+<h2>Hygon announces Shensuan-4 DCU-4G and super-node design: chiplet architecture, HSL interconnect, P/D-separated deployment</h2>
+<p class="u26-p">Hygon's 14 December announcement: Shensuan-4 DCU-4G with a super-node design — chiplets, expanded memory bandwidth, HSL coherent interconnect, P/D-separated deployment; samples shipped, formal launch at HAIC on 15 December.</p>
+<dl class="u26-dl"><dt>Architecture</dt><dd>Chiplet</dd><dt>Interconnect</dt><dd>HSL coherent interconnect</dd><dt>Deployment</dt><dd>P/D-separated deployment</dd><dt>Status</dt><dd>Samples shipped; formal launch at HAIC 15 Dec</dd></dl>
+<div class="u26-block"><b>Why it matters</b><p>A next-generation node in the domestic DCU roadmap: P/D separation and the super-node design match mainstream LLM inference deployment; a clear next option for buyers tracking domestic alternatives.</p></div>
+<div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>The announcement is voluntary disclosure; spec details (capacity / bandwidth / power) are not given; 'samples shipped' does not mean production delivery; no performance comparisons provided.</p></div>
+<p class="u26-src">Sources：<a href="https://static.cninfo.com.cn/finalpage/2026-12-15/1225725460.PDF" rel="noopener" target="_blank">Hygon voluntary disclosure announcement (CNINFO PDF, dated 15 Dec)</a></p>
 </article>
 <article class="u26-card" id="palit-rtx-spark-mini-pc">
-<div class="u26-meta"><span class="u26-badge">2026-12-14</span><span class="u26-tag"></span></div>
-<h2></h2>
-<p class="u26-p"></p>
-<dl class="u26-dl"><dt></dt><dd></dd><dt></dt><dd></dd><dt></dt><dd></dd><dt></dt><dd></dd></dl>
-<div class="u26-block"><b></b><p></p></div>
-<div class="u26-block u26-boundary"><b></b><p></p></div>
-<p class="u26-src">：<a href="https://news.qq.com/rain/a/20261214A0HWZV00" rel="noopener" target="_blank"></a></p>
+<div class="u26-meta"><span class="u26-badge">2026-12-14</span><span class="u26-tag">Mini PC / launch</span></div>
+<h2>Palit launches its first mini PC on NVIDIA RTX Spark N1X with 128GB unified memory</h2>
+<p class="u26-p">Palit's 14 December mini PC runs NVIDIA's RTX Spark N1X (20-core Grace plus Blackwell RTX GPU), up to 1 PFLOPS FP4 and 128GB unified memory, with local LLMs via LM Studio/Ollama.</p>
+<dl class="u26-dl"><dt>Chip</dt><dd>RTX Spark N1X: 20-core Grace + Blackwell RTX GPU</dd><dt>Compute</dt><dd>Up to 1 PFLOPS FP4 (vendor figure)</dd><dt>Memory</dt><dd>128GB unified memory</dd><dt>Local LLM</dt><dd>LM Studio / Ollama</dd></dl>
+<div class="u26-block"><b>Why it matters</b><p>It packs the Grace+Blackwell super chip into a mini-PC form factor: 128GB unified memory is the practical threshold for local large models; a new option for local inference without a tower.</p></div>
+<div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>Specs are vendor figures, not measured; no standalone product page found on Palit's site (IT Home report of the official launch); the 1 PFLOPS FP4 figure is a sparse peak — dense training/inference needs separate accounting.</p></div>
+<p class="u26-src">Sources：<a href="https://news.qq.com/rain/a/20261214A0HWZV00" rel="noopener" target="_blank">IT Home via Tencent News (12-14)</a></p>
 </article><article class="u26-card" id="zte-r6910-g4">
 <div class="u26-meta"><span class="u26-badge">2026-12-13</span><span class="u26-tag">Server / RISC-V</span></div>
 <h2>ZTE R6910 G4: first RISC-V enterprise AI server with Everest 200</h2>
