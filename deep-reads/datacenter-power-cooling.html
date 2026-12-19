@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>机房供电与散热：从单机到整机柜，AI 硬件的真实约束 · 深读 — Specul</title>
+  <meta name="description" content="AI 算力扩张的瓶颈常常不在芯片，而在电、冷和机房承重。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。" />
+  <link rel="canonical" href="https://hardware.specul.com/deep-reads/datacenter-power-cooling.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="机房供电与散热：从单机到整机柜，AI 硬件的真实约束 · 深读" />
+  <meta property="og:url" content="https://hardware.specul.com/deep-reads/datacenter-power-cooling.html" />
+  <meta property="og:title" content="机房供电与散热：从单机到整机柜，AI 硬件的真实约束 · 深读 — Specul" />
+  <meta property="og:description" content="AI 算力扩张的瓶颈常常不在芯片，而在电、冷和机房承重。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="theme-color" content="#16121f" />
+  <link rel="icon" type="image/png" href="../assets/brand/dandelion-favicon-site.png" />
+  <link rel="apple-touch-icon" href="../assets/brand/dandelion-apple-touch-site.png" />
+  <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+  <script defer src="../brand.js?v=0f5068992789"></script>
+  <link rel="stylesheet" href="../brand.css?v=0f5068992789" />
+  <link rel="stylesheet" href="../site.css?v=f9ae72d86bb3" />
+  <link rel="alternate" hreflang="zh-CN" href="https://hardware.specul.com/deep-reads/datacenter-power-cooling.html" /><link rel="alternate" hreflang="en" href="https://hardware.specul.com/en/deep-reads/datacenter-power-cooling.html" /><link rel="alternate" hreflang="x-default" href="https://hardware.specul.com/deep-reads/datacenter-power-cooling.html" /><link rel="stylesheet" href="../hub.css?v=5d747705c301" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"机房供电与散热：从单机到整机柜，AI 硬件的真实约束 · 深读 — Specul","description":"AI 算力扩张的瓶颈常常不在芯片，而在电、冷和机房承重。 按主题整理有来源的资料，只做整理与二次发布，不含具体价格与自测排名。","url":"https://hardware.specul.com/deep-reads/datacenter-power-cooling.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+</head>
+<!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
+     同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
+     而内联样式会**赢过任何选择器**，于是主题级覆盖（html[data-theme="light"]{--accent:…}）
+     完全无效：vg 的引擎名在亮色主题下一直是 1.62:1 的金色，就是因为这条内联。
+     现在只保留头部那一处 —— 单一真相源，且可被主题覆盖。
+     ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
+     （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
+<body class="brand-ambient has-tabbar has-tabbar-1row">
+  <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
+  <header class="site-header">
+    <div class="container site-bar">
+      <a class="brand" href="https://specul.com/" title="投机取巧">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name" id="markName" data-zh-name="投机取巧" data-en-name="Speculative Speculation">投机取巧</span>
+          <span class="brand-sub" id="markSub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="站点导航">
+        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
+        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
+        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
+        <a href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a>
+        <a href="https://demos.specul.com/"><span data-zh>作品演示</span><span data-en>Playground</span></a>
+        <a href="https://oss.specul.com/"><span data-zh>开源库</span><span data-en>OSS</span></a>
+        <a href="https://hardware.specul.com/" aria-current="page"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
+        <a href="https://papers.specul.com/"><span data-zh>AI 论文</span><span data-en>AI Papers</span></a>
+        <a href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a>
+        <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
+      </nav>
+      <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+           放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
+           （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
+           链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
+      <span class="nav-tools">
+        <a class="icon-btn" href="https://specul.com/search.html" aria-label="搜索" data-ui-aria-label-zh="搜索" data-ui-aria-label-en="Search" title="搜索全站" data-ui-title-zh="搜索全站" data-ui-title-en="Search all sites"><span aria-hidden="true">⌕</span></a>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">☾</button>
+        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language" title="Switch language">EN</button>
+      </span>
+      <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+           行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
+           无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
+           「导航被藏进一个点了没反应的按钮」。 -->
+      <button class="nav-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </header>
+  <div class="nav-scrim"></div>
+  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="站点导航">
+    <div class="nav-drawer-h">
+      <span class="brand-name"><span data-zh>投机取巧</span><span data-en>Speculative Speculation</span></span>
+      <span class="brand-sub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
+      <button class="nav-dclose" type="button" aria-label="关闭">×</button>
+    </div>
+    <nav class="nav-drawer-list">
+      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://models.specul.com/"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://demos.specul.com/"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://oss.specul.com/"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://hardware.specul.com/" aria-current="page" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://papers.specul.com/"><span><span data-zh>AI 论文</span><span data-en>AI Papers</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://chain.specul.com/"><span><span data-zh>链</span><span data-en>Chain</span></span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
+    </nav>
+    <div class="nav-drawer-foot">
+      <p><span data-zh>内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+      <nav><a href="https://specul.com/legal.html"><span data-zh>法律条款</span><span data-en>Legal terms</span></a></nav>
+    </div>
+  </aside>
+  <main id="main">
+<div class="hub-page">
+<header class="hub-hero">
+  <p class="hub-eyebrow"><span data-zh>出版级深读 · 硬件 · 机房与散热</span><span data-en>Deep read · Hardware · datacentre power and cooling</span></p>
+  <h1 class="hub-title"><span data-zh>机房供电与散热：从单机到整机柜，AI 硬件的真实约束</span><span data-en>Rack power and cooling: the real constraints from single servers to full racks</span></h1>
+  <p class="hub-lede"><span data-zh>AI 算力扩张的瓶颈常常不在芯片，而在电、冷和机房承重。</span><span data-en>AI compute expansion often bottlenecks on power, cooling and floor loading, not chips.</span></p>
+  <p class="hub-meta"><span data-zh>适合谁：企业 IT 基础设施与机房负责人、评估自建或扩容算力的管理者；读完能做：能估算一个机柜方案的电力、散热与机房改造需求，做出可执行与否的判断。；预计 14 分钟。最后核验：2026-12-19。</span><span data-en>Best for: Enterprise IT infrastructure and facility leads, Managers evaluating owned compute expansion; after reading you can: Estimate power, cooling and facility upgrades for a rack plan and judge feasibility.; about 14 minutes. Last checked: 2026-12-19.</span></p>
+</header>
+<nav class="hub-toc" aria-label="On this page"><a href="#answer"><span data-zh>五分钟结论</span><span data-en>Five-minute answer</span></a><a href="#s1"><span data-zh>为什么供电成了瓶颈</span><span data-en>Why power became the bottleneck</span></a><a href="#s2"><span data-zh>散热：风冷的天花板与液冷的选择</span><span data-en>Cooling: air limits and liquid options</span></a><a href="#s3"><span data-zh>怎样估算一个方案的机房需求</span><span data-en>Estimating facility needs for a plan</span></a><a href="#s4"><span data-zh>自建、托管还是租云：先过机房这一关</span><span data-en>Build, colocate or rent: pass the facility gate first</span></a><a href="#s5"><span data-zh>容易被忽略的细节</span><span data-en>Often-missed details</span></a><a href="#fail"><span data-zh>失败边界</span><span data-en>Failure boundaries</span></a><a href="#next"><span data-zh>下一步</span><span data-en>Next steps</span></a><a href="#sources"><span data-zh>来源</span><span data-en>Sources</span></a></nav>
+<section class="hub-answer" id="answer"><h2><span data-zh>五分钟结论</span><span data-en>Five-minute answer</span></h2><ul><li><span data-zh>高密度推理与训练机柜的功率远超传统机柜，必须先问机房能不能供上电。</span><span data-en>High-density racks draw far more than traditional ones; check whether the facility can supply power first.</span></li><li><span data-zh>风冷有上限，高功率密度转向液冷（冷板或浸没）。</span><span data-en>Air cooling has limits; high power density pushes to liquid cooling.</span></li><li><span data-zh>扩容是一个系统工程：电力、制冷、承重、消防、网络缺一不可。</span><span data-en>Expansion is systems work: power, cooling, floor loading, fire safety and network together.</span></li><li><span data-zh>租赁云算力或托管机房常比自建改造机房更快。</span><span data-en>Renting cloud or colocation is often faster than renovating your own facility.</span></li></ul></section>
+<section class="hub-section" id="s1"><h2 class="hub-h2"><span data-zh>为什么供电成了瓶颈</span><span data-en>Why power became the bottleneck</span></h2><p class="lede"><span data-zh>传统企业机柜通常按每柜几千瓦设计，而面向大模型的加速服务器单机就是数千瓦级，整机柜方案（如 GB300 NVL72、Vera Rubin NVL72 这类机柜级系统）把几十块加速卡和 CPU 装进一柜，功率可达传统机柜的十倍以上。</span><span data-en>Traditional enterprise racks are designed for a few kilowatts; an LLM accelerator server alone can draw several. Rack-scale systems such as GB300 NVL72 or Vera Rubin NVL72 pack dozens of accelerators and CPUs, drawing many times a traditional rack.</span></p><p class="lede"><span data-zh>功率上去后，一系列问题接踵而至：机房配电容量是否足够、供电接口与线缆是否支持、UPS 与柴发能否承担、机柜承重与走线是否合理、附近是否有扩容空间。很多项目卡在“买了机器放不下”。</span><span data-en>With higher power come questions: distribution capacity, connectors and cabling, UPS and generators, floor loading and cabling, spare space. Many projects stall on “we bought it but cannot install it”.</span></p></section><section class="hub-section" id="s2"><h2 class="hub-h2"><span data-zh>散热：风冷的天花板与液冷的选择</span><span data-en>Cooling: air limits and liquid options</span></h2><p class="lede"><span data-zh>风冷依靠风扇把热量带到机房空调，散热能力受空气比热容和风量限制；当单柜功率密度上升到几十千瓦以上，风冷要么效果不足，要么噪音与风扇功耗大幅上升。</span><span data-en>Air cooling moves heat to CRAC units via fans, limited by air heat capacity and airflow. Above tens of kilowatts per rack it becomes insufficient or needs loud, power-hungry fans.</span></p><p class="lede"><span data-zh>液冷主要有两种：冷板式（冷却液通过贴合芯片的冷板带走热量，改造相对小）和浸没式（整机浸入不导电液体，散热能力最强但维护流程完全不同）。选哪种取决于机柜密度、机房条件与运维能力。</span><span data-en>Liquid cooling comes as cold plates (coolant through plates on chips, modest retrofit) or immersion (whole server in dielectric fluid, strongest but different operations). Choice depends on rack density, facility and ops.</span></p></section><section class="hub-section" id="s3"><h2 class="hub-h2"><span data-zh>怎样估算一个方案的机房需求</span><span data-en>Estimating facility needs for a plan</span></h2><p class="lede"><span data-zh>第一步算设备总功耗：加速卡、CPU、内存、存储、网卡与风扇的额定功率之和，再乘一个冗余系数。第二步算制冷需求：制冷量至少要覆盖设备功耗加机房环境，冷却方式按功率密度选择。第三步算配电：单柜电流、插座类型、UPS 后备时间与空调供电。第四步看物理：承重、高度、走线架与消防。</span><span data-en>First total equipment power: accelerators, CPUs, memory, storage, NICs and fans, times a redundancy factor. Second cooling load at least covering equipment plus environment. Third distribution: per-rack current, connectors, UPS runtime and cooling power. Fourth physical: floor loading, height, trays and fire safety.</span></p><p class="lede"><span data-zh>还要考虑 PUE（电能使用效率）：机房制冷与配电损耗占总支出的比例越高，长期运行影响越大。高密度液冷方案往往能把 PUE 做得更低，但改造前期投入与运维复杂度也更高。</span><span data-en>Also weigh PUE: the share of power lost to cooling and distribution grows over time. High-density liquid cooling can lower PUE but adds retrofit cost and operational complexity.</span></p></section><section class="hub-section" id="s4"><h2 class="hub-h2"><span data-zh>自建、托管还是租云：先过机房这一关</span><span data-en>Build, colocate or rent: pass the facility gate first</span></h2><p class="lede"><span data-zh>如果现有机房无法支撑目标功率密度，通常有三条路：一是改造机房（时间长、投入大）；二是租用托管机房（Colocation）按机柜功率计费；三是直接租用云 GPU 或整机柜云服务。三条路没有绝对优劣，取决于数据合规、使用时长与团队能力。</span><span data-en>If the existing facility cannot support the density, options are renovating (slow, costly), colocation billed by rack power, or renting cloud GPUs or rack-scale cloud services. Fit depends on compliance, duration and team.</span></p><p class="lede"><span data-zh>决策前先回答：数据是否可以离开自有设施？负载是否是长期稳定高利用率？团队是否能维护液冷与高功率配电？三个问题有两个答“否”，通常应优先考虑云或托管。</span><span data-en>Ask first: may data leave your facility? Is load steady and high-utilisation? Can the team maintain liquid cooling and high-power distribution? Two “no” answers usually favour cloud or colocation.</span></p></section><section class="hub-section" id="s5"><h2 class="hub-h2"><span data-zh>容易被忽略的细节</span><span data-en>Often-missed details</span></h2><p class="lede"><span data-zh>噪音：高功率风冷服务器的风扇声非常大，不适合放在办公区。网络：多卡多机训练需要高速互联线缆与交换机端口，机房布线要提前规划。冗余：单路供电、单台空调故障时的降级策略要事先演练。</span><span data-en>Noise: high-power air-cooled servers are loud and unsuited to offices. Network: multi-node training needs fast links and switch ports planned ahead. Redundancy: rehearse degraded modes for single-feed or single-cooler failures.</span></p><p class="lede"><span data-zh>设备交付与验收：高功率设备进场要核对电梯、门宽、地面承重与吊装通道。维保：冷板与液冷回路需要定期检查漏液与冷却液状态，属于新的运维技能。</span><span data-en>Delivery and acceptance: check lifts, door widths, floor loading and hoisting routes. Maintenance: cold plates and loops need leak and coolant checks—new operational skills.</span></p></section>
+
+<section class="hub-section" id="fail"><h2 class="hub-h2"><span data-zh>失败边界与常见误读</span><span data-en>Failure boundaries and misreadings</span></h2><section class="hub-checklist"><h2><span data-zh>这些情况会失效</span><span data-en>Where this breaks</span></h2><ul><li><span data-zh>机柜功率超了配电容量，机器一上电就跳闸。</span><span data-en>Rack power exceeds distribution capacity and trips breakers.</span></li><li><span data-zh>按风冷设计的机房塞进液冷机柜，接口与排液全没准备。</span><span data-en>Putting liquid-cooled racks into an air-cooled room with no plumbing or drainage.</span></li><li><span data-zh>低估多机训练的网络端口与布线成本。</span><span data-en>Underestimating network ports and cabling for multi-node training.</span></li><li><span data-zh>只算硬件采购，不算机房改造与运维人力。</span><span data-en>Counting hardware only, not facility upgrades and operations staff.</span></li></ul></section></section>
+<aside class="hub-boundary"><h2><span data-zh>边界与不适用</span><span data-en>Boundaries and non-goals</span></h2><p><span data-zh>本页不提供具体设备的功耗报价或施工方案；机房改造必须由专业设计单位与电力、消防主管部门按当地规范审核。</span><span data-en>No power quotes or construction plans; facility work needs professional designers and local code review.</span></p></aside>
+<section class="hub-section" id="next"><h2 class="hub-h2"><span data-zh>下一步</span><span data-en>Next steps</span></h2><div class="hub-cards"><a class="hub-card" href="https://hardware.specul.com/deep-reads/datacenter-power-cooling.html"><b><span data-zh>机房供电与散热：从单机到整机柜，AI 硬件的真实约束</span><span data-en>Rack power and cooling: the real constraints from single servers to full racks</span></b><span><span data-zh>硬件算力 · 传统企业机柜通常按每柜几千瓦设计，而面向大模型的加速服务器单机就是数千瓦级，整机柜方案（如 GB300 NVL…</span><span data-en>Compute · Traditional enterprise racks are designed for a few kilowatts; an LLM…</span></span></a><a class="hub-card" href="https://hardware.specul.com/en/deep-reads/datacenter-power-cooling.html"><b><span data-zh>机房供电与散热：从单机到整机柜，AI 硬件的真实约束</span><span data-en>Rack power and cooling: the real constraints from single servers to full racks</span></b><span><span data-zh>硬件算力 · 传统企业机柜通常按每柜几千瓦设计，而面向大模型的加速服务器单机就是数千瓦级，整机柜方案（如 GB300 NVL…</span><span data-en>Compute · Traditional enterprise racks are designed for a few kilowatts; an LLM…</span></span></a><a class="hub-card" href="https://hardware.specul.com/en/nvidia-gb300-nvl72.html"><b><span data-zh>NVIDIA GB300 NVL72</span><span data-en>NVIDIA GB300 NVL72</span></b><span><span data-zh>硬件算力 · ← Back to Compute</span><span data-en>Compute · ← Back to Compute</span></span></a><a class="hub-card" href="https://models.specul.com/guides/edge-deployment.html"><b><span data-zh>端侧部署：带宽、量化与功耗的三重约束</span><span data-en>Edge deployment: bandwidth, quantisation and power</span></b><span><span data-zh>模型 · 端侧不是「小一号的服务器」。内存带宽、功耗和散热先于算力成为上限。选型要按 token/s、内存峰值和持续功耗…</span><span data-en>Models · An edge device is not a small server: memory bandwidth, power and coo…</span></span></a><a class="hub-card" href="https://nav.specul.com/#i-nvidia-dgx-spark"><b><span data-zh>NVIDIA DGX Spark</span><span data-en>NVIDIA DGX Spark</span></b><span><span data-zh>AI 导航 · </span><span data-en>Directory · </span></span></a><a class="hub-card" href="https://models.specul.com/closed/grok/"><b><span data-zh>Grok（闭源 API）</span><span data-en>Grok (closed API)</span></b><span><span data-zh>模型 · 闭源旗舰线（代码与 agentic 向）：官方文档规格直抄。诚实标注：2026-10-20 快照里官方文档页自…</span><span data-en>Models · A closed flagship line (code and agentic focus): specs copied from of…</span></span></a></div></section>
+<section class="hub-section hub-related"><h2 class="hub-h2"><span data-zh>同主题延伸</span><span data-en>Related reading</span></h2><div class="hub-cards"><a class="hub-card" href="https://hardware.specul.com/deep-reads/datacenter-power-cooling.html"><b><span data-zh>机房供电与散热：从单机到整机柜，AI 硬件的真实约束</span><span data-en>Rack power and cooling: the real constraints from single servers to full racks</span></b><span><span data-zh>硬件算力 · 传统企业机柜通常按每柜几千瓦设计，而面向大模型的加速服务器单机就是数千瓦级，整机柜方案（如 GB300 NVL…</span><span data-en>Compute · Traditional enterprise racks are designed for a few kilowatts; an LLM…</span></span></a><a class="hub-card" href="https://hardware.specul.com/en/deep-reads/datacenter-power-cooling.html"><b><span data-zh>机房供电与散热：从单机到整机柜，AI 硬件的真实约束</span><span data-en>Rack power and cooling: the real constraints from single servers to full racks</span></b><span><span data-zh>硬件算力 · 传统企业机柜通常按每柜几千瓦设计，而面向大模型的加速服务器单机就是数千瓦级，整机柜方案（如 GB300 NVL…</span><span data-en>Compute · Traditional enterprise racks are designed for a few kilowatts; an LLM…</span></span></a><a class="hub-card" href="https://hardware.specul.com/en/nvidia-gb300-nvl72.html"><b><span data-zh>NVIDIA GB300 NVL72</span><span data-en>NVIDIA GB300 NVL72</span></b><span><span data-zh>硬件算力 · ← Back to Compute</span><span data-en>Compute · ← Back to Compute</span></span></a><a class="hub-card" href="https://models.specul.com/guides/edge-deployment.html"><b><span data-zh>端侧部署：带宽、量化与功耗的三重约束</span><span data-en>Edge deployment: bandwidth, quantisation and power</span></b><span><span data-zh>模型 · 端侧不是「小一号的服务器」。内存带宽、功耗和散热先于算力成为上限。选型要按 token/s、内存峰值和持续功耗…</span><span data-en>Models · An edge device is not a small server: memory bandwidth, power and coo…</span></span></a><a class="hub-card" href="https://nav.specul.com/#i-nvidia-dgx-spark"><b><span data-zh>NVIDIA DGX Spark</span><span data-en>NVIDIA DGX Spark</span></b><span><span data-zh>AI 导航 · </span><span data-en>Directory · </span></span></a><a class="hub-card" href="https://models.specul.com/closed/grok/"><b><span data-zh>Grok（闭源 API）</span><span data-en>Grok (closed API)</span></b><span><span data-zh>模型 · 闭源旗舰线（代码与 agentic 向）：官方文档规格直抄。诚实标注：2026-10-20 快照里官方文档页自…</span><span data-en>Models · A closed flagship line (code and agentic focus): specs copied from of…</span></span></a></div></section>
+<section class="hub-section" id="more"><h2 class="hub-h2"><span data-zh>本站更多深读</span><span data-en>More deep reads on this site</span></h2><div class="hub-cards"><a class="hub-card" href="index.html"><b><span data-zh>本站全部出版级深读</span><span data-en>All deep reads on this site</span></b><span><span data-zh>按主题查看本站所有深读长文</span><span data-en>Browse every deep read on this site by topic</span></span></a><a class="hub-card" href="edge-inference-tradeoffs.html"><b><span data-zh>端侧推理的取舍：把模型塞进手机、笔电与边缘盒子</span><span data-en>Edge inference trade-offs: fitting models into phones, laptops and edge boxes</span></b><span><span data-zh>深读 · 约 14 分钟</span><span data-en>Deep read · about 14 minutes</span></span></a><a class="hub-card" href="gpu-memory-bandwidth-roofline.html"><b><span data-zh>显存、带宽与 Roofline：为什么大模型推理总卡在“搬数据”</span><span data-en>Memory, bandwidth and roofline: why LLM inference is often data movement bound</span></b><span><span data-zh>深读 · 约 14 分钟</span><span data-en>Deep read · about 14 minutes</span></span></a></div></section>
+<section class="hub-sources" id="sources" aria-label="Sources"><h2><span data-zh>来源与核验</span><span data-en>Sources and verification</span></h2><p class="hub-meta"><span data-zh>来源等级：A/B（官方/论文一手优先）；最后核验：2026-12-19。外部页面内容可能更新，关键结论请回原文核对。</span><span data-en>Source grade: A/B (official/primary first); last checked: 2026-12-19. External pages may change; verify key claims at the original source.</span></p><ul><li><a href="https://www.nvidia.com/en-us/data-center/gb300-nvl72/" rel="noopener" target="_blank">NVIDIA GB300 NVL72 页</a></li><li><a href="https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/" rel="noopener" target="_blank">NVIDIA Vera Rubin NVL72 页</a></li><li><a href="https://www.opencompute.org/projects" rel="noopener" target="_blank">Open Compute Project 数据中心规范</a></li><li><a href="https://uptimeinstitute.com/tiers" rel="noopener" target="_blank">Uptime Institute：数据中心 Tier 标准</a></li></ul></section>
+</div>
+  </main>
+  <footer class="site-footer foot-single">
+    <div class="container foot-line">
+      <div class="foot-brand">
+        <span class="foot-brand-main">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
+        </span>
+        <span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
+      </div>
+      <nav class="foot-sites" aria-label="Footer site links">
+        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://papers.specul.com/"><span data-zh>论文</span><span data-en>Papers</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a><span class="sep site-sep" aria-hidden="true">·</span>
+        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
+      </nav>
+      <nav class="foot-legal" aria-label="Legal and corrections">
+        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
+        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a><span class="sep" aria-hidden="true">·</span>
+        <a href="https://specul.com/correct.html"><span data-zh>纠错</span><span data-en>Corrections</span></a>
+      </nav>
+    </div>
+  </footer>
+<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
+    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
+    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
+    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
+    <a href="https://models.specul.com/"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
+    <a href="https://demos.specul.com/"><span class="ti" aria-hidden="true">▷</span><span data-zh>演示</span><span data-en>Demos</span></a>
+    <a href="https://oss.specul.com/"><span class="ti" aria-hidden="true">▧</span><span data-zh>开源</span><span data-en>OSS</span></a>
+    <a href="https://hardware.specul.com/" aria-current="page"><span class="ti" aria-hidden="true">▣</span><span data-zh>算力</span><span data-en>Chips</span></a>
+    <a href="https://papers.specul.com/"><span class="ti" aria-hidden="true">▥</span><span data-zh>论文</span><span data-en>Papers</span></a>
+    <a href="https://chain.specul.com/"><span class="ti" aria-hidden="true">◇</span><span data-zh>链</span><span data-en>Chain</span></a>
+    <a href="https://nav.specul.com/" data-nav-group="external"><span class="ti" aria-hidden="true">↗</span><span data-zh>导航</span><span data-en>Nav</span></a>
+</nav>
+</body>
+</html>
