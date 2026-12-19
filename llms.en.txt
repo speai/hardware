@@ -2,7 +2,7 @@
 
 > A fact directory organised by category, with an official source on every entry. Built for quick lookups.
 
-74 entries.
+112 entries.
 
 - [Directory](https://hardware.specul.com/index.html)
 - [How to use](https://hardware.specul.com/about.html)
@@ -81,3 +81,41 @@
 - [MemryX MX3+](https://hardware.specul.com/memryx-mx3-plus.html) — Answers how much larger MX3+ is than MX3 and when it arrives. The vendor gives r
 - [Weiyun 1000Pro](https://hardware.specul.com/weiyun-1000pro.html) — Answers whether a 2U box can run an 800B-class model locally. Official figures: 
 - [Weiyun 1000Ultra](https://hardware.specul.com/weiyun-1000ultra.html) — Answers whether a 3.2T-class model can run fully parameter-resident on one machi
+- [Unitree H1 humanoid robot](https://hardware.specul.com/unitree-h1.html) — Answers size, weight and locomotion for a full-size research humanoid: about 180
+- [Boston Dynamics Atlas (electric)](https://hardware.specul.com/boston-dynamics-atlas.html) — Answers what the all-electric Atlas is for: a research platform with Toyota Rese
+- [Figure 02 humanoid robot](https://hardware.specul.com/figure-02.html) — Answers Figure 02 positioning and form: an all-electric bipedal humanoid aimed a
+- [Agility Robotics Digit](https://hardware.specul.com/agility-digit.html) — Answers Digit form and positioning: a headless biped with arms designed for ware
+- [Fourier GR-2](https://hardware.specul.com/fourier-gr-2.html) — Answers public spec claims for Fourier GR-2: 175 cm, about 65 kg, 53 DoF and rou
+- [Apptronik Apollo humanoid](https://hardware.specul.com/apptronik-apollo.html) — Answers Apollo positioning: a bipedal humanoid with swappable batteries, claimed
+- [1X NEO humanoid](https://hardware.specul.com/1x-neo.html) — Answers the home-oriented lightweight humanoid position: low inertia and human s
+- [Intel RealSense D435i depth camera](https://hardware.specul.com/intel-realsense-d435i.html) — Answers a USB stereo depth camera with IMU: roughly 0.2–10 m range, 87°×58° dept
+- [Luxonis OAK-D Pro spatial AI camera](https://hardware.specul.com/luxonis-oak-d-pro.html) — Answers a camera that runs vision models on-device: OAK-D Pro uses active infrar
+- [Livox Mid-360 lidar](https://hardware.specul.com/livox-mid-360.html) — Answers a lightweight 3D lidar for mobile robots and drones: 360° horizontal, -7
+- [SICK nanoScan3 safety laser scanner](https://hardware.specul.com/sick-nanoscan3.html) — Answers safety-field protection for AGVs and AMRs: 275° scan angle and up to abo
+- [Basler ace 2 industrial camera](https://hardware.specul.com/basler-ace-2.html) — Answers area-scan cameras for inspection and positioning: ace 2 covers GigE and 
+- [FLIR Blackfly S machine vision camera](https://hardware.specul.com/flir-blackfly-s.html) — Answers compact machine-vision specs: Blackfly S offers USB3/GigE versions and m
+- [Velodyne Puck VLP-16 lidar](https://hardware.specul.com/velodyne-vlp-16.html) — Answers the classic 16-beam mechanical lidar: 360° by ±15°, 100 m nominal range,
+- [NVIDIA NVSwitch and NVLink interconnect](https://hardware.specul.com/nvidia-nvswitch.html) — Answers in-node GPU scale-up: NVLink offers higher GPU-to-GPU bandwidth than PCI
+- [NVIDIA ConnectX-7 SmartNIC](https://hardware.specul.com/nvidia-connectx-7.html) — Answers NIC selection for AI clusters: ConnectX-7 supports up to 400 Gb/s, Infin
+- [NVIDIA Quantum-2 InfiniBand (NDR)](https://hardware.specul.com/nvidia-quantum-2-ndr.html) — Answers InfiniBand switching for large training clusters: Quantum-2 NDR provides
+- [Broadcom Tomahawk 5 Ethernet switch silicon](https://hardware.specul.com/broadcom-tomahawk-5.html) — Answers AI data-centre Ethernet silicon: Tomahawk 5 offers 51.2 Tb/s switching c
+- [Compute Express Link 3.0 specification](https://hardware.specul.com/cxl-3-0.html) — Answers memory expansion and pooling standards: CXL 3.0 builds cache coherency o
+- [Ultra Ethernet Consortium specification](https://hardware.specul.com/ultra-ethernet-consortium.html) — Answers new AI Ethernet standards: UEC adds multipath and congestion-control cap
+- [SK hynix HBM3E 12-high](https://hardware.specul.com/sk-hynix-hbm3e-12hi.html) — Answers AI accelerator memory capacity and bandwidth: 12-high HBM3E offers 36 GB
+- [Micron HBM3E](https://hardware.specul.com/micron-hbm3e.html) — Answers HBM3E supply and specs: Micron HBM3E offers 8-Hi/12-Hi stacks up to 36 G
+- [Samsung PM1743 PCIe 5.0 enterprise SSD](https://hardware.specul.com/samsung-pm1743.html) — Answers PCIe 5.0 enterprise SSD specs: PM1743 uses PCIe 5.0 x4 with up to 15.36 
+- [Solidigm D5-P5336 QLC SSD](https://hardware.specul.com/solidigm-d5-p5336.html) — Answers capacity-oriented read-heavy storage: D5-P5336 uses QLC with up to 61.44
+- [Kioxia CM7 PCIe 5.0 enterprise SSD](https://hardware.specul.com/kioxia-cm7.html) — Answers PCIe 5.0 TLC enterprise SSD positioning: the CM7 series reaches about 30
+- [Samsung CXL Memory Module (CMM-D)](https://hardware.specul.com/samsung-cmm-d.html) — Answers CXL memory expanders: they add server memory capacity over CXL for capac
+- [Vertiv Liebert XDU coolant distribution unit](https://hardware.specul.com/vertiv-liebert-xdu.html) — Answers what a CDU does: it exchanges heat, filters and monitors between the ser
+- [Schneider Electric Uniflair chilled-water cooling](https://hardware.specul.com/schneider-uniflair-chilled-water.html) — Answers room-level cooling: Uniflair offers chilled-water and DX precision air c
+- [GRC ICX immersion cooling system](https://hardware.specul.com/grc-icx.html) — Answers immersion cooling positioning: GRC ICX uses single-phase immersion with 
+- [Submer SmartPod immersion cooling pod](https://hardware.specul.com/submer-smartpod.html) — Answers modular immersion pods: Submer SmartPod packages tanks, heat exchange an
+- [Open Compute Project cold plate specification](https://hardware.specul.com/ocp-cold-plate.html) — Answers liquid-cooling interoperability: OCP Cooling Environments publishes open
+- [NVIDIA Jetson AGX Orin](https://hardware.specul.com/nvidia-jetson-agx-orin.html) — Answers robotics/edge-server compute: AGX Orin claims up to 275 TOPS INT8, 12 Co
+- [NVIDIA Jetson Orin Nano Super Developer Kit](https://hardware.specul.com/nvidia-jetson-orin-nano.html) — Answers entry edge-AI specs: Orin Nano Super claims 67 TOPS, 8 GB memory and 7–2
+- [Qualcomm Snapdragon X Elite laptop platform](https://hardware.specul.com/qualcomm-snapdragon-x-elite.html) — Answers Windows-on-Arm local AI laptops: X Elite claims a 45 TOPS Hexagon NPU fo
+- [Intel Core Ultra Series 2 (Lunar Lake)](https://hardware.specul.com/intel-core-ultra-series-2.html) — Answers x86 thin-laptop local AI: Core Ultra Series 2 (Lunar Lake) brings NPU 4 
+- [Apple M4 Pro (Mac endpoint)](https://hardware.specul.com/apple-m4-pro.html) — Answers Mac local inference hardware: M4 Pro offers up to 14 CPU cores, 20 GPU c
+- [Open Compute Project ORV3 rack power architecture](https://hardware.specul.com/ocp-orv3-power.html) — Answers open specs for high-density rack power: OCP Open Rack V3 defines 48V pow
+- [Raspberry Pi AI Kit (Hailo-8L)](https://hardware.specul.com/raspberry-pi-ai-kit.html) — Answers a low-cost vision AI edge kit: Raspberry Pi AI Kit connects a Hailo-8L t

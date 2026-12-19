@@ -77,6 +77,44 @@
   <url><loc>https://hardware.specul.com/memryx-mx3-plus.html</loc></url>
   <url><loc>https://hardware.specul.com/weiyun-1000pro.html</loc></url>
   <url><loc>https://hardware.specul.com/weiyun-1000ultra.html</loc></url>
+  <url><loc>https://hardware.specul.com/unitree-h1.html</loc></url>
+  <url><loc>https://hardware.specul.com/boston-dynamics-atlas.html</loc></url>
+  <url><loc>https://hardware.specul.com/figure-02.html</loc></url>
+  <url><loc>https://hardware.specul.com/agility-digit.html</loc></url>
+  <url><loc>https://hardware.specul.com/fourier-gr-2.html</loc></url>
+  <url><loc>https://hardware.specul.com/apptronik-apollo.html</loc></url>
+  <url><loc>https://hardware.specul.com/1x-neo.html</loc></url>
+  <url><loc>https://hardware.specul.com/intel-realsense-d435i.html</loc></url>
+  <url><loc>https://hardware.specul.com/luxonis-oak-d-pro.html</loc></url>
+  <url><loc>https://hardware.specul.com/livox-mid-360.html</loc></url>
+  <url><loc>https://hardware.specul.com/sick-nanoscan3.html</loc></url>
+  <url><loc>https://hardware.specul.com/basler-ace-2.html</loc></url>
+  <url><loc>https://hardware.specul.com/flir-blackfly-s.html</loc></url>
+  <url><loc>https://hardware.specul.com/velodyne-vlp-16.html</loc></url>
+  <url><loc>https://hardware.specul.com/nvidia-nvswitch.html</loc></url>
+  <url><loc>https://hardware.specul.com/nvidia-connectx-7.html</loc></url>
+  <url><loc>https://hardware.specul.com/nvidia-quantum-2-ndr.html</loc></url>
+  <url><loc>https://hardware.specul.com/broadcom-tomahawk-5.html</loc></url>
+  <url><loc>https://hardware.specul.com/cxl-3-0.html</loc></url>
+  <url><loc>https://hardware.specul.com/ultra-ethernet-consortium.html</loc></url>
+  <url><loc>https://hardware.specul.com/sk-hynix-hbm3e-12hi.html</loc></url>
+  <url><loc>https://hardware.specul.com/micron-hbm3e.html</loc></url>
+  <url><loc>https://hardware.specul.com/samsung-pm1743.html</loc></url>
+  <url><loc>https://hardware.specul.com/solidigm-d5-p5336.html</loc></url>
+  <url><loc>https://hardware.specul.com/kioxia-cm7.html</loc></url>
+  <url><loc>https://hardware.specul.com/samsung-cmm-d.html</loc></url>
+  <url><loc>https://hardware.specul.com/vertiv-liebert-xdu.html</loc></url>
+  <url><loc>https://hardware.specul.com/schneider-uniflair-chilled-water.html</loc></url>
+  <url><loc>https://hardware.specul.com/grc-icx.html</loc></url>
+  <url><loc>https://hardware.specul.com/submer-smartpod.html</loc></url>
+  <url><loc>https://hardware.specul.com/ocp-cold-plate.html</loc></url>
+  <url><loc>https://hardware.specul.com/nvidia-jetson-agx-orin.html</loc></url>
+  <url><loc>https://hardware.specul.com/nvidia-jetson-orin-nano.html</loc></url>
+  <url><loc>https://hardware.specul.com/qualcomm-snapdragon-x-elite.html</loc></url>
+  <url><loc>https://hardware.specul.com/intel-core-ultra-series-2.html</loc></url>
+  <url><loc>https://hardware.specul.com/apple-m4-pro.html</loc></url>
+  <url><loc>https://hardware.specul.com/ocp-orv3-power.html</loc></url>
+  <url><loc>https://hardware.specul.com/raspberry-pi-ai-kit.html</loc></url>
   <url><loc>https://hardware.specul.com/cloud/aliyun.html</loc></url>
   <url><loc>https://hardware.specul.com/cloud/aws.html</loc></url>
   <url><loc>https://hardware.specul.com/cloud/azure.html</loc></url>
@@ -117,7 +155,9 @@
   <url><loc>https://hardware.specul.com/use-cases.html</loc></url>
   <url><loc>https://hardware.specul.com/en/use-cases.html</loc></url>
   <url><loc>https://hardware.specul.com/2026.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/1x-neo.html</loc></url>
   <url><loc>https://hardware.specul.com/en/about.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/agility-digit.html</loc></url>
   <url><loc>https://hardware.specul.com/en/amd-helios.html</loc></url>
   <url><loc>https://hardware.specul.com/en/amd-instinct-mi210.html</loc></url>
   <url><loc>https://hardware.specul.com/en/amd-instinct-mi300x.html</loc></url>
@@ -128,7 +168,9 @@
   <url><loc>https://hardware.specul.com/en/amd-radeon-rx-9060-xt-16gb.html</loc></url>
   <url><loc>https://hardware.specul.com/en/amd-radeon-rx-9070-xt.html</loc></url>
   <url><loc>https://hardware.specul.com/en/amd-ryzen-ai-max-plus-395.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/apple-m4-pro.html</loc></url>
   <url><loc>https://hardware.specul.com/en/apple-m5-ultra.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/apptronik-apollo.html</loc></url>
   <url><loc>https://hardware.specul.com/en/aws-ec2-p5-48xlarge.html</loc></url>
   <url><loc>https://hardware.specul.com/en/aws-ec2-p5-4xlarge.html</loc></url>
   <url><loc>https://hardware.specul.com/en/aws-ec2-p6-b200.html</loc></url>
@@ -139,8 +181,15 @@
   <url><loc>https://hardware.specul.com/en/axelera-titania.html</loc></url>
   <url><loc>https://hardware.specul.com/en/azure-nd-gb200-v6.html</loc></url>
   <url><loc>https://hardware.specul.com/en/azure-nd-h100-v5.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/basler-ace-2.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/boston-dynamics-atlas.html</loc></url>
   <url><loc>https://hardware.specul.com/en/boston-dynamics-spot.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/broadcom-tomahawk-5.html</loc></url>
   <url><loc>https://hardware.specul.com/en/cerebras-wse3t.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/cxl-3-0.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/figure-02.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/flir-blackfly-s.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/fourier-gr-2.html</loc></url>
   <url><loc>https://hardware.specul.com/en/google-tpu-8i-max.html</loc></url>
   <url><loc>https://hardware.specul.com/en/google-tpu-8i.html</loc></url>
   <url><loc>https://hardware.specul.com/en/google-tpu-8t.html</loc></url>
@@ -148,16 +197,24 @@
   <url><loc>https://hardware.specul.com/en/google-tpu-v5e.html</loc></url>
   <url><loc>https://hardware.specul.com/en/google-tpu-v6e.html</loc></url>
   <url><loc>https://hardware.specul.com/en/google-tpu7x.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/grc-icx.html</loc></url>
   <url><loc>https://hardware.specul.com/en/groq-lpu.html</loc></url>
   <url><loc>https://hardware.specul.com/en/hailo-8.html</loc></url>
   <url><loc>https://hardware.specul.com/en/</loc></url>
+  <url><loc>https://hardware.specul.com/en/intel-core-ultra-series-2.html</loc></url>
   <url><loc>https://hardware.specul.com/en/intel-gaudi3.html</loc></url>
   <url><loc>https://hardware.specul.com/en/intel-gpu-d270.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/intel-realsense-d435i.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/kioxia-cm7.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/livox-mid-360.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/luxonis-oak-d-pro.html</loc></url>
   <url><loc>https://hardware.specul.com/en/memryx-mx3-plus.html</loc></url>
   <url><loc>https://hardware.specul.com/en/meta-mtia-300-500.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/micron-hbm3e.html</loc></url>
   <url><loc>https://hardware.specul.com/en/microsoft-maia-200.html</loc></url>
   <url><loc>https://hardware.specul.com/en/nvidia-a100-80gb-sxm.html</loc></url>
   <url><loc>https://hardware.specul.com/en/nvidia-b300.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/nvidia-connectx-7.html</loc></url>
   <url><loc>https://hardware.specul.com/en/nvidia-dgx-b200.html</loc></url>
   <url><loc>https://hardware.specul.com/en/nvidia-dgx-spark-hpc-kit.html</loc></url>
   <url><loc>https://hardware.specul.com/en/nvidia-dgx-spark.html</loc></url>
@@ -174,9 +231,13 @@
   <url><loc>https://hardware.specul.com/en/nvidia-h200-nvl.html</loc></url>
   <url><loc>https://hardware.specul.com/en/nvidia-h200-sxm.html</loc></url>
   <url><loc>https://hardware.specul.com/en/nvidia-jetson-agx-orin-64gb.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/nvidia-jetson-agx-orin.html</loc></url>
   <url><loc>https://hardware.specul.com/en/nvidia-jetson-agx-thor.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/nvidia-jetson-orin-nano.html</loc></url>
   <url><loc>https://hardware.specul.com/en/nvidia-jetson-orin-nx-16gb.html</loc></url>
   <url><loc>https://hardware.specul.com/en/nvidia-l40s.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/nvidia-nvswitch.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/nvidia-quantum-2-ndr.html</loc></url>
   <url><loc>https://hardware.specul.com/en/nvidia-rtx-6000-ada.html</loc></url>
   <url><loc>https://hardware.specul.com/en/nvidia-rtx-pro-6000-blackwell.html</loc></url>
   <url><loc>https://hardware.specul.com/en/nvidia-rtx-spark.html</loc></url>
@@ -184,14 +245,29 @@
   <url><loc>https://hardware.specul.com/en/nvidia-rubin-hpc.html</loc></url>
   <url><loc>https://hardware.specul.com/en/nvidia-rubin.html</loc></url>
   <url><loc>https://hardware.specul.com/en/nvidia-vera-rubin-nvl72.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/ocp-cold-plate.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/ocp-orv3-power.html</loc></url>
   <url><loc>https://hardware.specul.com/en/openai-jalapeno.html</loc></url>
   <url><loc>https://hardware.specul.com/en/orbbec-gemini-335.html</loc></url>
   <url><loc>https://hardware.specul.com/en/ouster-os1.html</loc></url>
   <url><loc>https://hardware.specul.com/en/path.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/qualcomm-snapdragon-x-elite.html</loc></url>
   <url><loc>https://hardware.specul.com/en/raspberry-pi-5.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/raspberry-pi-ai-kit.html</loc></url>
   <url><loc>https://hardware.specul.com/en/realsense-d455.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/samsung-cmm-d.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/samsung-pm1743.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/schneider-uniflair-chilled-water.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/sick-nanoscan3.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/sk-hynix-hbm3e-12hi.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/solidigm-d5-p5336.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/submer-smartpod.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/ultra-ethernet-consortium.html</loc></url>
   <url><loc>https://hardware.specul.com/en/unitree-g1.html</loc></url>
   <url><loc>https://hardware.specul.com/en/unitree-go2.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/unitree-h1.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/velodyne-vlp-16.html</loc></url>
+  <url><loc>https://hardware.specul.com/en/vertiv-liebert-xdu.html</loc></url>
   <url><loc>https://hardware.specul.com/en/weiyun-1000pro.html</loc></url>
   <url><loc>https://hardware.specul.com/en/weiyun-1000ultra.html</loc></url>
   <url><loc>https://hardware.specul.com/deep-reads/datacenter-power-cooling.html</loc><lastmod>2026-12-19</lastmod><priority>0.4</priority></url>

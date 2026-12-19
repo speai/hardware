@@ -2,7 +2,7 @@
 
 > 按类目整理、每条挂官方来源的事实目录，适合快速查参数。
 
-74 条。
+112 条。
 
 - [目录](https://hardware.specul.com/index.html)
 - [怎么用](https://hardware.specul.com/about.html)
@@ -81,3 +81,41 @@
 - [MemryX MX3+](https://hardware.specul.com/memryx-mx3-plus.html) — 回答「MX3+ 比 MX3 大多少、什么时候能用」。官方只给相对倍数：峰值 AI 算力最高 10 倍、片上内存近 10 倍；16 芯片配置合计超过 1 POPS
 - [威云 1000Pro](https://hardware.specul.com/weiyun-1000pro.html) — 回答「企业要在本地跑 800B 级模型，2U 机箱够不够」。官方口径：选配 GPU 后最高 13 PFLOPS、1.28 TB 显存、推理功耗低于 1 kW、2
 - [威云 1000Ultra](https://hardware.specul.com/weiyun-1000ultra.html) — 回答「3.2T 级模型能不能单机全参数跑」。官方口径：选配 GPU 后最高 47.5 PFLOPS、4.66 TB 显存、8U/12U；单机最高 3.2T 全参
+- [宇树 Unitree H1 人形机器人](https://hardware.specul.com/unitree-h1.html) — 回答全尺寸科研人形本体的身高、体重与运动能力口径：约 180 cm、47 kg，标称最高 3.3 m/s，使用自研 M107 关节电机与 864 Wh 快换电池
+- [Boston Dynamics Atlas（电动版）](https://hardware.specul.com/boston-dynamics-atlas.html) — 回答新一代全电动 Atlas 的定位：用于与 Toyota Research Institute 合作的机器人研究，不是现货零售产品。官方未公开完整关节扭矩/续
+- [Figure 02 人形机器人](https://hardware.specul.com/figure-02.html) — 回答 Figure 02 的定位与形态：全电动双足人形、面向仓储与制造场景。厂商公布的演示与指标属于自述口径，缺少第三方受控对比；部署前要按自身工位核对负载、节
+- [Agility Robotics Digit](https://hardware.specul.com/agility-digit.html) — 回答物流场景双足人形 Digit 的形态与定位：无头、双腿加双臂，为仓库搬运与重复性工作设计。它按工业部署思路做，但公开参数不带任务吞吐保证；实际节拍与可靠性取
+- [傅利叶 Fourier GR-2](https://hardware.specul.com/fourier-gr-2.html) — 回答国产全尺寸科研人形 GR-2 的公开规格口径：175 cm、约 65 kg、53 自由度与约两小时续航。数字来自厂商自述，测试条件未完整公开；做科研选型时重
+- [Apptronik Apollo 人形机器人](https://hardware.specul.com/apptronik-apollo.html) — 回答 Apollo 的商业化人形定位：双足、可换电池、主打约 4 小时续航与约 25 kg 负载（均为官方口径）。这些是标称上限，实际随负载与动作波动；安全认证
+- [1X NEO 家用/通用人形机器人](https://hardware.specul.com/1x-neo.html) — 回答面向家庭场景的轻量人形定位：强调低惯量与人身安全，而非工业负载。家庭环境充满长尾情况，演示视频不能当作可靠率证据；在公开第三方安全评估与长期耐用数据出现前，
+- [Intel RealSense D435i 深度相机](https://hardware.specul.com/intel-realsense-d435i.html) — 回答带 IMU 的 USB 立体深度相机口径：约 0.2–10 m 量程、87°×58° 深度视场、1080p RGB 与 6 轴 IMU。标称量程不是精度保证
+- [Luxonis OAK-D Pro 空间 AI 相机](https://hardware.specul.com/luxonis-oak-d-pro.html) — 回答“相机内直接跑视觉模型”的方案：OAK-D Pro 用主动红外立体测距并在机身芯片上运行神经网络，减少主机负载。板载算力有限，模型需转换到官方工具链并量化；
+- [Livox Mid-360 激光雷达](https://hardware.specul.com/livox-mid-360.html) — 回答轻量机器人 3D 激光雷达的选型口径：360° 水平视场、-7° 至 +52° 垂直视场、约 265 g，适合无人机与移动机器人建图。非重复扫描点云分布随时
+- [SICK nanoScan3 安全激光扫描仪](https://hardware.specul.com/sick-nanoscan3.html) — 回答移动机器人安全区域防护的选型口径：275° 扫描角、最长约 3 m 保护区域（随型号），定位是功能安全认证的区域扫描而非通用 3D 感知。安全功能必须按官方
+- [Basler ace 2 工业相机](https://hardware.specul.com/basler-ace-2.html) — 回答工业视觉（质检、定位）用面阵相机的口径：ace 2 系列覆盖 GigE/USB3、多个分辨率与传感器选项，选型要按帧率、像元、接口与镜头匹配计算，而不是只看
+- [FLIR Blackfly S 机器视觉相机](https://hardware.specul.com/flir-blackfly-s.html) — 回答紧凑机器视觉相机口径：Blackfly S 提供 USB3/GigE 与多款全局快门传感器，适合运动目标与多相机同步。全局快门避免果冻效应，但曝光、光源与帧
+- [Velodyne Puck VLP-16 激光雷达](https://hardware.specul.com/velodyne-vlp-16.html) — 回答经典 16 线机械旋转激光雷达的口径：360°×±15°、100 m 标称量程、约 830 g，常用于自动驾驶原型与低速机器人建图。它是成熟基准件，但体积、
+- [NVIDIA NVSwitch / NVLink 互连架构](https://hardware.specul.com/nvidia-nvswitch.html) — 回答机内 GPU scale-up 互连的作用：NVLink 提供高于 PCIe 的 GPU 间带宽，NVSwitch 把单机内多 GPU 连成全互联。不要把 
+- [NVIDIA ConnectX-7 智能网卡](https://hardware.specul.com/nvidia-connectx-7.html) — 回答训练集群网卡选型口径：ConnectX-7 支持最高 400 Gb/s、InfiniBand 或以太网、RDMA 与 GPUDirect，可把数据直接搬进 
+- [NVIDIA Quantum-2 InfiniBand（NDR）](https://hardware.specul.com/nvidia-quantum-2-ndr.html) — 回答大规模训练集群的 InfiniBand 交换机口径：Quantum-2 NDR 提供每端口 400 Gb/s 与自适应路由/拥塞控制，适合东西向流量密集的训
+- [Broadcom Tomahawk 5 以太网交换芯片](https://hardware.specul.com/broadcom-tomahawk-5.html) — 回答 AI 数据中心以太网交换芯片口径：Tomahawk 5 提供 51.2 Tb/s 交换容量，可支撑 800G/400G 端口密度，常用于以太网 AI fa
+- [CXL 3.0 互连规范](https://hardware.specul.com/cxl-3-0.html) — 回答内存扩展/池化的标准口径：CXL 3.0 在 PCIe 6.0 物理层上做缓存一致性，支持内存池化、共享与 fabric 扩展。实际收益取决于 CPU/加速
+- [Ultra Ethernet Consortium（UEC）规范](https://hardware.specul.com/ultra-ethernet-consortium.html) — 回答 AI 以太网新标准动向：UEC 在以太网上针对 AI/HPC 增加多路径与拥塞控制等能力，目标是降低尾延迟。它仍处于规范与产品落地阶段，选型时以已交付的设
+- [SK hynix HBM3E 12 层高带宽内存](https://hardware.specul.com/sk-hynix-hbm3e-12hi.html) — 回答 AI 加速器显存颗粒的容量与带宽口径：12 层 HBM3E 单堆叠 36 GB、约 1.28 TB/s（官方公开口径）。显存带宽是加速器规格的一部分，实际
+- [Micron HBM3E 高带宽内存](https://hardware.specul.com/micron-hbm3e.html) — 回答 HBM3E 供应与规格口径：Micron HBM3E 提供 8-Hi/12-Hi 等堆叠，最高约 36 GB、约 1.2 TB/s 级带宽。采购与兼容性取
+- [Samsung PM1743 PCIe 5.0 企业级 SSD](https://hardware.specul.com/samsung-pm1743.html) — 回答 PCIe 5.0 企业级 SSD 的选型口径：PM1743 采用 PCIe 5.0 x4，容量最高 15.36 TB，适合高吞吐数据加载。顺序读写峰值不代
+- [Solidigm D5-P5336 大容量 QLC SSD](https://hardware.specul.com/solidigm-d5-p5336.html) — 回答“大容量读密集”存储选型口径：D5-P5336 使用 QLC，单盘最高 61.44 TB，面向读密集与容量型工作负载。QLC 写入寿命与持续混合写性能弱于 
+- [Kioxia CM7 PCIe 5.0 企业级 SSD](https://hardware.specul.com/kioxia-cm7.html) — 回答 PCIe 5.0 TLC 企业级 SSD 口径：CM7 系列最高约 30.72 TB，面向数据中心通用负载，兼有高吞吐与 TLC 耐久。实际选型要按 DW
+- [Samsung CXL 内存扩展（CMM-D）](https://hardware.specul.com/samsung-cmm-d.html) — 回答 CXL 内存扩展模块的定位：通过 CXL 接口为服务器增加内存容量，适合内存容量敏感但带宽需求不均的负载。CXL 内存延迟与 NUMA 行为不同于本地 D
+- [Vertiv Liebert XDU 液冷分配单元（CDU）](https://hardware.specul.com/vertiv-liebert-xdu.html) — 回答冷板液冷 CDU 的作用：在服务器二次侧回路与机房设施水之间做换热、过滤与监控，是液冷 AI 机柜能否落地的关键环节。CDU 容量、冗余与水质维护需按机柜热
+- [Schneider Electric Uniflair 冷冻水精密空调](https://hardware.specul.com/schneider-uniflair-chilled-water.html) — 回答机房级制冷的口径：Uniflair 提供冷冻水与直膨机房空调，按热负载、冗余与气流组织选型。对 AI 高密机柜，单靠房间级空调往往不够，需要冷板/浸没液冷或
+- [GRC ICX 浸没式液冷系统](https://hardware.specul.com/grc-icx.html) — 回答浸没式液冷的定位：GRC ICX 采用单相浸没，把服务器直接放进绝缘冷却液，适合高密 GPU 部署。它改变了机房形态，需要考虑槽体承重、液体维护、服务器兼容
+- [Submer SmartPod 浸没式液冷舱](https://hardware.specul.com/submer-smartpod.html) — 回答模块化浸没液冷舱的选型口径：Submer SmartPod 把浸没槽、换热与管理做成模块化单元，适合快速扩容或边缘机房。落地前要核对服务器兼容清单、冷却液维
+- [Open Compute Project 冷板液冷规范](https://hardware.specul.com/ocp-cold-plate.html) — 回答液冷互操作标准：OCP 冷却环境项目发布冷板、CDU、歧管与机柜的开放规范，帮助不同厂商部件对接。规范本身不等于产品认证，采购时仍要核对厂商的合规声明与现场
+- [NVIDIA Jetson AGX Orin 端侧计算模块](https://hardware.specul.com/nvidia-jetson-agx-orin.html) — 回答机器人与边缘服务器级的端侧算力口径：AGX Orin 标称最高 275 TOPS（INT8）、12 核 A78AE、15–60 W 可配、最高 64 GB 
+- [NVIDIA Jetson Orin Nano 超级开发套件](https://hardware.specul.com/nvidia-jetson-orin-nano.html) — 回答入门边缘 AI 套件的口径：Orin Nano Super 标称 67 TOPS、8 GB 内存、7–25 W，适合视觉检测、机器人感知与 3B 级以下量化
+- [Qualcomm Snapdragon X Elite 笔记本平台](https://hardware.specul.com/qualcomm-snapdragon-x-elite.html) — 回答 Windows on Arm 端侧 AI 笔记本的口径：X Elite 平台 NPU 标称 45 TOPS，适合本地小模型、会议转录与系统级 AI 功能。
+- [Intel Core Ultra Series 2（Lunar Lake）处理器](https://hardware.specul.com/intel-core-ultra-series-2.html) — 回答 x86 轻薄本端侧 AI 的口径：Core Ultra Series 2（Lunar Lake）NPU 4 提供最高约 48 TOPS 平台算力（CPU+
+- [Apple M4 Pro 芯片（Mac 端侧）](https://hardware.specul.com/apple-m4-pro.html) — 回答 Mac 端侧本地推理的硬件口径：M4 Pro 最高 14 核 CPU、20 核 GPU、273 GB/s 内存带宽、最高 64 GB 统一内存，适合在笔记
+- [Open Compute Project ORV3 机柜供电架构](https://hardware.specul.com/ocp-orv3-power.html) — 回答整机柜高密供电的公开规范口径：OCP Open Rack V3 定义了 48V 供电架、母线排与机柜机械规范，常被 AI 高密机柜参考。它改变的是配电层级与
+- [Raspberry Pi AI Kit（Hailo-8L）](https://hardware.specul.com/raspberry-pi-ai-kit.html) — 回答百元级视觉 AI 边缘套件的口径：Raspberry Pi AI Kit 通过 M.2 把 Hailo-8L 接到 Raspberry Pi 5，标称 13
