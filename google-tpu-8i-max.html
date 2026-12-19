@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"/>
+<meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Google TPU 8i Max（超大上下文） · 硬件算力</title>
 <meta content="回答「长上下文 agent 把 KV cache 和状态撑爆时，TPU 侧有什么解法」。8i Max 不是一颗新芯片，而是把两颗低延迟 8i 封进同一封装：算力、SRAM、HBM 带宽相对 8i 都翻倍，同时在原机架 footprint 内塞进两倍硅片，提高每机架算力密度。 不主张：翻倍是相对 TP" name="description"/>
@@ -17,10 +17,10 @@
 <link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer src="brand.js?v=0f5068992789"></script>
+<script defer="" src="brand.js?v=0f5068992789"></script>
 <link href="brand.css?v=0f5068992789" rel="stylesheet"/>
-<link href="site.css" rel="stylesheet"/>
-<link href="hardware.css" rel="stylesheet"/>
+<link href="site.css?v=f9ae72d86bb3" rel="stylesheet"/>
+<link href="hardware.css?v=868dc70e3aaf" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Google TPU 8i Max（超大上下文） · 硬件算力","description":"回答「长上下文 agent 把 KV cache 和状态撑爆时，TPU 侧有什么解法」。8i Max 不是一颗新芯片，而是把两颗低延迟 8i 封进同一封装：算力、SRAM、HBM 带宽相对 8i 都翻倍，同时在原机架 footprint 内塞进两倍硅片，提高每机架算力密度。 不主张：翻倍是相对 TP","url":"https://hardware.specul.com/google-tpu-8i-max.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://hardware.specul.com/google-tpu-8i-max.html" hreflang="zh-CN" rel="alternate"/><link href="https://hardware.specul.com/en/google-tpu-8i-max.html" hreflang="en" rel="alternate"/><link href="https://hardware.specul.com/google-tpu-8i-max.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
@@ -98,9 +98,8 @@
 <main id="main">
 <div class="container ms-page fx-entry">
 <p class="fx-crumb"><a href="index.html"><span data-zh="">← 返回硬件算力</span><span data-en="">← Back to Compute</span></a></p>
-<div class="fx-top"><span class="fx-badge"><span data-zh="">加速卡</span><span data-en="">Accelerators</span></span><span class="fx-badge"><span data-zh="">未公布单价</span><span data-en="">No public price</span></span></div>
+<div class="fx-top"><span class="fx-badge"><span data-zh="">加速卡</span><span data-en="">Accelerators</span></span></div>
 <h1><span data-zh="">Google TPU 8i Max（超大上下文）</span><span data-en="">Google TPU 8i Max (massive context)</span></h1>
-<p class="fx-price-note"><span data-zh=""><span data-zh="">未公布单价</span><span data-en="">No public price</span></span><span data-en=""><span data-zh="">未公布单价</span><span data-en="">No public price</span></span> · <span data-zh="">官方页未给公开单价；这类产品通常按整机、云实例或询价成交，不拿经销商价冒充官方价。</span><span data-en="">No public unit price on the official page; these usually sell as systems, cloud instances or on request, so dealer quotes are not presented as official.</span></p>
 <p class="fx-entry-lead"><span data-zh="">回答「长上下文 agent 把 KV cache 和状态撑爆时，TPU 侧有什么解法」。8i Max 不是一颗新芯片，而是把两颗低延迟 8i 封进同一封装：算力、SRAM、HBM 带宽相对 8i 都翻倍，同时在原机架 footprint 内塞进两倍硅片，提高每机架算力密度。<br/>不主张：翻倍是相对 TPU 8i 的厂商口径；不是单芯片，软件与并行策略要按双芯片封装处理；没有公开价格、功耗或第三方长上下文实测；不能直接推导「比 GPU 更适合长上下文」。</span><span data-en="">Answers what TPU offers when long-context agents blow past KV-cache and state budgets. 8i Max is not a new chip: it combines two low-latency 8i dies in one package, doubling compute, SRAM and HBM bandwidth versus 8i while fitting twice the silicon into the existing rack footprint for higher compute density per rack.<br/>It does not claim: the doubling is a vendor figure versus TPU 8i; it is not a single chip, so software and parallelism must treat it as a dual-die package; no public pricing, power or third-party long-context measurement; it does not directly prove TPUs are better than GPUs for long context.</span></p>
 <section class="fx-entry-sec"><h2><span data-zh="">关键参数</span><span data-en="">Key specs</span></h2><dl class="fx-specs"><div><dt>定位 / role</dt><dd>超大上下文 + 最高单机架算力密度</dd></div><div><dt>结构 / package</dt><dd>两颗 TPU 8i 封在同一封装</dd></div><div><dt>算力 / compute</dt><dd>2× TPU 8i（Google 口径）</dd></div><div><dt>SRAM</dt><dd>2× TPU 8i（Google 口径）</dd></div><div><dt>HBM 带宽 / bandwidth</dt><dd>2× TPU 8i（Google 口径）</dd></div><div><dt>机架密度 / rack</dt><dd>相同 footprint 内容纳 2× 硅片</dd></div><div><dt>同代 / family</dt><dd>TPU 8t、TPU 8i、TPU 8tx、TPU 8i Max</dd></div><div><dt>状态 / status</dt><dd>2026-11-09 发布</dd></div></dl></section>
 <section class="fx-entry-sec"><h2><span data-zh="">官方原文怎么说</span><span data-en="">What the source says</span></h2><figure class="fx-evidence">
@@ -127,7 +126,6 @@
 <div><dt><span data-zh="">类目</span><span data-en="">Category</span></dt><dd><span data-zh="">加速卡</span><span data-en="">Accelerators</span></dd></div>
 <div><dt><span data-zh="">状态</span><span data-en="">Status</span></dt><dd><span data-zh="">已发布 / 未出货</span><span data-en="">Announced</span></dd></div>
 <div><dt><span data-zh="">适合</span><span data-en="">Use cases</span></dt><dd><span data-zh="">在线服务</span><span data-en="">Serving</span></dd></div>
-<div><dt><span data-zh="">价格口径</span><span data-en="">Price basis</span></dt><dd><span data-zh="">未公布单价</span><span data-en="">No public price</span> · not-published</dd></div>
 </dl>
 </section>
 <section class="fx-entry-sec"><h2><span data-zh="">同类目还有</span><span data-en="">More in this category</span></h2><ul class="fx-list"><li><a href="amd-instinct-mi210.html"><span data-zh="">AMD Instinct MI210</span><span data-en="">AMD Instinct MI210</span></a></li><li><a href="amd-instinct-mi300x.html"><span data-zh="">AMD Instinct MI300X</span><span data-en="">AMD Instinct MI300X</span></a></li><li><a href="amd-instinct-mi325x.html"><span data-zh="">AMD Instinct MI325X</span><span data-en="">AMD Instinct MI325X</span></a></li></ul></section>

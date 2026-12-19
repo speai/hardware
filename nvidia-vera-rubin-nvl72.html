@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"/>
+<meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>NVIDIA Vera Rubin NVL72（整机柜） · 硬件算力</title>
 <meta content="回答「Rubin 代整机柜到底给多少算力、多少 HBM、什么时候能买到」。NVL72 把 72 颗 Rubin GPU、36 颗 Vera CPU 装进一个 MGX 机柜：NVFP4 推理 3,600 PFLOPS、训练 2,520 PFLOPS，GPU 侧合计 20.7 TB HBM4 / 1,4" name="description"/>
@@ -17,10 +17,10 @@
 <link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer src="brand.js?v=0f5068992789"></script>
+<script defer="" src="brand.js?v=0f5068992789"></script>
 <link href="brand.css?v=0f5068992789" rel="stylesheet"/>
-<link href="site.css" rel="stylesheet"/>
-<link href="hardware.css" rel="stylesheet"/>
+<link href="site.css?v=f9ae72d86bb3" rel="stylesheet"/>
+<link href="hardware.css?v=868dc70e3aaf" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"NVIDIA Vera Rubin NVL72（整机柜） · 硬件算力","description":"回答「Rubin 代整机柜到底给多少算力、多少 HBM、什么时候能买到」。NVL72 把 72 颗 Rubin GPU、36 颗 Vera CPU 装进一个 MGX 机柜：NVFP4 推理 3,600 PFLOPS、训练 2,520 PFLOPS，GPU 侧合计 20.7 TB HBM4 / 1,4","url":"https://hardware.specul.com/nvidia-vera-rubin-nvl72.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://hardware.specul.com/nvidia-vera-rubin-nvl72.html" hreflang="zh-CN" rel="alternate"/><link href="https://hardware.specul.com/en/nvidia-vera-rubin-nvl72.html" hreflang="en" rel="alternate"/><link href="https://hardware.specul.com/nvidia-vera-rubin-nvl72.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
@@ -98,9 +98,8 @@
 <main id="main">
 <div class="container ms-page fx-entry">
 <p class="fx-crumb"><a href="index.html"><span data-zh="">← 返回硬件算力</span><span data-en="">← Back to Compute</span></a></p>
-<div class="fx-top"><span class="fx-badge"><span data-zh="">整机</span><span data-en="">Systems</span></span><span class="fx-badge"><span data-zh="">未公布单价</span><span data-en="">No public price</span></span></div>
+<div class="fx-top"><span class="fx-badge"><span data-zh="">整机</span><span data-en="">Systems</span></span></div>
 <h1><span data-zh="">NVIDIA Vera Rubin NVL72（整机柜）</span><span data-en="">NVIDIA Vera Rubin NVL72 (rack)</span></h1>
-<p class="fx-price-note"><span data-zh=""><span data-zh="">未公布单价</span><span data-en="">No public price</span></span><span data-en=""><span data-zh="">未公布单价</span><span data-en="">No public price</span></span> · <span data-zh="">官方页未给公开单价；这类产品通常按整机、云实例或询价成交，不拿经销商价冒充官方价。</span><span data-en="">No public unit price on the official page; these usually sell as systems, cloud instances or on request, so dealer quotes are not presented as official.</span></p>
 <p class="fx-entry-lead"><span data-zh="">回答「Rubin 代整机柜到底给多少算力、多少 HBM、什么时候能买到」。NVL72 把 72 颗 Rubin GPU、36 颗 Vera CPU 装进一个 MGX 机柜：NVFP4 推理 3,600 PFLOPS、训练 2,520 PFLOPS，GPU 侧合计 20.7 TB HBM4 / 1,400 TB/s；官方页面标「Available Now」，并称相对 GB200 NVL72 每百万 token 成本降至十分之一、每兆瓦 token 吞吐提升最多 10×。<br/>不主张：算力与成本都是厂商口径，页面自己写「projected performance subject to change」，没有第三方实测；3,600 PF 是 NVFP4 稀疏口径，不能和 FP16 数字直接横比；20.7 TB 是 72 卡合计，不是单卡；「可用」不等于大规模现货。</span><span data-en="">Answers what a Rubin-generation rack delivers in compute, HBM and availability. NVL72 packs 72 Rubin GPUs and 36 Vera CPUs into one MGX rack: 3,600 PFLOPS NVFP4 inference, 2,520 PFLOPS training, and 20.7 TB HBM4 / 1,400 TB/s aggregate on the GPU side. The official page marks it "Available Now" and claims one-tenth the cost per million tokens and up to 10x more tokens per megawatt than GB200 NVL72.<br/>It does not claim: compute and cost are vendor figures; the page itself says "projected performance subject to change", with no third-party measurement; 3,600 PF is NVFP4 sparse, not directly comparable with FP16; 20.7 TB is 72-GPU aggregate, not per GPU; "available" does not mean broad volume shipping.</span></p>
 <section class="fx-entry-sec"><h2><span data-zh="">关键参数</span><span data-en="">Key specs</span></h2><dl class="fx-specs"><div><dt>配置 / configuration</dt><dd>72× Rubin GPU + 36× Vera CPU</dd></div><div><dt>NVFP4 推理 / inference</dt><dd>3,600 PFLOPS（稀疏口径）</dd></div><div><dt>NVFP4 训练 / training</dt><dd>2,520 PFLOPS</dd></div><div><dt>GPU 显存 / HBM</dt><dd>20.7 TB HBM4（合计）</dd></div><div><dt>GPU 带宽 / bandwidth</dt><dd>1,400 TB/s（合计）</dd></div><div><dt>CPU 核心 / cores</dt><dd>3,168 颗 NVIDIA Olympus 核心</dd></div><div><dt>网络 / networking</dt><dd>32.4 TB/s</dd></div><div><dt>状态 / status</dt><dd>官方页标 Available Now（2026-11）</dd></div></dl></section>
 <section class="fx-entry-sec"><h2><span data-zh="">官方原文怎么说</span><span data-en="">What the source says</span></h2><figure class="fx-evidence">
@@ -131,7 +130,6 @@
 <div><dt><span data-zh="">类目</span><span data-en="">Category</span></dt><dd><span data-zh="">整机</span><span data-en="">Systems</span></dd></div>
 <div><dt><span data-zh="">状态</span><span data-en="">Status</span></dt><dd><span data-zh="">已发布 / 未出货</span><span data-en="">Announced</span></dd></div>
 <div><dt><span data-zh="">适合</span><span data-en="">Use cases</span></dt><dd><span data-zh="">集群</span><span data-en="">Cluster</span></dd></div>
-<div><dt><span data-zh="">价格口径</span><span data-en="">Price basis</span></dt><dd><span data-zh="">未公布单价</span><span data-en="">No public price</span> · not-published</dd></div>
 </dl>
 </section>
 <section class="fx-entry-sec"><h2><span data-zh="">同类目还有</span><span data-en="">More in this category</span></h2><ul class="fx-list"><li><a href="amd-helios.html"><span data-zh="">AMD Helios 机架</span><span data-en="">AMD Helios rack</span></a></li><li><a href="nvidia-dgx-b200.html"><span data-zh="">NVIDIA DGX B200</span><span data-en="">NVIDIA DGX B200</span></a></li><li><a href="nvidia-dgx-spark.html"><span data-zh="">NVIDIA DGX Spark</span><span data-en="">NVIDIA DGX Spark</span></a></li></ul></section>

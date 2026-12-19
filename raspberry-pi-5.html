@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"/>
+<meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Raspberry Pi 5 · 硬件算力</title>
 <meta content="回答边缘小主机的 CPU、内存档位、PCIe 通道与供电口径，用来判断能不能带得动一块加速模块。不回答它自身的 AI 算力：板载没有 NPU，要接 M.2 或 HAT 形态的加速器才具备推理加速能力。官方给出的量产承诺到 2036 年 1 月，做长期项目时可据此评估供货周期。" name="description"/>
@@ -17,10 +17,10 @@
 <link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer src="brand.js?v=0f5068992789"></script>
+<script defer="" src="brand.js?v=0f5068992789"></script>
 <link href="brand.css?v=0f5068992789" rel="stylesheet"/>
-<link href="site.css" rel="stylesheet"/>
-<link href="hardware.css" rel="stylesheet"/>
+<link href="site.css?v=f9ae72d86bb3" rel="stylesheet"/>
+<link href="hardware.css?v=868dc70e3aaf" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Raspberry Pi 5 · 硬件算力","description":"回答边缘小主机的 CPU、内存档位、PCIe 通道与供电口径，用来判断能不能带得动一块加速模块。不回答它自身的 AI 算力：板载没有 NPU，要接 M.2 或 HAT 形态的加速器才具备推理加速能力。官方给出的量产承诺到 2036 年 1 月，做长期项目时可据此评估供货周期。","url":"https://hardware.specul.com/raspberry-pi-5.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://hardware.specul.com/raspberry-pi-5.html" hreflang="zh-CN" rel="alternate"/><link href="https://hardware.specul.com/en/raspberry-pi-5.html" hreflang="en" rel="alternate"/><link href="https://hardware.specul.com/raspberry-pi-5.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
@@ -98,9 +98,8 @@
 <main id="main">
 <div class="container ms-page fx-entry">
 <p class="fx-crumb"><a href="index.html"><span data-zh="">← 返回硬件算力</span><span data-en="">← Back to Compute</span></a></p>
-<div class="fx-top"><span class="fx-badge"><span data-zh="">边缘设备</span><span data-en="">Edge devices</span></span><span class="fx-badge">$50</span></div>
+<div class="fx-top"><span class="fx-badge"><span data-zh="">边缘设备</span><span data-en="">Edge devices</span></span></div>
 <h1><span data-zh="">Raspberry Pi 5</span><span data-en="">Raspberry Pi 5</span></h1>
-<p class="fx-price-note"><span data-zh="">$50</span><span data-en="">$50</span> · <span data-zh="">2 GB 版起价 50 美元，16 GB 版 120 美元；不含电源与存储。</span><span data-en="">From USD 50 for 2 GB to USD 120 for 16 GB; PSU and storage excluded.</span></p>
 <p class="fx-entry-lead"><span data-zh="">回答边缘小主机的 CPU、内存档位、PCIe 通道与供电口径，用来判断能不能带得动一块加速模块。不回答它自身的 AI 算力：板载没有 NPU，要接 M.2 或 HAT 形态的加速器才具备推理加速能力。官方给出的量产承诺到 2036 年 1 月，做长期项目时可据此评估供货周期。</span><span data-en="">Answers the CPU, memory tiers, PCIe lane and power figures of a small edge host, which is what decides whether it can carry an accelerator module. It does not answer its own AI throughput: there is no on-board NPU, so inference acceleration requires an M.2 or HAT accelerator. The vendor states production until at least January 2036, which is the figure to use when judging supply for a long-lived project.</span></p>
 <section class="fx-entry-sec"><h2><span data-zh="">关键参数</span><span data-en="">Key specs</span></h2><dl class="fx-specs"><div><dt>SoC</dt><dd>Broadcom BCM2712</dd></div><div><dt>CPU</dt><dd>4x Arm Cortex-A76 @ 2.4 GHz</dd></div><div><dt>RAM</dt><dd>LPDDR4X-4267, 1 / 2 / 4 / 8 / 16 GB</dd></div><div><dt>PCIe</dt><dd>2.0 x1 (needs separate M.2 HAT or adapter)</dd></div><div><dt>power</dt><dd>5V/5A DC via USB-C; 27 W PSU recommended</dd></div><div><dt>network</dt><dd>Gigabit Ethernet (PoE+ via separate HAT); dual-band 802.11ac</dd></div><div><dt>USB</dt><dd>2x USB 3.0 (5 Gbps simultaneous), 2x USB 2.0</dd></div><div><dt>production commitment</dt><dd>until at least January 2036</dd></div></dl></section>
 <section class="fx-entry-sec"><h2><span data-zh="">官方原文怎么说</span><span data-en="">What the source says</span></h2><figure class="fx-evidence">
@@ -119,7 +118,6 @@
 <div><dt><span data-zh="">类目</span><span data-en="">Category</span></dt><dd><span data-zh="">边缘设备</span><span data-en="">Edge devices</span></dd></div>
 <div><dt><span data-zh="">状态</span><span data-en="">Status</span></dt><dd><span data-zh="">已出货</span><span data-en="">Shipping</span></dd></div>
 <div><dt><span data-zh="">适合</span><span data-en="">Use cases</span></dt><dd><span data-zh="">边缘</span><span data-en="">Edge</span> · <span data-zh="">本地推理</span><span data-en="">Local inference</span></dd></div>
-<div><dt><span data-zh="">价格口径</span><span data-en="">Price basis</span></dt><dd>$50 · msrp</dd></div>
 </dl>
 </section>
 <section class="fx-entry-sec"><h2><span data-zh="">同类目还有</span><span data-en="">More in this category</span></h2><ul class="fx-list"><li><a href="amd-ryzen-ai-max-plus-395.html"><span data-zh="">AMD Ryzen AI Max+ 395（Ryzen AI Halo）</span><span data-en="">AMD Ryzen AI Max+ 395 (Ryzen AI Halo)</span></a></li><li><a href="apple-m5-ultra.html"><span data-zh="">Apple M5 Ultra</span><span data-en="">Apple M5 Ultra</span></a></li><li><a href="hailo-8.html"><span data-zh="">Hailo-8 边缘加速模块</span><span data-en="">Hailo-8 edge accelerator</span></a></li></ul></section>

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"/>
+<meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Ouster OS1 激光雷达 · 硬件算力</title>
 <meta content="回答中距激光雷达的测距、垂直视场与点频档位，用来判断感知方案的量级。不回答功耗与接口：该产品页未给这两项口径，按「查不到留空」处理，选型时需查其 datasheet。「90 m」是在 10% 反射率条件下的测距，深色或远距离目标会显著缩短。" name="description"/>
@@ -17,10 +17,10 @@
 <link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer src="brand.js?v=0f5068992789"></script>
+<script defer="" src="brand.js?v=0f5068992789"></script>
 <link href="brand.css?v=0f5068992789" rel="stylesheet"/>
-<link href="site.css" rel="stylesheet"/>
-<link href="hardware.css" rel="stylesheet"/>
+<link href="site.css?v=f9ae72d86bb3" rel="stylesheet"/>
+<link href="hardware.css?v=868dc70e3aaf" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Ouster OS1 激光雷达 · 硬件算力","description":"回答中距激光雷达的测距、垂直视场与点频档位，用来判断感知方案的量级。不回答功耗与接口：该产品页未给这两项口径，按「查不到留空」处理，选型时需查其 datasheet。「90 m」是在 10% 反射率条件下的测距，深色或远距离目标会显著缩短。","url":"https://hardware.specul.com/ouster-os1.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://hardware.specul.com/ouster-os1.html" hreflang="zh-CN" rel="alternate"/><link href="https://hardware.specul.com/en/ouster-os1.html" hreflang="en" rel="alternate"/><link href="https://hardware.specul.com/ouster-os1.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
@@ -98,9 +98,8 @@
 <main id="main">
 <div class="container ms-page fx-entry">
 <p class="fx-crumb"><a href="index.html"><span data-zh="">← 返回硬件算力</span><span data-en="">← Back to Compute</span></a></p>
-<div class="fx-top"><span class="fx-badge"><span data-zh="">传感器</span><span data-en="">Sensors</span></span><span class="fx-badge"><span data-zh="">未公布单价</span><span data-en="">No public price</span></span></div>
+<div class="fx-top"><span class="fx-badge"><span data-zh="">传感器</span><span data-en="">Sensors</span></span></div>
 <h1><span data-zh="">Ouster OS1 激光雷达</span><span data-en="">Ouster OS1 lidar</span></h1>
-<p class="fx-price-note"><span data-zh=""><span data-zh="">未公布单价</span><span data-en="">No public price</span></span><span data-en=""><span data-zh="">未公布单价</span><span data-en="">No public price</span></span> · <span data-zh="">官方页未给公开单价；这类产品通常按整机、云实例或询价成交，不拿经销商价冒充官方价。</span><span data-en="">No public unit price on the official page; these usually sell as systems, cloud instances or on request, so dealer quotes are not presented as official.</span></p>
 <p class="fx-entry-lead"><span data-zh="">回答中距激光雷达的测距、垂直视场与点频档位，用来判断感知方案的量级。不回答功耗与接口：该产品页未给这两项口径，按「查不到留空」处理，选型时需查其 datasheet。「90 m」是在 10% 反射率条件下的测距，深色或远距离目标会显著缩短。</span><span data-en="">Answers the range, vertical field of view and point rate of a mid-range lidar, which is what sets the order of magnitude of a perception setup. It does not answer power draw or interface: the product page gives neither, so those are left empty rather than guessed and should come from the datasheet. The 90 m figure is at 10% reflectivity, so dark or distant targets shorten it substantially.</span></p>
 <section class="fx-entry-sec"><h2><span data-zh="">关键参数</span><span data-en="">Key specs</span></h2><dl class="fx-specs"><div><dt>range at 10% reflectivity</dt><dd>90 m</dd></div><div><dt>maximum range</dt><dd>250 m</dd></div><div><dt>minimum range</dt><dd>0.0 m</dd></div><div><dt>vertical FoV</dt><dd>45°</dd></div><div><dt>points per second</dt><dd>10.4 million</dd></div><div><dt>vertical channels</dt><dd>128</dd></div></dl></section>
 <section class="fx-entry-sec"><h2><span data-zh="">官方原文怎么说</span><span data-en="">What the source says</span></h2><figure class="fx-evidence">
@@ -123,7 +122,6 @@
 <div><dt><span data-zh="">类目</span><span data-en="">Category</span></dt><dd><span data-zh="">传感器</span><span data-en="">Sensors</span></dd></div>
 <div><dt><span data-zh="">状态</span><span data-en="">Status</span></dt><dd><span data-zh="">已出货</span><span data-en="">Shipping</span></dd></div>
 <div><dt><span data-zh="">适合</span><span data-en="">Use cases</span></dt><dd><span data-zh="">感知</span><span data-en="">Perception</span></dd></div>
-<div><dt><span data-zh="">价格口径</span><span data-en="">Price basis</span></dt><dd><span data-zh="">未公布单价</span><span data-en="">No public price</span> · not-published</dd></div>
 </dl>
 </section>
 <section class="fx-entry-sec"><h2><span data-zh="">同类目还有</span><span data-en="">More in this category</span></h2><ul class="fx-list"><li><a href="orbbec-gemini-335.html"><span data-zh="">Orbbec Gemini 335 深度相机</span><span data-en="">Orbbec Gemini 335 depth camera</span></a></li><li><a href="realsense-d455.html"><span data-zh="">Intel RealSense D455 深度相机</span><span data-en="">Intel RealSense D455 depth camera</span></a></li></ul></section>

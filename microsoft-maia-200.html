@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"/>
+<meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Microsoft Maia 200（推理） · 硬件算力</title>
 <meta content="回答「Microsoft 自研推理芯片到哪一代、规格和部署状态如何」。Maia 200 是微软第二代自研 AI 加速器，TSMC 3nm、216GB HBM3e / 7TB/s、272MB 片上 SRAM、原生 FP8/FP4，单芯片 FP4 超过 10 PFLOPS、FP8 超过 5 PFLOPS" name="description"/>
@@ -17,10 +17,10 @@
 <link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer src="brand.js?v=0f5068992789"></script>
+<script defer="" src="brand.js?v=0f5068992789"></script>
 <link href="brand.css?v=0f5068992789" rel="stylesheet"/>
-<link href="site.css" rel="stylesheet"/>
-<link href="hardware.css" rel="stylesheet"/>
+<link href="site.css?v=f9ae72d86bb3" rel="stylesheet"/>
+<link href="hardware.css?v=868dc70e3aaf" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Microsoft Maia 200（推理） · 硬件算力","description":"回答「Microsoft 自研推理芯片到哪一代、规格和部署状态如何」。Maia 200 是微软第二代自研 AI 加速器，TSMC 3nm、216GB HBM3e / 7TB/s、272MB 片上 SRAM、原生 FP8/FP4，单芯片 FP4 超过 10 PFLOPS、FP8 超过 5 PFLOPS","url":"https://hardware.specul.com/microsoft-maia-200.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://hardware.specul.com/microsoft-maia-200.html" hreflang="zh-CN" rel="alternate"/><link href="https://hardware.specul.com/en/microsoft-maia-200.html" hreflang="en" rel="alternate"/><link href="https://hardware.specul.com/microsoft-maia-200.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
@@ -98,9 +98,8 @@
 <main id="main">
 <div class="container ms-page fx-entry">
 <p class="fx-crumb"><a href="index.html"><span data-zh="">← 返回硬件算力</span><span data-en="">← Back to Compute</span></a></p>
-<div class="fx-top"><span class="fx-badge"><span data-zh="">加速卡</span><span data-en="">Accelerators</span></span><span class="fx-badge"><span data-zh="">未公布单价</span><span data-en="">No public price</span></span></div>
+<div class="fx-top"><span class="fx-badge"><span data-zh="">加速卡</span><span data-en="">Accelerators</span></span></div>
 <h1><span data-zh="">Microsoft Maia 200（推理）</span><span data-en="">Microsoft Maia 200 (inference)</span></h1>
-<p class="fx-price-note"><span data-zh=""><span data-zh="">未公布单价</span><span data-en="">No public price</span></span><span data-en=""><span data-zh="">未公布单价</span><span data-en="">No public price</span></span> · <span data-zh="">官方页未给公开单价；这类产品通常按整机、云实例或询价成交，不拿经销商价冒充官方价。</span><span data-en="">No public unit price on the official page; these usually sell as systems, cloud instances or on request, so dealer quotes are not presented as official.</span></p>
 <p class="fx-entry-lead"><span data-zh="">回答「Microsoft 自研推理芯片到哪一代、规格和部署状态如何」。Maia 200 是微软第二代自研 AI 加速器，TSMC 3nm、216GB HBM3e / 7TB/s、272MB 片上 SRAM、原生 FP8/FP4，单芯片 FP4 超过 10 PFLOPS、FP8 超过 5 PFLOPS，750W SoC；2.8TB/s 双向 scale-up，官方称可连 6,144 颗。已部署在 US Central，US West 3 随后。<br/>不主张：Maia 200 不对外以 Azure VM 形式出租，Azure 客户是通过 Microsoft 365 Copilot、Foundry 等服务间接用到；30% 每美元性能是微软对自家 fleet 的口径，不是跨厂商横评；没有公开价格；10 PF 是 FP4，不是所有精度；6,144 是 scale-up 集群上限，不是单机架。</span><span data-en="">Answers which generation Microsoft's in-house inference chip has reached, its specs and deployment state. Maia 200 is Microsoft's second-generation custom AI accelerator: TSMC 3nm, 216 GB HBM3e at 7 TB/s, 272 MB on-chip SRAM, native FP8/FP4, over 10 PFLOPS FP4 and over 5 PFLOPS FP8 within a 750 W SoC, plus 2.8 TB/s bidirectional scale-up and clusters of up to 6,144 accelerators. It is deployed in US Central, with US West 3 next.<br/>It does not claim: Maia 200 is not rented as an Azure VM; Azure customers reach it through services such as Microsoft 365 Copilot and Foundry. The 30% performance-per-dollar figure is Microsoft's comparison against its own fleet, not a cross-vendor benchmark; no public price; 10 PF is FP4, not every precision; 6,144 is a scale-up cluster ceiling, not a single rack.</span></p>
 <section class="fx-entry-sec"><h2><span data-zh="">关键参数</span><span data-en="">Key specs</span></h2><dl class="fx-specs"><div><dt>定位 / role</dt><dd>大模型推理</dd></div><div><dt>制程 / process</dt><dd>TSMC 3nm</dd></div><div><dt>晶体管 / transistors</dt><dd>超过 1400 亿</dd></div><div><dt>显存 / memory</dt><dd>216 GB HBM3e</dd></div><div><dt>带宽 / bandwidth</dt><dd>7 TB/s</dd></div><div><dt>片上 SRAM / SRAM</dt><dd>272 MB</dd></div><div><dt>FP4 / FP8</dt><dd>&gt;10 PFLOPS / &gt;5 PFLOPS</dd></div><div><dt>功耗 / TDP</dt><dd>750 W SoC</dd></div><div><dt>Scale-up</dt><dd>2.8 TB/s 双向；最多 6,144 颗</dd></div><div><dt>部署 / deployment</dt><dd>US Central 已部署；US West 3 随后</dd></div><div><dt>状态 / status</dt><dd>2026-01-26 发布</dd></div></dl></section>
 <section class="fx-entry-sec"><h2><span data-zh="">官方原文怎么说</span><span data-en="">What the source says</span></h2><figure class="fx-evidence">
@@ -131,7 +130,6 @@
 <div><dt><span data-zh="">类目</span><span data-en="">Category</span></dt><dd><span data-zh="">加速卡</span><span data-en="">Accelerators</span></dd></div>
 <div><dt><span data-zh="">状态</span><span data-en="">Status</span></dt><dd><span data-zh="">已发布 / 未出货</span><span data-en="">Announced</span></dd></div>
 <div><dt><span data-zh="">适合</span><span data-en="">Use cases</span></dt><dd><span data-zh="">训练</span><span data-en="">Training</span></dd></div>
-<div><dt><span data-zh="">价格口径</span><span data-en="">Price basis</span></dt><dd><span data-zh="">未公布单价</span><span data-en="">No public price</span> · not-published</dd></div>
 </dl>
 </section>
 <section class="fx-entry-sec"><h2><span data-zh="">同类目还有</span><span data-en="">More in this category</span></h2><ul class="fx-list"><li><a href="amd-instinct-mi210.html"><span data-zh="">AMD Instinct MI210</span><span data-en="">AMD Instinct MI210</span></a></li><li><a href="amd-instinct-mi300x.html"><span data-zh="">AMD Instinct MI300X</span><span data-en="">AMD Instinct MI300X</span></a></li><li><a href="amd-instinct-mi325x.html"><span data-zh="">AMD Instinct MI325X</span><span data-en="">AMD Instinct MI325X</span></a></li></ul></section>

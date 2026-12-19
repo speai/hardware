@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"/>
+<meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>OpenAI Jalapeño（首款自研推理芯片） · 硬件算力</title>
 <meta content="回答「OpenAI 有没有自研芯片、现在到哪一步」。Jalapeño 是 OpenAI 首款 Intelligence Processor，专为 LLM 推理设计，由 OpenAI 设计、Broadcom 做硅实现与网络、Celestica 做板卡/机架；工程样片已在实验室以量产目标频率与功耗跑 G" name="description"/>
@@ -17,10 +17,10 @@
 <link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer src="brand.js?v=0f5068992789"></script>
+<script defer="" src="brand.js?v=0f5068992789"></script>
 <link href="brand.css?v=0f5068992789" rel="stylesheet"/>
-<link href="site.css" rel="stylesheet"/>
-<link href="hardware.css" rel="stylesheet"/>
+<link href="site.css?v=f9ae72d86bb3" rel="stylesheet"/>
+<link href="hardware.css?v=868dc70e3aaf" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"OpenAI Jalapeño（首款自研推理芯片） · 硬件算力","description":"回答「OpenAI 有没有自研芯片、现在到哪一步」。Jalapeño 是 OpenAI 首款 Intelligence Processor，专为 LLM 推理设计，由 OpenAI 设计、Broadcom 做硅实现与网络、Celestica 做板卡/机架；工程样片已在实验室以量产目标频率与功耗跑 G","url":"https://hardware.specul.com/openai-jalapeno.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://hardware.specul.com/openai-jalapeno.html" hreflang="zh-CN" rel="alternate"/><link href="https://hardware.specul.com/en/openai-jalapeno.html" hreflang="en" rel="alternate"/><link href="https://hardware.specul.com/openai-jalapeno.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
@@ -98,9 +98,8 @@
 <main id="main">
 <div class="container ms-page fx-entry">
 <p class="fx-crumb"><a href="index.html"><span data-zh="">← 返回硬件算力</span><span data-en="">← Back to Compute</span></a></p>
-<div class="fx-top"><span class="fx-badge"><span data-zh="">加速卡</span><span data-en="">Accelerators</span></span><span class="fx-badge"><span data-zh="">未公布单价</span><span data-en="">No public price</span></span></div>
+<div class="fx-top"><span class="fx-badge"><span data-zh="">加速卡</span><span data-en="">Accelerators</span></span></div>
 <h1><span data-zh="">OpenAI Jalapeño（首款自研推理芯片）</span><span data-en="">OpenAI Jalapeño (first in-house inference chip)</span></h1>
-<p class="fx-price-note"><span data-zh=""><span data-zh="">未公布单价</span><span data-en="">No public price</span></span><span data-en=""><span data-zh="">未公布单价</span><span data-en="">No public price</span></span> · <span data-zh="">官方页未给公开单价；这类产品通常按整机、云实例或询价成交，不拿经销商价冒充官方价。</span><span data-en="">No public unit price on the official page; these usually sell as systems, cloud instances or on request, so dealer quotes are not presented as official.</span></p>
 <p class="fx-entry-lead"><span data-zh="">回答「OpenAI 有没有自研芯片、现在到哪一步」。Jalapeño 是 OpenAI 首款 Intelligence Processor，专为 LLM 推理设计，由 OpenAI 设计、Broadcom 做硅实现与网络、Celestica 做板卡/机架；工程样片已在实验室以量产目标频率与功耗跑 GPT-5.3-Codex-Spark，设计到流片 9 个月，计划 2026 年底初步部署，后续扩到吉瓦级。<br/>不主张：官方没有公开 HBM 容量、算力、功耗、制程与单价；「每瓦性能大幅超越现有最先进水平」是 OpenAI 基于早期测试的口径，详细技术报告尚未发布；2026 年底是初步部署计划，不是已量产；Jalapeño 不对外销售或出租，先服务 OpenAI 自家模型与产品。</span><span data-en="">Answers whether OpenAI has its own silicon and how far it has gone. Jalapeño is OpenAI's first Intelligence Processor, designed for LLM inference: OpenAI designs it, Broadcom handles silicon implementation and networking, and Celestica builds boards and racks. Engineering samples already run GPT-5.3-Codex-Spark in the lab at production target frequency and power; design-to-tape-out took nine months; initial deployment is planned for the end of 2026, expanding over following years.<br/>It does not claim: OpenAI has not published HBM capacity, compute, power, process node or unit price; "substantially better performance per watt than today's state of the art" is OpenAI's early-test claim and the detailed technical report is still to come; end-2026 is an initial deployment plan, not volume production; Jalapeño is not sold or rented externally and first serves OpenAI's own models and products.</span></p>
 <section class="fx-entry-sec"><h2><span data-zh="">关键参数</span><span data-en="">Key specs</span></h2><dl class="fx-specs"><div><dt>定位 / role</dt><dd>LLM 推理</dd></div><div><dt>设计 / design</dt><dd>OpenAI</dd></div><div><dt>硅实现与网络 / silicon &amp; network</dt><dd>Broadcom（含 Tomahawk 网络芯片）</dd></div><div><dt>板卡与机架 / boards &amp; racks</dt><dd>Celestica</dd></div><div><dt>进度 / progress</dt><dd>工程样片以量产目标频率/功耗运行 GPT-5.3-Codex-Spark</dd></div><div><dt>开发周期 / cycle</dt><dd>设计到流片 9 个月</dd></div><div><dt>部署 / deployment</dt><dd>2026 年底初步部署，后续扩至吉瓦级</dd></div><div><dt>公开规格 / public specs</dt><dd>官方未披露 HBM / 算力 / 功耗 / 制程</dd></div><div><dt>状态 / status</dt><dd>2026-06-24 发布</dd></div></dl></section>
 <section class="fx-entry-sec"><h2><span data-zh="">官方原文怎么说</span><span data-en="">What the source says</span></h2><figure class="fx-evidence">
@@ -127,7 +126,6 @@
 <div><dt><span data-zh="">类目</span><span data-en="">Category</span></dt><dd><span data-zh="">加速卡</span><span data-en="">Accelerators</span></dd></div>
 <div><dt><span data-zh="">状态</span><span data-en="">Status</span></dt><dd><span data-zh="">原型</span><span data-en="">Prototype</span></dd></div>
 <div><dt><span data-zh="">适合</span><span data-en="">Use cases</span></dt><dd><span data-zh="">在线服务</span><span data-en="">Serving</span></dd></div>
-<div><dt><span data-zh="">价格口径</span><span data-en="">Price basis</span></dt><dd><span data-zh="">未公布单价</span><span data-en="">No public price</span> · not-published</dd></div>
 </dl>
 </section>
 <section class="fx-entry-sec"><h2><span data-zh="">同类目还有</span><span data-en="">More in this category</span></h2><ul class="fx-list"><li><a href="amd-instinct-mi210.html"><span data-zh="">AMD Instinct MI210</span><span data-en="">AMD Instinct MI210</span></a></li><li><a href="amd-instinct-mi300x.html"><span data-zh="">AMD Instinct MI300X</span><span data-en="">AMD Instinct MI300X</span></a></li><li><a href="amd-instinct-mi325x.html"><span data-zh="">AMD Instinct MI325X</span><span data-en="">AMD Instinct MI325X</span></a></li></ul></section>

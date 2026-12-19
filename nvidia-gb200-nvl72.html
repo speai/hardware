@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"/>
+<meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>NVIDIA GB200 NVL72 · 硬件算力</title>
 <meta content="机架级系统：36 颗 Grace CPU 加 72 颗 Blackwell GPU，组成一个 72 卡 NVLink 域。它回答的是「一个机架能否当一台大机器用」，不是单卡规格。采购要连液冷、供电与整架网络一起算；另注意 NVIDIA 页面写 13.4 TB HBM3E，Azure 同代整架写 13" name="description"/>
@@ -17,10 +17,10 @@
 <link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer src="brand.js?v=0f5068992789"></script>
+<script defer="" src="brand.js?v=0f5068992789"></script>
 <link href="brand.css?v=0f5068992789" rel="stylesheet"/>
-<link href="site.css" rel="stylesheet"/>
-<link href="hardware.css" rel="stylesheet"/>
+<link href="site.css?v=f9ae72d86bb3" rel="stylesheet"/>
+<link href="hardware.css?v=868dc70e3aaf" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"NVIDIA GB200 NVL72 · 硬件算力","description":"机架级系统：36 颗 Grace CPU 加 72 颗 Blackwell GPU，组成一个 72 卡 NVLink 域。它回答的是「一个机架能否当一台大机器用」，不是单卡规格。采购要连液冷、供电与整架网络一起算；另注意 NVIDIA 页面写 13.4 TB HBM3E，Azure 同代整架写 13","url":"https://hardware.specul.com/nvidia-gb200-nvl72.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://hardware.specul.com/nvidia-gb200-nvl72.html" hreflang="zh-CN" rel="alternate"/><link href="https://hardware.specul.com/en/nvidia-gb200-nvl72.html" hreflang="en" rel="alternate"/><link href="https://hardware.specul.com/nvidia-gb200-nvl72.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
@@ -98,9 +98,8 @@
 <main id="main">
 <div class="container ms-page fx-entry">
 <p class="fx-crumb"><a href="index.html"><span data-zh="">← 返回硬件算力</span><span data-en="">← Back to Compute</span></a></p>
-<div class="fx-top"><span class="fx-badge"><span data-zh="">整机</span><span data-en="">Systems</span></span><span class="fx-badge"><span data-zh="">未公布单价</span><span data-en="">No public price</span></span></div>
+<div class="fx-top"><span class="fx-badge"><span data-zh="">整机</span><span data-en="">Systems</span></span></div>
 <h1><span data-zh="">NVIDIA GB200 NVL72</span><span data-en="">NVIDIA GB200 NVL72</span></h1>
-<p class="fx-price-note"><span data-zh=""><span data-zh="">未公布单价</span><span data-en="">No public price</span></span><span data-en=""><span data-zh="">未公布单价</span><span data-en="">No public price</span></span> · <span data-zh="">官方页未给公开单价；这类产品通常按整机、云实例或询价成交，不拿经销商价冒充官方价。</span><span data-en="">No public unit price on the official page; these usually sell as systems, cloud instances or on request, so dealer quotes are not presented as official.</span></p>
 <p class="fx-entry-lead"><span data-zh="">机架级系统：36 颗 Grace CPU 加 72 颗 Blackwell GPU，组成一个 72 卡 NVLink 域。它回答的是「一个机架能否当一台大机器用」，不是单卡规格。采购要连液冷、供电与整架网络一起算；另注意 NVIDIA 页面写 13.4 TB HBM3E，Azure 同代整架写 13.5 TB，引用时必须注明来源口径。</span><span data-en="">A rack-scale system: 36 Grace CPUs and 72 Blackwell GPUs form one 72-GPU NVLink domain. It answers whether a rack can act as one large machine, not what one card looks like. Purchase includes liquid cooling, power and fabric. Note that NVIDIA lists 13.4 TB HBM3E while Azure lists 13.5 TB for the same rack generation; always state the source.</span></p>
 <section class="fx-entry-sec"><h2><span data-zh="">关键参数</span><span data-en="">Key specs</span></h2><dl class="fx-specs"><div><dt>配置 / configuration</dt><dd>36 Grace CPUs + 72 Blackwell GPUs</dd></div><div><dt>GPU 内存 / GPU memory</dt><dd>13.4 TB HBM3E</dd></div><div><dt>NVLink 带宽 / NVLink</dt><dd>130 TB/s</dd></div><div><dt>NVFP4 算力 / NVFP4</dt><dd>1,440 PFLOPS</dd></div><div><dt>FP8 算力 / FP8</dt><dd>720 PFLOPS</dd></div><div><dt>CPU 核心 / CPU cores</dt><dd>2,592 Arm Neoverse V2 cores</dd></div><div><dt>CPU 内存 / CPU memory</dt><dd>17 TB LPDDR5X</dd></div><div><dt>散热 / cooling</dt><dd>liquid-cooled rack</dd></div></dl></section>
 <section class="fx-entry-sec"><h2><span data-zh="">官方原文怎么说</span><span data-en="">What the source says</span></h2><figure class="fx-evidence">
@@ -123,7 +122,6 @@
 <div><dt><span data-zh="">类目</span><span data-en="">Category</span></dt><dd><span data-zh="">整机</span><span data-en="">Systems</span></dd></div>
 <div><dt><span data-zh="">状态</span><span data-en="">Status</span></dt><dd><span data-zh="">已出货</span><span data-en="">Shipping</span></dd></div>
 <div><dt><span data-zh="">适合</span><span data-en="">Use cases</span></dt><dd><span data-zh="">集群</span><span data-en="">Cluster</span></dd></div>
-<div><dt><span data-zh="">价格口径</span><span data-en="">Price basis</span></dt><dd><span data-zh="">未公布单价</span><span data-en="">No public price</span> · not-published</dd></div>
 </dl>
 </section>
 <section class="fx-entry-sec"><h2><span data-zh="">同类目还有</span><span data-en="">More in this category</span></h2><ul class="fx-list"><li><a href="amd-helios.html"><span data-zh="">AMD Helios 机架</span><span data-en="">AMD Helios rack</span></a></li><li><a href="nvidia-dgx-b200.html"><span data-zh="">NVIDIA DGX B200</span><span data-en="">NVIDIA DGX B200</span></a></li><li><a href="nvidia-dgx-spark.html"><span data-zh="">NVIDIA DGX Spark</span><span data-en="">NVIDIA DGX Spark</span></a></li></ul></section>

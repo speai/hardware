@@ -34,7 +34,7 @@
 - [NVIDIA GeForce RTX 4090](https://hardware.specul.com/nvidia-geforce-rtx-4090.html) — 回答消费级单卡跑本地模型时的显存上限、整卡功耗与整机电源要求。不回答多卡并联能力：该型号官方标注不支持 NVLink，多卡只能走 PCIe，实际可用显存仍以单卡
 - [NVIDIA GeForce RTX 5060 Ti 16GB](https://hardware.specul.com/nvidia-geforce-rtx-5060-ti-16gb.html) — 预算型 16 GB Blackwell：128-bit GDDR7、448 GB/s、4,608 CUDA 核心、759 AI TOPS，卡功耗 180 W，建
 - [NVIDIA GeForce RTX 5070](https://hardware.specul.com/nvidia-geforce-rtx-5070.html) — Blackwell 中端卡：12 GB GDDR7、192-bit、672 GB/s、6,144 CUDA 核心、988 AI TOPS，卡功耗 250 W，建
-- [NVIDIA GeForce RTX 5070 Ti](https://hardware.specul.com/nvidia-geforce-rtx-5070-ti.html) — 16 GB GDDR7、896 GB/s、8,960 CUDA 核心、1,406 AI TOPS，卡功耗 300 W，建议 750 W，起售价 749 美元。比
+- [NVIDIA GeForce RTX 5070 Ti](https://hardware.specul.com/nvidia-geforce-rtx-5070-ti.html) — 16 GB GDDR7、896 GB/s、8,960 CUDA 核心、1,406 AI TOPS，卡功耗 300 W，建议 750 W。比 RTX 5080 少
 - [NVIDIA GeForce RTX 5080](https://hardware.specul.com/nvidia-geforce-rtx-5080.html) — Blackwell 次旗舰：16 GB GDDR7、960 GB/s、10,752 CUDA 核心、1,801 AI TOPS，卡功耗 360 W，建议 850
 - [NVIDIA GeForce RTX 5090](https://hardware.specul.com/nvidia-geforce-rtx-5090.html) — 消费级 Blackwell 卡，32 GB GDDR7 与 1,792 GB/s 让它成为单机跑 4-bit 30B 级模型的常见选择。575 W 卡功耗与 1
 - [NVIDIA H100 NVL](https://hardware.specul.com/nvidia-h100-nvl.html) — 回答「H100 NVL 的 94GB HBM3、3.9TB/s、FP16 1,671 TF 与 350–400W」。1,671 TF 是带稀疏的 FP16 Te
