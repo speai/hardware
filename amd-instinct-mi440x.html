@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"/>
+<meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>AMD Instinct MI440X · 硬件算力</title>
 <meta content="回答「MI400 家族里给标准 8 卡服务器的是哪一档」。MI440X 是 AMD 的 8 卡服务器 drop-in 型号，配 EPYC Venice；显存与带宽沿用 MI400 系列的 432GB HBM4 / 19.6TB/s，FP4/FP8 分别约 40 / 20 PFLOPS。注意：AMD " name="description"/>
@@ -17,10 +17,10 @@
 <link href="assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer src="brand.js?v=0f5068992789"></script>
+<script defer="" src="brand.js?v=0f5068992789"></script>
 <link href="brand.css?v=0f5068992789" rel="stylesheet"/>
-<link href="site.css" rel="stylesheet"/>
-<link href="hardware.css" rel="stylesheet"/>
+<link href="site.css?v=f9ae72d86bb3" rel="stylesheet"/>
+<link href="hardware.css?v=868dc70e3aaf" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"AMD Instinct MI440X · 硬件算力","description":"回答「MI400 家族里给标准 8 卡服务器的是哪一档」。MI440X 是 AMD 的 8 卡服务器 drop-in 型号，配 EPYC Venice；显存与带宽沿用 MI400 系列的 432GB HBM4 / 19.6TB/s，FP4/FP8 分别约 40 / 20 PFLOPS。注意：AMD ","url":"https://hardware.specul.com/amd-instinct-mi440x.html","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <link href="https://hardware.specul.com/amd-instinct-mi440x.html" hreflang="zh-CN" rel="alternate"/><link href="https://hardware.specul.com/en/amd-instinct-mi440x.html" hreflang="en" rel="alternate"/><link href="https://hardware.specul.com/amd-instinct-mi440x.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
@@ -98,9 +98,8 @@
 <main id="main">
 <div class="container ms-page fx-entry">
 <p class="fx-crumb"><a href="index.html"><span data-zh="">← 返回硬件算力</span><span data-en="">← Back to Compute</span></a></p>
-<div class="fx-top"><span class="fx-badge"><span data-zh="">加速卡</span><span data-en="">Accelerators</span></span><span class="fx-badge"><span data-zh="">未公布单价</span><span data-en="">No public price</span></span></div>
+<div class="fx-top"><span class="fx-badge"><span data-zh="">加速卡</span><span data-en="">Accelerators</span></span></div>
 <h1><span data-zh="">AMD Instinct MI440X</span><span data-en="">AMD Instinct MI440X</span></h1>
-<p class="fx-price-note"><span data-zh=""><span data-zh="">未公布单价</span><span data-en="">No public price</span></span><span data-en=""><span data-zh="">未公布单价</span><span data-en="">No public price</span></span> · <span data-zh="">官方页未给公开单价；这类产品通常按整机、云实例或询价成交，不拿经销商价冒充官方价。</span><span data-en="">No public unit price on the official page; these usually sell as systems, cloud instances or on request, so dealer quotes are not presented as official.</span></p>
 <p class="fx-entry-lead"><span data-zh="">回答「MI400 家族里给标准 8 卡服务器的是哪一档」。MI440X 是 AMD 的 8 卡服务器 drop-in 型号，配 EPYC Venice；显存与带宽沿用 MI400 系列的 432GB HBM4 / 19.6TB/s，FP4/FP8 分别约 40 / 20 PFLOPS。注意：AMD 尚未单独发布 MI440X 规格页，以上算力与显存数字来自 MI400 系列同代资料与第三方汇总，卡片按「厂商口径」标记，不当作已复核的独立规格。</span><span data-en="">Answers which MI400 family member targets standard 8-GPU servers. MI440X is AMD’s drop-in 8-GPU server part paired with EPYC Venice; it carries the MI400 platform’s 432GB of HBM4 and 19.6TB/s of bandwidth, with roughly 40 / 20 PFLOPS at FP4 / FP8. Caveat: AMD has not published a standalone MI440X spec sheet, so those compute and memory figures come from same-generation MI400 material and third-party summaries; this card marks them as vendor claims, not independently verified specs.</span></p>
 <section class="fx-entry-sec"><h2><span data-zh="">关键参数</span><span data-en="">Key specs</span></h2><dl class="fx-specs"><div><dt>architecture</dt><dd>CDNA 5</dd></div><div><dt>form</dt><dd>standard 8-GPU OAM server, drop-in with EPYC Venice</dd></div><div><dt>memory</dt><dd>432 GB HBM4 (MI400 platform)</dd></div><div><dt>memory bandwidth</dt><dd>19.6 TB/s (MI400 platform)</dd></div><div><dt>FP4</dt><dd>~40 PFLOPS (platform figure)</dd></div><div><dt>FP8</dt><dd>~20 PFLOPS (platform figure)</dd></div><div><dt>scale-up</dt><dd>Infinity Fabric; UALink scale-out</dd></div></dl></section>
 <section class="fx-entry-sec"><h2><span data-zh="">官方原文怎么说</span><span data-en="">What the source says</span></h2><figure class="fx-evidence">
@@ -119,7 +118,6 @@
 <div><dt><span data-zh="">类目</span><span data-en="">Category</span></dt><dd><span data-zh="">加速卡</span><span data-en="">Accelerators</span></dd></div>
 <div><dt><span data-zh="">状态</span><span data-en="">Status</span></dt><dd><span data-zh="">已发布 / 未出货</span><span data-en="">Announced</span></dd></div>
 <div><dt><span data-zh="">适合</span><span data-en="">Use cases</span></dt><dd><span data-zh="">训练</span><span data-en="">Training</span> · <span data-zh="">在线服务</span><span data-en="">Serving</span></dd></div>
-<div><dt><span data-zh="">价格口径</span><span data-en="">Price basis</span></dt><dd><span data-zh="">未公布单价</span><span data-en="">No public price</span> · not-published</dd></div>
 </dl>
 </section>
 <section class="fx-entry-sec"><h2><span data-zh="">同类目还有</span><span data-en="">More in this category</span></h2><ul class="fx-list"><li><a href="amd-instinct-mi210.html"><span data-zh="">AMD Instinct MI210</span><span data-en="">AMD Instinct MI210</span></a></li><li><a href="amd-instinct-mi300x.html"><span data-zh="">AMD Instinct MI300X</span><span data-en="">AMD Instinct MI300X</span></a></li><li><a href="amd-instinct-mi325x.html"><span data-zh="">AMD Instinct MI325X</span><span data-en="">AMD Instinct MI325X</span></a></li></ul></section>
