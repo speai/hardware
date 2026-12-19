@@ -1,27 +1,28 @@
 <!DOCTYPE html>
-<html lang="en" data-lang="en">
+
+<html data-lang="en" lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Edge inference trade-offs: fitting models into phones, lapto… — Specul</title>
-  <meta name="description" content="How power, memory and thermal limits on devices decide model tier, quantisation and product shape." />
-  <link rel="canonical" href="https://hardware.specul.com/en/deep-reads/edge-inference-tradeoffs.html" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Edge inference trade-offs: fitting models into phones, lapto…" />
-  <meta property="og:url" content="https://hardware.specul.com/en/deep-reads/edge-inference-tradeoffs.html" />
-  <meta property="og:title" content="Edge inference trade-offs: fitting models into phones, lapto… — Specul" />
-  <meta property="og:description" content="How power, memory and thermal limits on devices decide model tier, quantisation and product shape." />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:locale:alternate" content="zh_CN" />
-  <meta name="theme-color" content="#16121f" />
-  <link rel="icon" type="image/png" href="../../assets/brand/dandelion-favicon-site.png" />
-  <link rel="apple-touch-icon" href="../../assets/brand/dandelion-apple-touch-site.png" />
-  <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-  <script defer src="../../brand.js?v=0f5068992789"></script>
-  <link rel="stylesheet" href="../../brand.css?v=0f5068992789" />
-  <link rel="stylesheet" href="../../site.css?v=f9ae72d86bb3" />
-  <link rel="alternate" hreflang="zh-CN" href="https://hardware.specul.com/deep-reads/edge-inference-tradeoffs.html" /><link rel="alternate" hreflang="en" href="https://hardware.specul.com/en/deep-reads/edge-inference-tradeoffs.html" /><link rel="alternate" hreflang="x-default" href="https://hardware.specul.com/deep-reads/edge-inference-tradeoffs.html" /><link rel="stylesheet" href="../../hub.css?v=5d747705c301" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Edge inference trade-offs: fitting models into pho… — Specul","description":"How power, memory and thermal limits on devices decide model tier, quantisation and product shape.","url":"https://hardware.specul.com/en/deep-reads/edge-inference-tradeoffs.html","inLanguage":["en","zh-CN"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Edge inference trade-offs: fitting models into phones, lapto… — Specul</title>
+<meta content="How power, memory and thermal limits on devices decide model tier, quantisation and product shape." name="description"/>
+<link href="https://hardware.specul.com/en/deep-reads/edge-inference-tradeoffs.html" rel="canonical"/>
+<meta content="website" property="og:type"/>
+<meta content="Edge inference trade-offs: fitting models into phones, lapto…" property="og:site_name"/>
+<meta content="https://hardware.specul.com/en/deep-reads/edge-inference-tradeoffs.html" property="og:url"/>
+<meta content="Edge inference trade-offs: fitting models into phones, lapto… — Specul" property="og:title"/>
+<meta content="How power, memory and thermal limits on devices decide model tier, quantisation and product shape." property="og:description"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="zh_CN" property="og:locale:alternate"/>
+<meta content="#16121f" name="theme-color"/>
+<link href="../../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
+<link href="../../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
+<script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
+<script defer="" src="../../brand.js?v=0f5068992789"></script>
+<link href="../../brand.css?v=0f5068992789" rel="stylesheet"/>
+<link href="../../site.css?v=f9ae72d86bb3" rel="stylesheet"/>
+<link href="https://hardware.specul.com/deep-reads/edge-inference-tradeoffs.html" hreflang="zh-CN" rel="alternate"/><link href="https://hardware.specul.com/en/deep-reads/edge-inference-tradeoffs.html" hreflang="en" rel="alternate"/><link href="https://hardware.specul.com/deep-reads/edge-inference-tradeoffs.html" hreflang="x-default" rel="alternate"/><link href="../../hub.css?v=5d747705c301" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Edge inference trade-offs: fitting models into pho… — Specul","description":"How power, memory and thermal limits on devices decide model tier, quantisation and product shape.","url":"https://hardware.specul.com/en/deep-reads/edge-inference-tradeoffs.html","inLanguage":["en","zh-CN"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
 </head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
@@ -31,129 +32,128 @@
      ⚠ 这段注释里**不能出现反引号**：它在模板字符串内部，反引号会提前结束模板
      （写这段时踩了第 4 次；pitfalls 里早有记录）。 -->
 <body class="brand-ambient has-tabbar has-tabbar-1row">
-  <a class="t-skip" href="#main"><span data-zh>跳到主要内容</span><span data-en>Skip to main content</span></a>
-  <header class="site-header">
-    <div class="container site-bar">
-      <a class="brand" href="https://specul.com/" title="投机取巧">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-text">
-          <span class="brand-name" id="markName" data-zh-name="投机取巧" data-en-name="Speculative Speculation">投机取巧</span>
-          <span class="brand-sub" id="markSub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
-        </span>
-      </a>
-      <nav class="nav-links" aria-label="站点导航">
-        <a href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a>
-        <a href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a>
-        <a href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a>
-        <a href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a>
-        <a href="https://demos.specul.com/"><span data-zh>作品演示</span><span data-en>Playground</span></a>
-        <a href="https://oss.specul.com/"><span data-zh>开源库</span><span data-en>OSS</span></a>
-        <a href="https://hardware.specul.com/" aria-current="page"><span data-zh>硬件算力</span><span data-en>Compute</span></a>
-        <a href="https://papers.specul.com/"><span data-zh>AI 论文</span><span data-en>AI Papers</span></a>
-        <a href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a>
-        <a href="https://nav.specul.com/"><span data-zh>AI 导航</span><span data-en>AI Directory</span></a>
-      </nav>
-      <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
+<a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
+<header class="site-header">
+<div class="container site-bar">
+<a class="brand" href="https://specul.com/" title="Specul">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="brand-text">
+<span class="brand-name" data-en-name="Speculative Speculation" data-zh-name="投机取巧" id="markName">Specul</span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation" id="markSub">Speculative Speculation</span>
+</span>
+</a>
+<nav aria-label="Site navigation" class="nav-links">
+<a href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span data-zh="">作品演示</span><span data-en="">Playground</span></a>
+<a href="https://oss.specul.com/"><span data-zh="">开源库</span><span data-en="">OSS</span></a>
+<a aria-current="page" href="https://hardware.specul.com/"><span data-zh="">硬件算力</span><span data-en="">Compute</span></a>
+<a href="https://papers.specul.com/"><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></a>
+<a href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a href="https://nav.specul.com/"><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></a>
+</nav>
+<!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
            链接独占第二行居中 —— 这才是下面注释里方案 B 想要的样子。 -->
-      <span class="nav-tools">
-        <a class="icon-btn" href="https://specul.com/search.html" aria-label="搜索" data-ui-aria-label-zh="搜索" data-ui-aria-label-en="Search" title="搜索全站" data-ui-title-zh="搜索全站" data-ui-title-en="Search all sites"><span aria-hidden="true">⌕</span></a>
-        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题" title="切换明暗主题">☾</button>
-        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language" title="Switch language">EN</button>
-      </span>
-      <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
+<span class="nav-tools">
+<a aria-label="Search" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="Search the site"><span aria-hidden="true">⌕</span></a>
+<button aria-label="Toggle light/dark theme" class="icon-btn" id="themeBtn" title="Toggle light/dark theme" type="button">☾</button>
+<button aria-label="Switch language" class="icon-btn" id="langBtn" title="Switch language" type="button">EN</button>
+</span>
+<!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
            无脚本时 CSS 不会显示它，而是把 .nav-links 在窄屏放出来 —— 不会出现
            「导航被藏进一个点了没反应的按钮」。 -->
-      <button class="nav-burger" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navDrawer">
-        <i></i><i></i><i></i>
-      </button>
-    </div>
-  </header>
-  <div class="nav-scrim"></div>
-  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="站点导航">
-    <div class="nav-drawer-h">
-      <span class="brand-name"><span data-zh>投机取巧</span><span data-en>Speculative Speculation</span></span>
-      <span class="brand-sub" data-zh-sub="Speculative Speculation" data-en-sub="">Speculative Speculation</span>
-      <button class="nav-dclose" type="button" aria-label="关闭">×</button>
-    </div>
-    <nav class="nav-drawer-list">
-      <a href="https://specul.com/"><span><span data-zh>首页</span><span data-en>Home</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://learn.specul.com/"><span><span data-zh>学 AI</span><span data-en>Learn</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://tools.specul.com/"><span><span data-zh>工具</span><span data-en>Tools</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://models.specul.com/"><span><span data-zh>模型</span><span data-en>Models</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://demos.specul.com/"><span><span data-zh>作品演示</span><span data-en>Playground</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://oss.specul.com/"><span><span data-zh>开源库</span><span data-en>OSS</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://hardware.specul.com/" aria-current="page" class="nav-group-start"><span><span data-zh>硬件算力</span><span data-en>Compute</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://papers.specul.com/"><span><span data-zh>AI 论文</span><span data-en>AI Papers</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://chain.specul.com/"><span><span data-zh>链</span><span data-en>Chain</span></span><span class="ar" aria-hidden="true">→</span></a>
-      <a href="https://nav.specul.com/" class="nav-group-start" data-nav-group="external"><span><span data-zh>AI 导航</span><span data-en>AI Directory</span></span><span class="ar" aria-hidden="true">↗</span></a>
-    </nav>
-    <div class="nav-drawer-foot">
-      <p><span data-zh>内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
-      <nav><a href="https://specul.com/legal.html"><span data-zh>法律条款</span><span data-en>Legal terms</span></a></nav>
-    </div>
-  </aside>
-  <main id="main">
+<button aria-controls="navDrawer" aria-expanded="false" aria-label="Open menu" class="nav-burger" type="button">
+<i></i><i></i><i></i>
+</button>
+</div>
+</header>
+<div class="nav-scrim"></div>
+<aside aria-hidden="true" aria-label="Site navigation" class="nav-drawer" id="navDrawer">
+<div class="nav-drawer-h">
+<span class="brand-name"><span data-zh="">投机取巧</span><span data-en="">Speculative Speculation</span></span>
+<span class="brand-sub" data-en-sub="" data-zh-sub="Speculative Speculation">Speculative Speculation</span>
+<button aria-label="Close" class="nav-dclose" type="button">×</button>
+</div>
+<nav class="nav-drawer-list">
+<a href="https://specul.com/"><span><span data-zh="">首页</span><span data-en="">Home</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://learn.specul.com/"><span><span data-zh="">学 AI</span><span data-en="">Learn</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://tools.specul.com/"><span><span data-zh="">工具</span><span data-en="">Tools</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://models.specul.com/"><span><span data-zh="">模型</span><span data-en="">Models</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://demos.specul.com/"><span><span data-zh="">作品演示</span><span data-en="">Playground</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://oss.specul.com/"><span><span data-zh="">开源库</span><span data-en="">OSS</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a aria-current="page" class="nav-group-start" href="https://hardware.specul.com/"><span><span data-zh="">硬件算力</span><span data-en="">Compute</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://papers.specul.com/"><span><span data-zh="">AI 论文</span><span data-en="">AI Papers</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a href="https://chain.specul.com/"><span><span data-zh="">链</span><span data-en="">Chain</span></span><span aria-hidden="true" class="ar">→</span></a>
+<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/"><span><span data-zh="">AI 导航</span><span data-en="">AI Directory</span></span><span aria-hidden="true" class="ar">↗</span></a>
+</nav>
+<div class="nav-drawer-foot">
+<p><span data-zh="">内容站覆盖学、用、选、跑；AI 导航是站外的 AI 网站目录，点出去看。</span><span data-en="">Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</span></p>
+<nav><a href="https://specul.com/legal.html"><span data-zh="">法律条款</span><span data-en="">Legal terms</span></a></nav>
+</div>
+</aside>
+<main id="main">
 <div class="hub-page">
 <header class="hub-hero">
-  <p class="hub-eyebrow"><span data-zh>出版级深读 · 硬件 · 端侧推理</span><span data-en>Deep read · Hardware · edge inference</span></p>
-  <h1 class="hub-title"><span data-zh>端侧推理的取舍：把模型塞进手机、笔电与边缘盒子</span><span data-en>Edge inference trade-offs: fitting models into phones, laptops and edge boxes</span></h1>
-  <p class="hub-lede"><span data-zh>端侧设备的功耗、内存与散热约束如何决定模型档位、量化方式与产品形态。</span><span data-en>How power, memory and thermal limits on devices decide model tier, quantisation and product shape.</span></p>
-  <p class="hub-meta"><span data-zh>适合谁：端侧与嵌入式产品团队、评估离线部署可能性的架构师；读完能做：能为一个端侧场景选择合理的设备、模型档位与降级策略。；预计 14 分钟。最后核验：2026-12-19。</span><span data-en>Best for: On-device and embedded product teams, Architects assessing offline deployment; after reading you can: Pick sensible device, model tier and fallback for an edge scenario.; about 14 minutes. Last checked: 2026-12-19.</span></p>
+<p class="hub-eyebrow"><span data-zh="">出版级深读 · 硬件 · 端侧推理</span><span data-en="">Deep read · Hardware · edge inference</span></p>
+<h1 class="hub-title"><span data-zh="">端侧推理的取舍：把模型塞进手机、笔电与边缘盒子</span><span data-en="">Edge inference trade-offs: fitting models into phones, laptops and edge boxes</span></h1>
+<p class="hub-lede"><span data-zh="">端侧设备的功耗、内存与散热约束如何决定模型档位、量化方式与产品形态。</span><span data-en="">How power, memory and thermal limits on devices decide model tier, quantisation and product shape.</span></p>
+<p class="hub-meta"><span data-zh="">适合谁：端侧与嵌入式产品团队、评估离线部署可能性的架构师；读完能做：能为一个端侧场景选择合理的设备、模型档位与降级策略。；预计 14 分钟。最后核验：2026-12-19。</span><span data-en="">Best for: On-device and embedded product teams, Architects assessing offline deployment; after reading you can: Pick sensible device, model tier and fallback for an edge scenario.; about 14 minutes. Last checked: 2026-12-19.</span></p>
 </header>
-<nav class="hub-toc" aria-label="On this page"><a href="#answer"><span data-zh>五分钟结论</span><span data-en>Five-minute answer</span></a><a href="#s1"><span data-zh>端侧设备的数据中心思维为什么失效</span><span data-en>Why datacentre thinking fails on devices</span></a><a href="#s2"><span data-zh>内存与带宽：统一内存设备的优势与局限</span><span data-en>Memory and bandwidth: unified-memory pros and cons</span></a><a href="#s3"><span data-zh>功耗与散热：持续性能才是真实性能</span><span data-en>Power and thermals: sustained performance is real performance</span></a><a href="#s4"><span data-zh>模型档位与量化：端侧怎么选</span><span data-en>Model tiers and quantisation on edge</span></a><a href="#s5"><span data-zh>端侧产品形态：离线小模型 + 云端兜底</span><span data-en>Edge product pattern: local small model with cloud fallback</span></a><a href="#fail"><span data-zh>失败边界</span><span data-en>Failure boundaries</span></a><a href="#next"><span data-zh>下一步</span><span data-en>Next steps</span></a><a href="#sources"><span data-zh>来源</span><span data-en>Sources</span></a></nav>
-<section class="hub-answer" id="answer"><h2><span data-zh>五分钟结论</span><span data-en>Five-minute answer</span></h2><ul><li><span data-zh>端侧瓶颈依次是内存容量、内存带宽、功耗与散热，不是算力数字。</span><span data-en>Edge bottlenecks are memory capacity, bandwidth, power and thermals—not raw compute.</span></li><li><span data-zh>统一内存与大容量显存让中杯模型能跑，但低带宽限制生成速度。</span><span data-en>Unified memory runs medium models but lower bandwidth caps token speed.</span></li><li><span data-zh>好的端侧产品会在本地小模型、云端大模型与规则之间自动路由。</span><span data-en>Good edge products route among local models, cloud models and rules.</span></li><li><span data-zh>离线与隐私是端侧真正的价值，复杂度不是。</span><span data-en>Offline use and privacy are the real value of edge—not complexity.</span></li></ul></section>
-<section class="hub-section" id="s1"><h2 class="hub-h2"><span data-zh>端侧设备的数据中心思维为什么失效</span><span data-en>Why datacentre thinking fails on devices</span></h2><p class="lede"><span data-zh>数据中心有稳定供电、强力空调和集群调度；手机、笔电、迷你主机与边缘盒则受限于电池或小电源、被动散热或小风扇、固定的内存容量与共享内存带宽。把服务器上的部署方案照搬过来，通常会遇到发热降频、内存不足或响应太慢。</span><span data-en>Datacentres have steady power, cooling and schedulers; phones, laptops, mini PCs and edge boxes face batteries or small supplies, passive or small fans, fixed memory and shared bandwidth. Copying server plans causes throttling, OOM or slow responses.</span></p><p class="lede"><span data-zh>端侧的特点是“资源紧、用户就在旁边”：响应延迟被直接感知，同时设备上往往存着最私人的数据。这也决定了端侧推理的价值：低延迟与隐私，而不是追求最强能力。</span><span data-en>Edge means tight resources and a user right there: latency is felt and data is personal. That defines its value—low latency and privacy, not peak capability.</span></p></section><section class="hub-section" id="s2"><h2 class="hub-h2"><span data-zh>内存与带宽：统一内存设备的优势与局限</span><span data-en>Memory and bandwidth: unified-memory pros and cons</span></h2><p class="lede"><span data-zh>Apple Silicon 的 M 系列、AMD Ryzen AI Max+ 395 这类设备把 CPU、GPU 与 NPU 放在同一块芯片上，共享大容量高速内存。好处是能放下 30B–70B 级的量化模型；局限是内存带宽通常低于同代独立显卡，解码速度受限。</span><span data-en>Devices such as Apple M-series and AMD Ryzen AI Max+ 395 put CPU, GPU and NPU on one chip sharing large fast memory. They hold quantised 30B–70B models, but bandwidth is usually below discrete cards, capping decode speed.</span></p><p class="lede"><span data-zh>独立显卡型边缘设备（如 Jetson AGX Thor/Orin、RTX 桌面机）有专用显存与较高带宽，但显存容量固定、功耗与散热要求更高。选择时按“模型放不放得下”和“每秒能吐多少 token”两个问题判断。</span><span data-en>Discrete-GPU edge devices (Jetson AGX Thor/Orin, RTX desktops) have dedicated memory and higher bandwidth but fixed capacity and higher power/thermal needs. Decide by fit and token rate.</span></p></section><section class="hub-section" id="s3"><h2 class="hub-h2"><span data-zh>功耗与散热：持续性能才是真实性能</span><span data-en>Power and thermals: sustained performance is real performance</span></h2><p class="lede"><span data-zh>规格表上的峰值算力只在短时间成立。设备连续运行时，散热能力决定芯片能维持的功耗上限；被动散热的迷你主机或手机在几分钟重负载后就会降频，生成速度明显变慢。</span><span data-en>Peak specs hold only briefly. Under sustained load thermals cap power; passively cooled mini PCs or phones throttle after minutes, slowing generation.</span></p><p class="lede"><span data-zh>产品设计要考虑这一点：限制单次生成长度、在高温或低电量时降级到更小模型、避免在后台与前台同时跑重任务，并给用户可见的状态提示（如“正在使用本地模型”）。</span><span data-en>Design for it: cap generation length, degrade to smaller models when hot or low on battery, avoid competing background loads and show visible state such as “local model in use”.</span></p></section><section class="hub-section" id="s4"><h2 class="hub-h2"><span data-zh>模型档位与量化：端侧怎么选</span><span data-en>Model tiers and quantisation on edge</span></h2><p class="lede"><span data-zh>粗略的经验是：2B–4B 档适合手机与低功耗设备（如 Gemma 4 E2B/E4B、MiniCPM5 1B/2B、Phi mini）；7B–15B 适合笔电与迷你主机；20B–32B 需要大统一内存或高显存桌面卡；再大就要靠云端。</span><span data-en>Rules of thumb: 2B–4B for phones and low-power devices (Gemma 4 E2B/E4B, MiniCPM5 1B/2B, Phi mini); 7B–15B for laptops and mini PCs; 20B–32B needs large unified memory or high-memory desktop cards; beyond that go cloud.</span></p><p class="lede"><span data-zh>量化在端侧几乎是必选项（GGUF/INT4 等），但要注意小模型在低位量化下损失比例更大，优先选用官方提供的量化档或有成熟社区验证的格式，并用自己的任务抽样验收。</span><span data-en>Quantisation is nearly mandatory on edge (GGUF/INT4), but small models lose proportionally more at low bits; prefer official or well-validated formats and accept on your tasks.</span></p></section><section class="hub-section" id="s5"><h2 class="hub-h2"><span data-zh>端侧产品形态：离线小模型 + 云端兜底</span><span data-en>Edge product pattern: local small model with cloud fallback</span></h2><p class="lede"><span data-zh>成熟的端侧 AI 产品很少“全本地”或“全云端”，而是混合路由：默认在本地完成高频、隐私敏感、对延迟敏感的任务（听写、摘要、改写、离线问答）；遇到复杂请求、本地置信度低或设备资源不足时，明确告知用户后转云端处理。</span><span data-en>Mature edge AI is rarely all-local or all-cloud: route by default to local for frequent, private, latency-sensitive tasks (dictation, summaries, rewriting, offline QA); escalate to cloud with clear notice when requests are hard, confidence is low or resources are tight.</span></p><p class="lede"><span data-zh>路由逻辑本身要可配置、可关闭：企业用户可能要求完全离线，个人用户可能接受云端增强。数据上传前做脱敏与告知，是端侧产品建立信任的关键。</span><span data-en>Routing must be configurable and switchable: enterprises may demand fully offline, individuals may accept cloud. Redaction and notice before upload build trust.</span></p></section>
-
-<section class="hub-section" id="fail"><h2 class="hub-h2"><span data-zh>失败边界与常见误读</span><span data-en>Failure boundaries and misreadings</span></h2><section class="hub-checklist"><h2><span data-zh>这些情况会失效</span><span data-en>Where this breaks</span></h2><ul><li><span data-zh>按峰值算力选芯片，真机连续跑三分钟就降频。</span><span data-en>Choosing chips by peak compute; sustained runs throttle after minutes.</span></li><li><span data-zh>把 32B 模型塞进 8GB 内存设备，靠交换分区勉强运行。</span><span data-en>Forcing a 32B model into an 8GB device via swap.</span></li><li><span data-zh>以为端侧模型可以替代云端做复杂推理，体验落差大。</span><span data-en>Expecting edge models to replace cloud for hard reasoning.</span></li><li><span data-zh>离线场景没有降级策略，网络断了功能全黑。</span><span data-en>No offline fallback when the network drops.</span></li></ul></section></section>
-<aside class="hub-boundary"><h2><span data-zh>边界与不适用</span><span data-en>Boundaries and non-goals</span></h2><p><span data-zh>本页不提供具体设备性能数据或价格；端侧适配以各设备与推理框架的官方文档及实机实测为准。</span><span data-en>No device performance data or prices; see official docs and real-device testing.</span></p></aside>
-<section class="hub-section" id="next"><h2 class="hub-h2"><span data-zh>下一步</span><span data-en>Next steps</span></h2><div class="hub-cards"><a class="hub-card" href="https://hardware.specul.com/deep-reads/edge-inference-tradeoffs.html"><b><span data-zh>端侧推理的取舍：把模型塞进手机、笔电与边缘盒子</span><span data-en>Edge inference trade-offs: fitting models into phones, laptops and edge boxes</span></b><span><span data-zh>硬件算力 · 数据中心有稳定供电、强力空调和集群调度；手机、笔电、迷你主机与边缘盒则受限于电池或小电源、被动散热或小风扇、固…</span><span data-en>Compute · Datacentres have steady power, cooling and schedulers; phones, laptop…</span></span></a><a class="hub-card" href="https://hardware.specul.com/en/deep-reads/edge-inference-tradeoffs.html"><b><span data-zh>端侧推理的取舍：把模型塞进手机、笔电与边缘盒子</span><span data-en>Edge inference trade-offs: fitting models into phones, laptops and edge boxes</span></b><span><span data-zh>硬件算力 · 数据中心有稳定供电、强力空调和集群调度；手机、笔电、迷你主机与边缘盒则受限于电池或小电源、被动散热或小风扇、固…</span><span data-en>Compute · Datacentres have steady power, cooling and schedulers; phones, laptop…</span></span></a><a class="hub-card" href="https://models.specul.com/guides/edge-deployment.html"><b><span data-zh>端侧部署：带宽、量化与功耗的三重约束</span><span data-en>Edge deployment: bandwidth, quantisation and power</span></b><span><span data-zh>模型 · 端侧不是「小一号的服务器」。内存带宽、功耗和散热先于算力成为上限。选型要按 token/s、内存峰值和持续功耗…</span><span data-en>Models · An edge device is not a small server: memory bandwidth, power and coo…</span></span></a><a class="hub-card" href="https://hardware.specul.com/cloud/serverless.html"><b><span data-zh>Serverless / 托管推理</span><span data-en>Serverless &amp; hosted inference</span></b><span><span data-zh>硬件算力 · 按秒或按 token 计费，冷启动与并发要实测；适合突发与 API 化。 这一页收 5 家；点进单卡看计费、区…</span><span data-en>Compute · 按秒或按 token 计费，冷启动与并发要实测；适合突发与 API 化。 这一页收 5 家；点进单卡看计费、区域、存储出网、合规与核验入口。</span></span></a><a class="hub-card" href="https://specul.com/comparisons/inference-accelerators.html"><b><span data-zh>推理加速卡：按场景分档对照</span><span data-en>Inference accelerators by scenario tier</span></b><span><span data-zh>主站 · 选型对照 · 不含价格</span><span data-en>Home · Selection matrix · no pricing</span></span></a><a class="hub-card" href="https://specul.com/en/comparisons/inference-accelerators.html"><b><span data-zh>推理加速卡：按场景分档对照</span><span data-en>Inference accelerators by scenario tier</span></b><span><span data-zh>主站 · 选型对照 · 不含价格</span><span data-en>Home · Selection matrix · no pricing</span></span></a></div></section>
-<section class="hub-section hub-related"><h2 class="hub-h2"><span data-zh>同主题延伸</span><span data-en>Related reading</span></h2><div class="hub-cards"><a class="hub-card" href="https://hardware.specul.com/deep-reads/edge-inference-tradeoffs.html"><b><span data-zh>端侧推理的取舍：把模型塞进手机、笔电与边缘盒子</span><span data-en>Edge inference trade-offs: fitting models into phones, laptops and edge boxes</span></b><span><span data-zh>硬件算力 · 数据中心有稳定供电、强力空调和集群调度；手机、笔电、迷你主机与边缘盒则受限于电池或小电源、被动散热或小风扇、固…</span><span data-en>Compute · Datacentres have steady power, cooling and schedulers; phones, laptop…</span></span></a><a class="hub-card" href="https://hardware.specul.com/en/deep-reads/edge-inference-tradeoffs.html"><b><span data-zh>端侧推理的取舍：把模型塞进手机、笔电与边缘盒子</span><span data-en>Edge inference trade-offs: fitting models into phones, laptops and edge boxes</span></b><span><span data-zh>硬件算力 · 数据中心有稳定供电、强力空调和集群调度；手机、笔电、迷你主机与边缘盒则受限于电池或小电源、被动散热或小风扇、固…</span><span data-en>Compute · Datacentres have steady power, cooling and schedulers; phones, laptop…</span></span></a><a class="hub-card" href="https://models.specul.com/guides/edge-deployment.html"><b><span data-zh>端侧部署：带宽、量化与功耗的三重约束</span><span data-en>Edge deployment: bandwidth, quantisation and power</span></b><span><span data-zh>模型 · 端侧不是「小一号的服务器」。内存带宽、功耗和散热先于算力成为上限。选型要按 token/s、内存峰值和持续功耗…</span><span data-en>Models · An edge device is not a small server: memory bandwidth, power and coo…</span></span></a><a class="hub-card" href="https://hardware.specul.com/cloud/serverless.html"><b><span data-zh>Serverless / 托管推理</span><span data-en>Serverless &amp; hosted inference</span></b><span><span data-zh>硬件算力 · 按秒或按 token 计费，冷启动与并发要实测；适合突发与 API 化。 这一页收 5 家；点进单卡看计费、区…</span><span data-en>Compute · 按秒或按 token 计费，冷启动与并发要实测；适合突发与 API 化。 这一页收 5 家；点进单卡看计费、区域、存储出网、合规与核验入口。</span></span></a><a class="hub-card" href="https://specul.com/comparisons/inference-accelerators.html"><b><span data-zh>推理加速卡：按场景分档对照</span><span data-en>Inference accelerators by scenario tier</span></b><span><span data-zh>主站 · 选型对照 · 不含价格</span><span data-en>Home · Selection matrix · no pricing</span></span></a><a class="hub-card" href="https://specul.com/en/comparisons/inference-accelerators.html"><b><span data-zh>推理加速卡：按场景分档对照</span><span data-en>Inference accelerators by scenario tier</span></b><span><span data-zh>主站 · 选型对照 · 不含价格</span><span data-en>Home · Selection matrix · no pricing</span></span></a></div></section>
-<section class="hub-section" id="more"><h2 class="hub-h2"><span data-zh>本站更多深读</span><span data-en>More deep reads on this site</span></h2><div class="hub-cards"><a class="hub-card" href="index.html"><b><span data-zh>本站全部出版级深读</span><span data-en>All deep reads on this site</span></b><span><span data-zh>按主题查看本站所有深读长文</span><span data-en>Browse every deep read on this site by topic</span></span></a><a class="hub-card" href="datacenter-power-cooling.html"><b><span data-zh>机房供电与散热：从单机到整机柜，AI 硬件的真实约束</span><span data-en>Rack power and cooling: the real constraints from single servers to full racks</span></b><span><span data-zh>深读 · 约 14 分钟</span><span data-en>Deep read · about 14 minutes</span></span></a><a class="hub-card" href="gpu-memory-bandwidth-roofline.html"><b><span data-zh>显存、带宽与 Roofline：为什么大模型推理总卡在“搬数据”</span><span data-en>Memory, bandwidth and roofline: why LLM inference is often data movement bound</span></b><span><span data-zh>深读 · 约 14 分钟</span><span data-en>Deep read · about 14 minutes</span></span></a></div></section>
-<section class="hub-sources" id="sources" aria-label="Sources"><h2><span data-zh>来源与核验</span><span data-en>Sources and verification</span></h2><p class="hub-meta"><span data-zh>来源等级：A/B（官方/论文一手优先）；最后核验：2026-12-19。外部页面内容可能更新，关键结论请回原文核对。</span><span data-en>Source grade: A/B (official/primary first); last checked: 2026-12-19. External pages may change; verify key claims at the original source.</span></p><ul><li><a href="https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/" rel="noopener" target="_blank">NVIDIA Jetson 页</a></li><li><a href="https://github.com/ggml-org/llama.cpp" rel="noopener" target="_blank">llama.cpp 仓库</a></li><li><a href="https://ai.google.dev/edge" rel="noopener" target="_blank">Google AI Edge 文档</a></li><li><a href="https://developer.apple.com/documentation/foundationmodels" rel="noopener" target="_blank">Apple Foundation Models 文档</a></li></ul></section>
+<nav aria-label="On this page" class="hub-toc"><a href="#answer"><span data-zh="">五分钟结论</span><span data-en="">Five-minute answer</span></a><a href="#s1"><span data-zh="">端侧设备的数据中心思维为什么失效</span><span data-en="">Why datacentre thinking fails on devices</span></a><a href="#s2"><span data-zh="">内存与带宽：统一内存设备的优势与局限</span><span data-en="">Memory and bandwidth: unified-memory pros and cons</span></a><a href="#s3"><span data-zh="">功耗与散热：持续性能才是真实性能</span><span data-en="">Power and thermals: sustained performance is real performance</span></a><a href="#s4"><span data-zh="">模型档位与量化：端侧怎么选</span><span data-en="">Model tiers and quantisation on edge</span></a><a href="#s5"><span data-zh="">端侧产品形态：离线小模型 + 云端兜底</span><span data-en="">Edge product pattern: local small model with cloud fallback</span></a><a href="#fail"><span data-zh="">失败边界</span><span data-en="">Failure boundaries</span></a><a href="#next"><span data-zh="">下一步</span><span data-en="">Next steps</span></a><a href="#sources"><span data-zh="">来源</span><span data-en="">Sources</span></a></nav>
+<section class="hub-answer" id="answer"><h2><span data-zh="">五分钟结论</span><span data-en="">Five-minute answer</span></h2><ul><li><span data-zh="">端侧瓶颈依次是内存容量、内存带宽、功耗与散热，不是算力数字。</span><span data-en="">Edge bottlenecks are memory capacity, bandwidth, power and thermals—not raw compute.</span></li><li><span data-zh="">统一内存与大容量显存让中杯模型能跑，但低带宽限制生成速度。</span><span data-en="">Unified memory runs medium models but lower bandwidth caps token speed.</span></li><li><span data-zh="">好的端侧产品会在本地小模型、云端大模型与规则之间自动路由。</span><span data-en="">Good edge products route among local models, cloud models and rules.</span></li><li><span data-zh="">离线与隐私是端侧真正的价值，复杂度不是。</span><span data-en="">Offline use and privacy are the real value of edge—not complexity.</span></li></ul></section>
+<section class="hub-section" id="s1"><h2 class="hub-h2"><span data-zh="">端侧设备的数据中心思维为什么失效</span><span data-en="">Why datacentre thinking fails on devices</span></h2><p class="lede"><span data-zh="">数据中心有稳定供电、强力空调和集群调度；手机、笔电、迷你主机与边缘盒则受限于电池或小电源、被动散热或小风扇、固定的内存容量与共享内存带宽。把服务器上的部署方案照搬过来，通常会遇到发热降频、内存不足或响应太慢。</span><span data-en="">Datacentres have steady power, cooling and schedulers; phones, laptops, mini PCs and edge boxes face batteries or small supplies, passive or small fans, fixed memory and shared bandwidth. Copying server plans causes throttling, OOM or slow responses.</span></p><p class="lede"><span data-zh="">端侧的特点是“资源紧、用户就在旁边”：响应延迟被直接感知，同时设备上往往存着最私人的数据。这也决定了端侧推理的价值：低延迟与隐私，而不是追求最强能力。</span><span data-en="">Edge means tight resources and a user right there: latency is felt and data is personal. That defines its value—low latency and privacy, not peak capability.</span></p></section><section class="hub-section" id="s2"><h2 class="hub-h2"><span data-zh="">内存与带宽：统一内存设备的优势与局限</span><span data-en="">Memory and bandwidth: unified-memory pros and cons</span></h2><p class="lede"><span data-zh="">Apple Silicon 的 M 系列、AMD Ryzen AI Max+ 395 这类设备把 CPU、GPU 与 NPU 放在同一块芯片上，共享大容量高速内存。好处是能放下 30B–70B 级的量化模型；局限是内存带宽通常低于同代独立显卡，解码速度受限。</span><span data-en="">Devices such as Apple M-series and AMD Ryzen AI Max+ 395 put CPU, GPU and NPU on one chip sharing large fast memory. They hold quantised 30B–70B models, but bandwidth is usually below discrete cards, capping decode speed.</span></p><p class="lede"><span data-zh="">独立显卡型边缘设备（如 Jetson AGX Thor/Orin、RTX 桌面机）有专用显存与较高带宽，但显存容量固定、功耗与散热要求更高。选择时按“模型放不放得下”和“每秒能吐多少 token”两个问题判断。</span><span data-en="">Discrete-GPU edge devices (Jetson AGX Thor/Orin, RTX desktops) have dedicated memory and higher bandwidth but fixed capacity and higher power/thermal needs. Decide by fit and token rate.</span></p></section><section class="hub-section" id="s3"><h2 class="hub-h2"><span data-zh="">功耗与散热：持续性能才是真实性能</span><span data-en="">Power and thermals: sustained performance is real performance</span></h2><p class="lede"><span data-zh="">规格表上的峰值算力只在短时间成立。设备连续运行时，散热能力决定芯片能维持的功耗上限；被动散热的迷你主机或手机在几分钟重负载后就会降频，生成速度明显变慢。</span><span data-en="">Peak specs hold only briefly. Under sustained load thermals cap power; passively cooled mini PCs or phones throttle after minutes, slowing generation.</span></p><p class="lede"><span data-zh="">产品设计要考虑这一点：限制单次生成长度、在高温或低电量时降级到更小模型、避免在后台与前台同时跑重任务，并给用户可见的状态提示（如“正在使用本地模型”）。</span><span data-en="">Design for it: cap generation length, degrade to smaller models when hot or low on battery, avoid competing background loads and show visible state such as “local model in use”.</span></p></section><section class="hub-section" id="s4"><h2 class="hub-h2"><span data-zh="">模型档位与量化：端侧怎么选</span><span data-en="">Model tiers and quantisation on edge</span></h2><p class="lede"><span data-zh="">粗略的经验是：2B–4B 档适合手机与低功耗设备（如 Gemma 4 E2B/E4B、MiniCPM5 1B/2B、Phi mini）；7B–15B 适合笔电与迷你主机；20B–32B 需要大统一内存或高显存桌面卡；再大就要靠云端。</span><span data-en="">Rules of thumb: 2B–4B for phones and low-power devices (Gemma 4 E2B/E4B, MiniCPM5 1B/2B, Phi mini); 7B–15B for laptops and mini PCs; 20B–32B needs large unified memory or high-memory desktop cards; beyond that go cloud.</span></p><p class="lede"><span data-zh="">量化在端侧几乎是必选项（GGUF/INT4 等），但要注意小模型在低位量化下损失比例更大，优先选用官方提供的量化档或有成熟社区验证的格式，并用自己的任务抽样验收。</span><span data-en="">Quantisation is nearly mandatory on edge (GGUF/INT4), but small models lose proportionally more at low bits; prefer official or well-validated formats and accept on your tasks.</span></p></section><section class="hub-section" id="s5"><h2 class="hub-h2"><span data-zh="">端侧产品形态：离线小模型 + 云端兜底</span><span data-en="">Edge product pattern: local small model with cloud fallback</span></h2><p class="lede"><span data-zh="">成熟的端侧 AI 产品很少“全本地”或“全云端”，而是混合路由：默认在本地完成高频、隐私敏感、对延迟敏感的任务（听写、摘要、改写、离线问答）；遇到复杂请求、本地置信度低或设备资源不足时，明确告知用户后转云端处理。</span><span data-en="">Mature edge AI is rarely all-local or all-cloud: route by default to local for frequent, private, latency-sensitive tasks (dictation, summaries, rewriting, offline QA); escalate to cloud with clear notice when requests are hard, confidence is low or resources are tight.</span></p><p class="lede"><span data-zh="">路由逻辑本身要可配置、可关闭：企业用户可能要求完全离线，个人用户可能接受云端增强。数据上传前做脱敏与告知，是端侧产品建立信任的关键。</span><span data-en="">Routing must be configurable and switchable: enterprises may demand fully offline, individuals may accept cloud. Redaction and notice before upload build trust.</span></p></section>
+<section class="hub-section" id="fail"><h2 class="hub-h2"><span data-zh="">失败边界与常见误读</span><span data-en="">Failure boundaries and misreadings</span></h2><section class="hub-checklist"><h2><span data-zh="">这些情况会失效</span><span data-en="">Where this breaks</span></h2><ul><li><span data-zh="">按峰值算力选芯片，真机连续跑三分钟就降频。</span><span data-en="">Choosing chips by peak compute; sustained runs throttle after minutes.</span></li><li><span data-zh="">把 32B 模型塞进 8GB 内存设备，靠交换分区勉强运行。</span><span data-en="">Forcing a 32B model into an 8GB device via swap.</span></li><li><span data-zh="">以为端侧模型可以替代云端做复杂推理，体验落差大。</span><span data-en="">Expecting edge models to replace cloud for hard reasoning.</span></li><li><span data-zh="">离线场景没有降级策略，网络断了功能全黑。</span><span data-en="">No offline fallback when the network drops.</span></li></ul></section></section>
+<aside class="hub-boundary"><h2><span data-zh="">边界与不适用</span><span data-en="">Boundaries and non-goals</span></h2><p><span data-zh="">本页不提供具体设备性能数据或价格；端侧适配以各设备与推理框架的官方文档及实机实测为准。</span><span data-en="">No device performance data or prices; see official docs and real-device testing.</span></p></aside>
+<section class="hub-section" id="next"><h2 class="hub-h2"><span data-zh="">下一步</span><span data-en="">Next steps</span></h2><div class="hub-cards"><a class="hub-card" href="https://hardware.specul.com/deep-reads/edge-inference-tradeoffs.html"><b><span data-zh="">端侧推理的取舍：把模型塞进手机、笔电与边缘盒子</span><span data-en="">Edge inference trade-offs: fitting models into phones, laptops and edge boxes</span></b><span><span data-zh="">硬件算力 · 数据中心有稳定供电、强力空调和集群调度；手机、笔电、迷你主机与边缘盒则受限于电池或小电源、被动散热或小风扇、固…</span><span data-en="">Compute · Datacentres have steady power, cooling and schedulers; phones, laptop…</span></span></a><a class="hub-card" href="https://hardware.specul.com/en/deep-reads/edge-inference-tradeoffs.html"><b><span data-zh="">端侧推理的取舍：把模型塞进手机、笔电与边缘盒子</span><span data-en="">Edge inference trade-offs: fitting models into phones, laptops and edge boxes</span></b><span><span data-zh="">硬件算力 · 数据中心有稳定供电、强力空调和集群调度；手机、笔电、迷你主机与边缘盒则受限于电池或小电源、被动散热或小风扇、固…</span><span data-en="">Compute · Datacentres have steady power, cooling and schedulers; phones, laptop…</span></span></a><a class="hub-card" href="https://models.specul.com/guides/edge-deployment.html"><b><span data-zh="">端侧部署：带宽、量化与功耗的三重约束</span><span data-en="">Edge deployment: bandwidth, quantisation and power</span></b><span><span data-zh="">模型 · 端侧不是「小一号的服务器」。内存带宽、功耗和散热先于算力成为上限。选型要按 token/s、内存峰值和持续功耗…</span><span data-en="">Models · An edge device is not a small server: memory bandwidth, power and coo…</span></span></a><a class="hub-card" href="https://hardware.specul.com/cloud/serverless.html"><b><span data-zh="">Serverless / 托管推理</span><span data-en="">Serverless &amp; hosted inference</span></b><span><span data-zh="">硬件算力 · 按秒或按 token 计费，冷启动与并发要实测；适合突发与 API 化。 这一页收 5 家；点进单卡看计费、区…</span><span data-en="">Compute · 按秒或按 token 计费，冷启动与并发要实测；适合突发与 API 化。 这一页收 5 家；点进单卡看计费、区域、存储出网、合规与核验入口。</span></span></a><a class="hub-card" href="https://specul.com/comparisons/inference-accelerators.html"><b><span data-zh="">推理加速卡：按场景分档对照</span><span data-en="">Inference accelerators by scenario tier</span></b><span><span data-zh="">主站 · 选型对照 · 不含价格</span><span data-en="">Home · Selection matrix · no pricing</span></span></a><a class="hub-card" href="https://specul.com/en/comparisons/inference-accelerators.html"><b><span data-zh="">推理加速卡：按场景分档对照</span><span data-en="">Inference accelerators by scenario tier</span></b><span><span data-zh="">主站 · 选型对照 · 不含价格</span><span data-en="">Home · Selection matrix · no pricing</span></span></a></div></section>
+<section class="hub-section hub-related"><h2 class="hub-h2"><span data-zh="">同主题延伸</span><span data-en="">Related reading</span></h2><div class="hub-cards"><a class="hub-card" href="https://hardware.specul.com/deep-reads/edge-inference-tradeoffs.html"><b><span data-zh="">端侧推理的取舍：把模型塞进手机、笔电与边缘盒子</span><span data-en="">Edge inference trade-offs: fitting models into phones, laptops and edge boxes</span></b><span><span data-zh="">硬件算力 · 数据中心有稳定供电、强力空调和集群调度；手机、笔电、迷你主机与边缘盒则受限于电池或小电源、被动散热或小风扇、固…</span><span data-en="">Compute · Datacentres have steady power, cooling and schedulers; phones, laptop…</span></span></a><a class="hub-card" href="https://hardware.specul.com/en/deep-reads/edge-inference-tradeoffs.html"><b><span data-zh="">端侧推理的取舍：把模型塞进手机、笔电与边缘盒子</span><span data-en="">Edge inference trade-offs: fitting models into phones, laptops and edge boxes</span></b><span><span data-zh="">硬件算力 · 数据中心有稳定供电、强力空调和集群调度；手机、笔电、迷你主机与边缘盒则受限于电池或小电源、被动散热或小风扇、固…</span><span data-en="">Compute · Datacentres have steady power, cooling and schedulers; phones, laptop…</span></span></a><a class="hub-card" href="https://models.specul.com/guides/edge-deployment.html"><b><span data-zh="">端侧部署：带宽、量化与功耗的三重约束</span><span data-en="">Edge deployment: bandwidth, quantisation and power</span></b><span><span data-zh="">模型 · 端侧不是「小一号的服务器」。内存带宽、功耗和散热先于算力成为上限。选型要按 token/s、内存峰值和持续功耗…</span><span data-en="">Models · An edge device is not a small server: memory bandwidth, power and coo…</span></span></a><a class="hub-card" href="https://hardware.specul.com/cloud/serverless.html"><b><span data-zh="">Serverless / 托管推理</span><span data-en="">Serverless &amp; hosted inference</span></b><span><span data-zh="">硬件算力 · 按秒或按 token 计费，冷启动与并发要实测；适合突发与 API 化。 这一页收 5 家；点进单卡看计费、区…</span><span data-en="">Compute · 按秒或按 token 计费，冷启动与并发要实测；适合突发与 API 化。 这一页收 5 家；点进单卡看计费、区域、存储出网、合规与核验入口。</span></span></a><a class="hub-card" href="https://specul.com/comparisons/inference-accelerators.html"><b><span data-zh="">推理加速卡：按场景分档对照</span><span data-en="">Inference accelerators by scenario tier</span></b><span><span data-zh="">主站 · 选型对照 · 不含价格</span><span data-en="">Home · Selection matrix · no pricing</span></span></a><a class="hub-card" href="https://specul.com/en/comparisons/inference-accelerators.html"><b><span data-zh="">推理加速卡：按场景分档对照</span><span data-en="">Inference accelerators by scenario tier</span></b><span><span data-zh="">主站 · 选型对照 · 不含价格</span><span data-en="">Home · Selection matrix · no pricing</span></span></a></div></section>
+<section class="hub-section" id="more"><h2 class="hub-h2"><span data-zh="">本站更多深读</span><span data-en="">More deep reads on this site</span></h2><div class="hub-cards"><a class="hub-card" href="index.html"><b><span data-zh="">本站全部出版级深读</span><span data-en="">All deep reads on this site</span></b><span><span data-zh="">按主题查看本站所有深读长文</span><span data-en="">Browse every deep read on this site by topic</span></span></a><a class="hub-card" href="datacenter-power-cooling.html"><b><span data-zh="">机房供电与散热：从单机到整机柜，AI 硬件的真实约束</span><span data-en="">Rack power and cooling: the real constraints from single servers to full racks</span></b><span><span data-zh="">深读 · 约 14 分钟</span><span data-en="">Deep read · about 14 minutes</span></span></a><a class="hub-card" href="gpu-memory-bandwidth-roofline.html"><b><span data-zh="">显存、带宽与 Roofline：为什么大模型推理总卡在“搬数据”</span><span data-en="">Memory, bandwidth and roofline: why LLM inference is often data movement bound</span></b><span><span data-zh="">深读 · 约 14 分钟</span><span data-en="">Deep read · about 14 minutes</span></span></a></div></section>
+<section aria-label="Sources" class="hub-sources" id="sources"><h2><span data-zh="">来源与核验</span><span data-en="">Sources and verification</span></h2><p class="hub-meta"><span data-zh="">来源等级：A/B（官方/论文一手优先）；最后核验：2026-12-19。外部页面内容可能更新，关键结论请回原文核对。</span><span data-en="">Source grade: A/B (official/primary first); last checked: 2026-12-19. External pages may change; verify key claims at the original source.</span></p><ul><li><a href="https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/" rel="noopener" target="_blank">NVIDIA Jetson 页</a></li><li><a href="https://github.com/ggml-org/llama.cpp" rel="noopener" target="_blank">llama.cpp 仓库</a></li><li><a href="https://ai.google.dev/edge" rel="noopener" target="_blank">Google AI Edge 文档</a></li><li><a href="https://developer.apple.com/documentation/foundationmodels" rel="noopener" target="_blank">Apple Foundation Models 文档</a></li></ul></section>
 </div>
-  </main>
-  <footer class="site-footer foot-single">
-    <div class="container foot-line">
-      <div class="foot-brand">
-        <span class="foot-brand-main">
-          <span class="brand-dot" aria-hidden="true"></span>
-          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
-        </span>
-        <span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
-      </div>
-      <nav class="foot-sites" aria-label="Footer site links">
-        <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://models.specul.com/"><span data-zh>模型</span><span data-en>Models</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://demos.specul.com/"><span data-zh>演示</span><span data-en>Demos</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://oss.specul.com/"><span data-zh>开源</span><span data-en>OSS</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://papers.specul.com/"><span data-zh>论文</span><span data-en>Papers</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://chain.specul.com/"><span data-zh>链</span><span data-en>Chain</span></a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
-      </nav>
-      <nav class="foot-legal" aria-label="Legal and corrections">
-        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://specul.com/correct.html"><span data-zh>纠错</span><span data-en>Corrections</span></a>
-      </nav>
-    </div>
-  </footer>
-<nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
-    <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
-    <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
-    <a href="https://tools.specul.com/"><span class="ti" aria-hidden="true">◈</span><span data-zh>工具</span><span data-en>Tools</span></a>
-    <a href="https://models.specul.com/"><span class="ti" aria-hidden="true">▦</span><span data-zh>模型</span><span data-en>Models</span></a>
-    <a href="https://demos.specul.com/"><span class="ti" aria-hidden="true">▷</span><span data-zh>演示</span><span data-en>Demos</span></a>
-    <a href="https://oss.specul.com/"><span class="ti" aria-hidden="true">▧</span><span data-zh>开源</span><span data-en>OSS</span></a>
-    <a href="https://hardware.specul.com/" aria-current="page"><span class="ti" aria-hidden="true">▣</span><span data-zh>算力</span><span data-en>Chips</span></a>
-    <a href="https://papers.specul.com/"><span class="ti" aria-hidden="true">▥</span><span data-zh>论文</span><span data-en>Papers</span></a>
-    <a href="https://chain.specul.com/"><span class="ti" aria-hidden="true">◇</span><span data-zh>链</span><span data-en>Chain</span></a>
-    <a href="https://nav.specul.com/" data-nav-group="external"><span class="ti" aria-hidden="true">↗</span><span data-zh>导航</span><span data-en>Nav</span></a>
+</main>
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
+</span>
+<span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
+</div>
+<nav aria-label="Footer site links" class="foot-sites">
+<a class="site-link" href="https://specul.com/"><span data-zh="">首页</span><span data-en="">Home</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://learn.specul.com/"><span data-zh="">学 AI</span><span data-en="">Learn</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://tools.specul.com/"><span data-zh="">工具</span><span data-en="">Tools</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://models.specul.com/"><span data-zh="">模型</span><span data-en="">Models</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://demos.specul.com/"><span data-zh="">演示</span><span data-en="">Demos</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://oss.specul.com/"><span data-zh="">开源</span><span data-en="">OSS</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://hardware.specul.com/"><span data-zh="">算力</span><span data-en="">Compute</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://papers.specul.com/"><span data-zh="">论文</span><span data-en="">Papers</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://chain.specul.com/"><span data-zh="">链</span><span data-en="">Chain</span></a><span aria-hidden="true" class="sep site-sep">·</span>
+<a class="site-link" href="https://nav.specul.com/"><span data-zh="">导航</span><span data-en="">Directory</span></a>
+</nav>
+<nav aria-label="Legal and corrections" class="foot-legal">
+<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/correct.html"><span data-zh="">纠错</span><span data-en="">Corrections</span></a>
+</nav>
+</div>
+</footer>
+<nav aria-label="Quick navigation" class="nav-tabbar nav-tabbar-1row">
+<a href="https://specul.com/"><span aria-hidden="true" class="ti">◎</span><span data-zh="">首页</span><span data-en="">Home</span></a>
+<a href="https://learn.specul.com/"><span aria-hidden="true" class="ti">▤</span><span data-zh="">学AI</span><span data-en="">Learn</span></a>
+<a href="https://tools.specul.com/"><span aria-hidden="true" class="ti">◈</span><span data-zh="">工具</span><span data-en="">Tools</span></a>
+<a href="https://models.specul.com/"><span aria-hidden="true" class="ti">▦</span><span data-zh="">模型</span><span data-en="">Models</span></a>
+<a href="https://demos.specul.com/"><span aria-hidden="true" class="ti">▷</span><span data-zh="">演示</span><span data-en="">Demos</span></a>
+<a href="https://oss.specul.com/"><span aria-hidden="true" class="ti">▧</span><span data-zh="">开源</span><span data-en="">OSS</span></a>
+<a aria-current="page" href="https://hardware.specul.com/"><span aria-hidden="true" class="ti">▣</span><span data-zh="">算力</span><span data-en="">Chips</span></a>
+<a href="https://papers.specul.com/"><span aria-hidden="true" class="ti">▥</span><span data-zh="">论文</span><span data-en="">Papers</span></a>
+<a href="https://chain.specul.com/"><span aria-hidden="true" class="ti">◇</span><span data-zh="">链</span><span data-en="">Chain</span></a>
+<a data-nav-group="external" href="https://nav.specul.com/"><span aria-hidden="true" class="ti">↗</span><span data-zh="">导航</span><span data-en="">Nav</span></a>
 </nav>
 </body>
 </html>
