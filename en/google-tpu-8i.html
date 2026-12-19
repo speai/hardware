@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html data-lang="en" lang="en">
 <head>
-<meta charset="utf-8"/>
+<meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Google TPU 8i (inference) | Compute</title>
 <meta content="Answers which chip handles inference in Google's eighth-generation TPU line, and why it suits low-latency agent workloads. TPU 8i raises per-chip HBM to…" name="description"/>
@@ -17,11 +17,11 @@
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer src="/brand.js?v=0f5068992789"></script>
+<script defer="" src="/brand.js?v=0f5068992789"></script>
 <link href="/brand.css?v=0f5068992789" rel="stylesheet"/>
-<link href="/site.css" rel="stylesheet"/>
-<link href="/hardware.css" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Google TPU 8i (inference) | Compute","description":"Answers which chip handles inference in Google's eighth-generation TPU line, and why it suits low-latency agent workloads. TPU 8i raises per-chip HBM to…","url":"https://hardware.specul.com/en/google-tpu-8i.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
+<link href="/site.css?v=f9ae72d86bb3" rel="stylesheet"/>
+<link href="/hardware.css?v=868dc70e3aaf" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","name":"Google TPU 8i (inference) | Compute","description":"Answers which chip handles inference in Google","url":"https://hardware.specul.com/en/google-tpu-8i.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <meta content="Google TPU 8i (inference) | Compute" name="twitter:title"/><meta content="Answers which chip handles inference in Google's eighth-generation TPU line, and why it suits low-latency agent workloads. TPU 8i raises per-chip HBM to…" name="twitter:description"/><link href="https://hardware.specul.com/google-tpu-8i.html" hreflang="zh-CN" rel="alternate"/><link href="https://hardware.specul.com/en/google-tpu-8i.html" hreflang="en" rel="alternate"/><link href="https://hardware.specul.com/google-tpu-8i.html" hreflang="x-default" rel="alternate"/></head>
 <!-- B6（2026-10-09）：--accent 原先在这里被**内联到 body 上**（style="--accent:X"），
      同时头部又写了 :root{--accent:X} —— 两处同一份值，冗余。
@@ -98,9 +98,8 @@
 <main id="main">
 <div class="container ms-page fx-entry">
 <p class="fx-crumb"><a href="index.html">← Back to Compute</a></p>
-<div class="fx-top"><span class="fx-badge">Accelerators</span><span class="fx-badge">No public price</span></div>
+<div class="fx-top"><span class="fx-badge">Accelerators</span></div>
 <h1>Google TPU 8i (inference)</h1>
-<p class="fx-price-note">No public price · No public unit price on the official page; these usually sell as systems, cloud instances or on request, so dealer quotes are not presented as official.</p>
 <p class="fx-entry-lead">Answers which chip handles inference in Google's eighth-generation TPU line, and why it suits low-latency agent workloads. TPU 8i raises per-chip HBM to 288 GB and on-chip SRAM to 384 MB (3x the previous generation), pairs 19.2 Tb/s ICI with the Boardfly topology and more than halves the maximum network diameter, while the CAE offloads collective operations; Google says on-chip latency falls by up to 5x. A pod holds 1,152 chips, 11.6 FP8 exaflops and 331.8 TB of HBM; Google claims 80% better performance per dollar.<br/>It does not claim: the launch page gives no per-chip FP4 figure (third-party reporting says 10.1 PF and is not written here); 11.6 EFLOPS is an FP8 pod total, not a single chip; the 80% and 5x figures are Google's, not independent measurements; no public pricing.</p>
 <section class="fx-entry-sec"><h2>Key specs</h2><dl class="fx-specs"><div><dt>Role</dt><dd>Low-latency inference, sampling, and agent services</dd></div><div><dt>HBM per chip</dt><dd>288 GB</dd></div><div><dt>SRAM per chip</dt><dd>384 MB (3× previous generation)</dd></div><div><dt>pod size</dt><dd>1,152 chips</dd></div><div><dt>pod compute</dt><dd>11.6 EFLOPS FP8</dd></div><div><dt>Total HBM per pod</dt><dd>331.8 TB</dd></div><div><dt>scale-up bandwidth</dt><dd>19.2 Tb/s per chip</dd></div><div><dt>Host / host</dt><dd>Google Axion（Arm）</dd></div><div><dt>Network</dt><dd>Boardfly</dd></div><div><dt>Status</dt><dd>Released on 2026-04-22; officially GA claimed within 2026</dd></div></dl></section>
 <section class="fx-entry-sec"><h2>What the source says</h2><figure class="fx-evidence">
@@ -135,7 +134,6 @@
 <div><dt>Category</dt><dd>Accelerators</dd></div>
 <div><dt>Status</dt><dd>Announced</dd></div>
 <div><dt>Use cases</dt><dd>Serving</dd></div>
-<div><dt>Price basis</dt><dd>No public price · not-published</dd></div>
 </dl>
 </section>
 <section class="fx-entry-sec"><h2>More in this category</h2><ul class="fx-list"><li><a href="/en/amd-instinct-mi210.html">AMD Instinct MI210</a></li><li><a href="/en/amd-instinct-mi300x.html">AMD Instinct MI300X</a></li><li><a href="/en/amd-instinct-mi325x.html">AMD Instinct MI325X</a></li></ul></section>
