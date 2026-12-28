@@ -116,6 +116,7 @@
   <url><loc>https://hardware.specul.com/ocp-orv3-power.html</loc></url>
   <url><loc>https://hardware.specul.com/raspberry-pi-ai-kit.html</loc></url>
   <url><loc>https://hardware.specul.com/huawei-ascend-950dt.html</loc></url>
+  <url><loc>https://hardware.specul.com/moore-threads-mtt-s6000.html</loc></url>
   <url><loc>https://hardware.specul.com/cloud/aliyun.html</loc></url>
   <url><loc>https://hardware.specul.com/cloud/aws.html</loc></url>
   <url><loc>https://hardware.specul.com/cloud/azure.html</loc></url>
@@ -271,13 +272,13 @@
   <url><loc>https://hardware.specul.com/en/vertiv-liebert-xdu.html</loc></url>
   <url><loc>https://hardware.specul.com/en/weiyun-1000pro.html</loc></url>
   <url><loc>https://hardware.specul.com/en/weiyun-1000ultra.html</loc></url>
-  <url><loc>https://hardware.specul.com/deep-reads/datacenter-power-cooling.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/deep-reads/edge-inference-tradeoffs.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/deep-reads/gpu-memory-bandwidth-roofline.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/deep-reads/</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/en/2026.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/en/deep-reads/datacenter-power-cooling.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/en/deep-reads/edge-inference-tradeoffs.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/en/deep-reads/gpu-memory-bandwidth-roofline.html</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
-  <url><loc>https://hardware.specul.com/en/deep-reads/</loc><lastmod>2026-12-27</lastmod><priority>0.4</priority></url>
+  <url><loc>https://hardware.specul.com/deep-reads/datacenter-power-cooling.html</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://hardware.specul.com/deep-reads/edge-inference-tradeoffs.html</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://hardware.specul.com/deep-reads/gpu-memory-bandwidth-roofline.html</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://hardware.specul.com/deep-reads/</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://hardware.specul.com/en/2026.html</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://hardware.specul.com/en/deep-reads/datacenter-power-cooling.html</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://hardware.specul.com/en/deep-reads/edge-inference-tradeoffs.html</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://hardware.specul.com/en/deep-reads/gpu-memory-bandwidth-roofline.html</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
+  <url><loc>https://hardware.specul.com/en/deep-reads/</loc><lastmod>2026-12-28</lastmod><priority>0.4</priority></url>
 </urlset>
