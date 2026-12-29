@@ -2,7 +2,7 @@
 
 > 按类目整理、每条挂官方来源的事实目录，适合快速查参数。
 
-114 条。
+115 条。
 
 - [目录](https://hardware.specul.com/index.html)
 - [怎么用](https://hardware.specul.com/about.html)
@@ -121,3 +121,4 @@
 - [Raspberry Pi AI Kit（Hailo-8L）](https://hardware.specul.com/raspberry-pi-ai-kit.html) — 回答百元级视觉 AI 边缘套件的口径：Raspberry Pi AI Kit 通过 M.2 把 Hailo-8L 接到 Raspberry Pi 5，标称 13
 - [华为昇腾 950DT（Ascend 950DT / Atlas 650E）](https://hardware.specul.com/huawei-ascend-950dt.html) — 回答「国产云厂商可公开采购/部署的旗舰推理与训练加速卡里，昇腾最新一代是什么规格」。昇腾 950DT 是华为昇腾 950 系列的 Decode/推理向型号：At
 - [摩尔线程 MTT S6000 / T1000 / S180 / X500（拟发布）](https://hardware.specul.com/moore-threads-mtt-s6000.html) — 回答“摩尔线程最新公布的数据中心/专业 GPU 包括哪些、到了什么阶段”。12-28 晚间公告拟在 2026 MUSA 开发者大会发布四线产品：MTT S600
+- [SK hynix HBM4E（8-High 32GB，早期量产）](https://hardware.specul.com/sk-hynix-hbm4e.html) — 回答“SK hynix 最新一代 HBM 到了什么阶段、规格是什么”。12-27 官网宣布完成 HBM4E 开发并启动早期量产：首发 8-High 32GB（8
