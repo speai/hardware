@@ -120,5 +120,5 @@
 - [Open Compute Project ORV3 rack power architecture](https://hardware.specul.com/ocp-orv3-power.html) — Answers open specs for high-density rack power: OCP Open Rack V3 defines 48V pow
 - [Raspberry Pi AI Kit (Hailo-8L)](https://hardware.specul.com/raspberry-pi-ai-kit.html) — Answers a low-cost vision AI edge kit: Raspberry Pi AI Kit connects a Hailo-8L t
 - [Huawei Ascend 950DT (Ascend 950DT / Atlas 650E)](https://hardware.specul.com/huawei-ascend-950dt.html) — Answers what the newest public Ascend accelerator looks like for inference and t
-- [Moore Threads MTT S6000 / T1000 / S180 / X500 (announced, pre-shipment)](https://hardware.specul.com/moore-threads-mtt-s6000.html) — Answers which data-centre and professional GPUs Moore Threads has just announced
+- [Moore Threads MTT S6000 / T1000 / S180 / X500 (launched at MDC 2026, 29 December)](https://hardware.specul.com/moore-threads-mtt-s6000.html) — At MDC 2026 in Beijing on 29 December, Moore Threads formally launched the produ
 - [SK hynix HBM4E (8-high 32GB, early mass production)](https://hardware.specul.com/sk-hynix-hbm4e.html) — Answers what stage SK hynix’s newest HBM is at and what it specifies. On 27 Dece
