@@ -14,3 +14,11 @@
 .tco-out{margin:14px 0;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--bg-raised)}
 .tco-verdict{font-size:1.4rem;font-weight:700;margin:0 0 8px}
 .tco-out p{margin:6px 0}
+
+.tco-chart{margin:12px 0 18px;padding:12px 14px 6px;border:1px solid var(--line);border-radius:14px;background:var(--bg-raised)}
+.tco-chart-legend{display:flex;gap:18px;flex-wrap:wrap;font-size:.85rem;color:var(--ink-dim);margin-bottom:4px}
+.tco-chart-legend span{display:inline-flex;align-items:center;gap:6px}
+.tco-sw{width:18px;height:4px;border-radius:99px;display:inline-block}
+.tco-sw-buy{background:var(--brand,#2453f0)}
+.tco-sw-rent{background:#e85d3f}
+.tco-chart-svg{display:block;width:100%;height:auto}
