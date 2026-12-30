@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>(function(){var r=document.documentElement,c=/(^|\.)specul\.com$/.test(location.hostname)&&location.protocol==="https:",m=c?/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie):null,g=function(k){try{return localStorage.getItem(k)}catch(_){return null}},p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),h=p==="/"||p==="/index.html",q=function(k){var x=new RegExp("(?:^|[?&])"+k+"=([a-z]+)(?:&|$)").exec(location.search||"");return x?x[1]:null},l=m?m[1]:(g("specul-lang")||q("lang")),b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";l=e?"en":(h&&(l?l==="en":b==="en")?"en":"zh");var t=m?m[2]:(g("specul-theme")||q("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));r.lang=l==="en"?"en":"zh-CN";r.dataset.lang=l;r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;})();</script>
-<script defer src="/brand.js?v=56a95f790cbd"></script>
+<script defer src="/brand.js?v=ce1d4fefe239"></script>
 
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>Twenty-eight 2026 specs, with capacity, bandwidth and…</title>
@@ -19,13 +19,13 @@
 <meta content="#16121f" name="theme-color"/>
 <link href="/assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="/assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
-<link href="/brand.css?v=56a95f790cbd" rel="stylesheet"/>
+<link href="/brand.css?v=ce1d4fefe239" rel="stylesheet"/>
 <link href="/u26.css?v=d695da537a16" rel="stylesheet"/>
 <link href="/site.css?v=ea1ef01f7a54" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Twenty-eight 2026 specs, with capacity, bandwidth and…","description":"2026 hardware additions: Musk’s Grok 3.6T training details, SpaceX Starmind FCC approval, memory deals and SK hynix’s AI fund among 30 entries.","url":"https://hardware.specul.com/en/2026.html","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Specul","url":"https://specul.com/"}}</script>
 <meta content="Twenty-eight 2026 specs, with capacity, bandwidth and…" name="twitter:title"/><meta content="2026 hardware additions: Musk’s Grok 3.6T training details, SpaceX Starmind FCC approval, memory deals and SK hynix’s AI fund among 30 entries." name="twitter:description"/><link href="https://hardware.specul.com/2026.html" hreflang="zh-CN" rel="alternate"/><link href="https://hardware.specul.com/en/2026.html" hreflang="en" rel="alternate"/><link href="https://hardware.specul.com/2026.html" hreflang="x-default" rel="alternate"/>
-<link rel="stylesheet" href="../brand-compat.css?v=44cdda67decc"/>
 <link rel="stylesheet" href="../lazy-list.css?v=461656db8e43" />
+<link rel="stylesheet" href="../brand-compat.css?v=44cdda67decc"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main">Skip to main content</a>
@@ -38,18 +38,16 @@
 <span class="brand-sub" id="markSub"></span>
 </span>
 </a>
-<nav aria-label="Site navigation" class="nav-links">
-<a href="https://specul.com/en/">Home</a>
-<a href="https://learn.specul.com/en/">Learn</a>
-<a href="https://tools.specul.com/en/">Tools</a>
-<a href="https://models.specul.com/en/">Models</a>
-<a href="https://demos.specul.com/en/">Playground</a>
-<a href="https://oss.specul.com/en/">OSS</a>
-<a aria-current="page" href="https://hardware.specul.com/en/">Compute</a>
-<a href="https://papers.specul.com/en/">AI Papers</a>
-<a href="https://chain.specul.com/en/">Chain</a>
-<a href="https://nav.specul.com/en/">AI Directory</a>
-</nav>
+<nav class="nav-links" aria-label="Site navigation">
+        <a href="https://specul.com/en/">Home</a>
+        <a href="https://learn.specul.com/en/">Learn</a>
+        <a href="https://tools.specul.com/en/">Tools</a>
+        <a href="https://models.specul.com/en/">Models</a>
+        <a href="https://demos.specul.com/en/">Playground</a>
+        <a href="https://oss.specul.com/en/">OSS</a>
+        <a href="https://hardware.specul.com/en/" aria-current="page">Compute</a>
+        <a href="https://nav.specul.com/en/">AI Directory</a>
+      </nav>
 <!-- 2026-10-10：.nav-tools 从 nav 元素**内部**移到外面，与 .nav-links 平级。
            放里面时窄屏下它会跟着链接一起换行：链接占满整行 → 按钮被挤到第三条
            （实测顶栏 134px、按钮组孤零零一行）。移出来后它与品牌同行，
@@ -76,17 +74,15 @@
 <button aria-label="Close" class="nav-dclose" type="button">×</button>
 </div>
 <nav class="nav-drawer-list">
-<a href="https://specul.com/en/"><span>Home</span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://learn.specul.com/en/"><span>Learn</span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://tools.specul.com/en/"><span>Tools</span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://models.specul.com/en/"><span>Models</span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://demos.specul.com/en/"><span>Playground</span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://oss.specul.com/en/"><span>OSS</span><span aria-hidden="true" class="ar">→</span></a>
-<a aria-current="page" class="nav-group-start" href="https://hardware.specul.com/en/"><span>Compute</span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://papers.specul.com/en/"><span>AI Papers</span><span aria-hidden="true" class="ar">→</span></a>
-<a href="https://chain.specul.com/en/"><span>Chain</span><span aria-hidden="true" class="ar">→</span></a>
-<a class="nav-group-start" data-nav-group="external" href="https://nav.specul.com/en/"><span>AI Directory</span><span aria-hidden="true" class="ar">↗</span></a>
-</nav>
+      <a href="https://specul.com/en/"><span>Home</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://learn.specul.com/en/"><span>Learn</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://tools.specul.com/en/"><span>Tools</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://models.specul.com/en/"><span>Models</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://demos.specul.com/en/"><span>Playground</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://oss.specul.com/en/"><span>OSS</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://hardware.specul.com/en/" aria-current="page" class="nav-group-start"><span>Compute</span><span class="ar" aria-hidden="true">→</span></a>
+      <a href="https://nav.specul.com/en/" class="nav-group-start" data-nav-group="external"><span>AI Directory</span><span class="ar" aria-hidden="true">↗</span></a>
+    </nav>
 <div class="nav-drawer-foot">
 <p>Content sites cover learn, use, choose and run; AI Directory is a catalogue of off-site AI sites.</p>
 <nav><a href="https://specul.com/en/legal.html">Legal terms</a></nav>
@@ -185,7 +181,7 @@
 <dl class="u26-dl"><dt><span data-zh="">设置 / setup</span><span data-en="">Setup</span></dt><dd><span data-zh="">裸 Codex harness，GPT-6.3 Astra 高推理档，4 CPU / 16GiB 断网容器，无 EDA 引擎、无人类知识注入；从空文件开始写 C++ 物理设计工具，仅以 PPA 与验证反馈迭代；45nm 预算 24h、7nm 预算 8h。</span><span data-en="">Bare Codex harness with GPT-6.3 Astra high reasoning on an offline 4-CPU / 16GiB container, no EDA engines and no human-knowledge injection; builds C++ physical-design tools from an empty workspace using only PPA and verification feedback; 24h budget at 45nm and 8h at 7nm.</span></dd><dt><span data-zh="">结果 / results</span><span data-en="">Results</span></dt><dd><span data-zh="">7 个 RISC-V 开源设计：五项指标（时序、功耗、面积、线长、通孔）全部击败 OpenROAD 与商业后端流程；14 个版图全部形式等价、零物理 DRC、零电气 DRV；setup timing 12/14 达标，商业流程 10/14、OpenROAD 1/14。</span><span data-en="">Seven open RISC-V designs: beats OpenROAD and the commercial back-end flow on all five metrics (timing, power, area, wirelength and vias); all 14 layouts are formally equivalent with zero physical DRC and zero electrical DRV; setup timing closes in 12/14 versus 10/14 for commercial and 1/14 for OpenROAD.</span></dd><dt><span data-zh="">复用与迁移 / reuse</span><span data-en="">Reuse and transfer</span></dt><dd><span data-zh="">在 5 个公开设计上积累共享工具代码与工程技能手册；对两个留出设计 swerv_wrapper、ariane136 仍反超商业流程，ariane136 有 1.81× 提速；把脚手架交给 5 个其他开源权重模型后，全部能在 ariane136 产出零 DRC 版图（从零时全部失败）。另在 8 小时时序优化器上 12/12 胜过 ISPD 2026 人类冠军。</span><span data-en="">A shared tool codebase and engineering playbook built on five public designs still beat the commercial flow on held-out swerv_wrapper and ariane136, with 1.81× speedup on ariane136; with the scaffold, five other open-weight models all produce DRC-free ariane136 layouts where all fail from scratch; an 8h timing optimiser won 12/12 against the ISPD 2026 human champion.</span></dd></dl>
 <div class="u26-block"><b><span data-zh="">为什么值得看</span><span data-en="">Why it matters</span></b><p><span data-zh="">它把 AI for EDA 从“调参数/补脚本”推到“从零写工具并反超商业流程”，而且脚手架能迁移给 5 个开源模型；对芯片工程读者，这是判断 agent 能否真正进入后端设计流程的一份硬样本。</span><span data-en="">It moves AI for EDA from tuning parameters or writing scripts to building tools from scratch that beat a commercial flow, with the scaffold transferring to five open-weight models; a hard sample for chip engineers judging whether agents can enter real back-end design flows.</span></p></div>
 <div class="u26-block u26-boundary"><b><span data-zh="">边界 / 它没主张什么</span><span data-en="">Boundary / what it does not claim</span></b><p><span data-zh="">预印本作者自报，无第三方复现；7 个 ORFS 设计规模有限，商业流程匿名；只比到 PPA 与 DRC/形式等价，不等同流片 signoff、良率或可制造性；未见成本、token 与运行时长之外的完整资源账本；真实生产可用性仍待流片与独立评估。</span><span data-en="">An author-reported preprint with no independent reproduction; only seven small ORFS designs and an unnamed commercial flow; results stop at PPA, DRC and formal equivalence, not tape-out signoff, yield or manufacturability; no complete resource ledger beyond runtime, token and cost details; real production readiness awaits silicon and independent evaluation.</span></p></div>
-<p class="u26-src"><span data-zh="">来源</span><span data-en="">Sources</span>：<a href="https://arxiv.org/abs/2612.35488" rel="noopener" target="_blank"><span data-zh="">arXiv 2612.35488：LLM Agents Can Beat Commercial EDA Tool from Scratch</span><span data-en="">arXiv 2612.35488: LLM Agents Can Beat Commercial EDA Tool from Scratch</span></a> · <a href="https://papers.specul.com/2026.html#llm-agents-eda-from-scratch" rel="noopener" target="_blank"><span data-zh="">新闻详情</span><span data-en="">Full story</span></a></p>
+<p class="u26-src"><span data-zh="">来源</span><span data-en="">Sources</span>：<a href="https://arxiv.org/abs/2612.35488" rel="noopener" target="_blank"><span data-zh="">arXiv 2612.35488：LLM Agents Can Beat Commercial EDA Tool from Scratch</span><span data-en="">arXiv 2612.35488: LLM Agents Can Beat Commercial EDA Tool from Scratch</span></a> · <a href="https://learn.specul.com/papers/2026.html#llm-agents-eda-from-scratch" rel="noopener" target="_blank"><span data-zh="">新闻详情</span><span data-en="">Full story</span></a></p>
 </article>
         <article class="u26-card" id="spacex-starmind-fcc">
 <div class="u26-meta"><span class="u26-badge">2026-12-24</span><span class="u26-tag">Compute / orbital data centres</span></div>
@@ -332,8 +328,6 @@
         <a class="site-link" href="https://demos.specul.com/en/">Demos</a><span class="sep site-sep" aria-hidden="true">·</span>
         <a class="site-link" href="https://oss.specul.com/en/">OSS</a><span class="sep site-sep" aria-hidden="true">·</span>
         <a class="site-link" href="https://hardware.specul.com/en/">Compute</a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://papers.specul.com/en/">Papers</a><span class="sep site-sep" aria-hidden="true">·</span>
-        <a class="site-link" href="https://chain.specul.com/en/">Chain</a><span class="sep site-sep" aria-hidden="true">·</span>
         <a class="site-link" href="https://nav.specul.com/en/">Directory</a>
       </nav>
       <nav class="foot-legal" aria-label="Legal and privacy">
