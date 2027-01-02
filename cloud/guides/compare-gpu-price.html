@@ -3,8 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>(function(){var r=document.documentElement,p=location.pathname,e=/(?:^|\/)en(?:\/|$)/.test(p),home=p==="/"||p==="/index.html";function ck(n){try{var m=new RegExp("(?:^|;\\s*)"+n+"=([^;]+)").exec(document.cookie);return m?decodeURIComponent(m[1]):null}catch(_){return null}}function ls(k){try{return localStorage.getItem(k)}catch(_){return null}}var l=ck("specul-lang"),t=ck("specul-theme");if(!/^(zh|en)$/.test(l||"")||!/^(light|dark)$/.test(t||"")){try{var m=/(?:^|;\s*)specul-ui=(zh|en)\.(light|dark)(?:;|$)/.exec(document.cookie);if(m){if(!/^(zh|en)$/.test(l||""))l=m[1];if(!/^(light|dark)$/.test(t||""))t=m[2]}}catch(_){}}if(!/^(zh|en)$/.test(l||""))l=ls("specul-lang");if(!/^(light|dark)$/.test(t||""))t=ls("specul-theme");l=/^(zh|en)$/.test(l||"")?l:null;t=/^(light|dark)$/.test(t||"")?t:null;var q="";if(location.search){q=location.search.slice(1).split("&").filter(function(x){return x&&!/^(?:lang|theme)=/.test(x)}).join("&")}var b=/^zh\b/i.test((navigator.languages||[navigator.language])[0]||"zh")?"zh":"en";if(home&&!e&&(l?l==="en":b==="en")){location.replace("/en/"+(q?"?"+q:"")+location.hash);return}t=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");r.lang=e?"en":"zh-CN";r.dataset.lang=e?"en":"zh";r.classList.add("js-on");if(t==="light")r.dataset.theme="light";else r.removeAttribute("data-theme");r.style.colorScheme=t;if(/[?&](lang|theme)=/.test(location.search)){try{history.replaceState(null,"",p+(q?"?"+q:"")+location.hash)}catch(_){}}})();</script>
-<script defer src="../../brand.js?v=4d7fe45087a6"></script>
-
+<script defer="" src="../../brand.js?v=4d7fe45087a6"></script>
 <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <title>云 GPU 怎么比价：先统一口径 · 云算力指南 · 硬件算力</title>
 <meta content="不要拿“每卡每小时”直接横比。整机起租、存储、出网、冷启动、可用性和合同期，都会把真实单价抬高或压低。 页内给出核对清单、常见误区与适用边界。" name="description"/>
@@ -16,14 +15,14 @@
 <meta content="不要拿“每卡每小时”直接横比。整机起租、存储、出网、冷启动、可用性和合同期，都会把真实单价抬高或压低。 页内给出核对清单、常见误区与适用边界。" property="og:description"/>
 <meta content="zh_CN" property="og:locale"/>
 <meta content="en_US" property="og:locale:alternate"/>
-<meta content="#FFF8EC" name="theme-color" media="(prefers-color-scheme: light)"/><meta content="#17100D" name="theme-color" media="(prefers-color-scheme: dark)"/>
+<meta content="#FFF8EC" media="(prefers-color-scheme: light)" name="theme-color"/><meta content="#17100D" media="(prefers-color-scheme: dark)" name="theme-color"/>
 <link href="../../assets/brand/dandelion-favicon-site.png" rel="icon" type="image/png"/>
 <link href="../../assets/brand/dandelion-apple-touch-site.png" rel="apple-touch-icon"/>
 <link href="../../brand.css?v=4d7fe45087a6" rel="stylesheet"/>
 <link href="../../site.css?v=ea1ef01f7a54" rel="stylesheet"/>
 <link href="../../sections.css?v=12ec19223048" rel="stylesheet"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"云 GPU 怎么比价：先统一口径 · 云算力指南 · 硬件算力","description":"不要拿“每卡每小时”直接横比。整机起租、存储、出网、冷启动、可用性和合同期，都会把真实单价抬高或压低。 页内给出核对清单、常见误区与适用边界。","url":"https://hardware.specul.com/cloud/guides/compare-gpu-price.html","inLanguage":["zh-CN","en"],"isPartOf":{"@type":"WebSite","url":"https://specul.com/"}}</script>
-<link rel="stylesheet" href="../../brand-compat.css?v=e77f474b249f"/>
+<link href="https://hardware.specul.com/cloud/guides/compare-gpu-price.html" hreflang="zh-CN" rel="alternate"/><link href="https://hardware.specul.com/en/cloud/guides/compare-gpu-price.html" hreflang="en" rel="alternate"/><link href="https://hardware.specul.com/cloud/guides/compare-gpu-price.html" hreflang="x-default" rel="alternate"/><link rel="stylesheet" href="../../brand-compat.css?v=e77f474b249f"/>
 </head>
 <body class="brand-ambient has-tabbar has-tabbar-1row">
 <a class="t-skip" href="#main"><span data-zh="">跳到主要内容</span><span data-en="">Skip to main content</span></a>
@@ -53,7 +52,7 @@
 <span class="nav-tools">
 <a aria-label="搜索" class="icon-btn" data-ui-aria-label-en="Search" data-ui-aria-label-zh="搜索" data-ui-title-en="Search all sites" data-ui-title-zh="搜索全站" href="https://specul.com/search.html" title="搜索全站"><span aria-hidden="true">⌕</span></a>
 <button aria-label="切换明暗主题" class="icon-btn" id="themeBtn" title="切换明暗主题" type="button">☾</button>
-<button class="icon-btn" id="langBtn" type="button" aria-label="Switch language" title="Switch language">EN</button>
+<a aria-label="Switch to English" class="icon-btn" href="/en/cloud/guides/compare-gpu-price.html" hreflang="en" id="langBtn" lang="en" title="Switch to English">EN</a>
 </span>
 <!-- B6（2026-10-09）：窄屏（≤900px）下 .nav-links 会隐藏，这个汉堡是替代入口。
            行为在共享 brand.js 里（一处实现、十站共用），样式在共享 brand.css。
@@ -103,15 +102,15 @@
 <div class="sec-sources">参考：<a href="https://aws.amazon.com/ec2/pricing/on-demand/" rel="noopener" target="_blank">AWS EC2 GPU 价格</a> · <a href="https://cloud.google.com/compute/gpus-pricing" rel="noopener" target="_blank">GCP GPU 价格</a> · <a href="https://www.coreweave.com/pricing" rel="noopener" target="_blank">CoreWeave 价格</a> · <a href="https://www.runpod.io/pricing" rel="noopener" target="_blank">RunPod 价格</a></div>
 </div>
 </main>
-  <footer class="site-footer foot-single">
-    <div class="container foot-line">
-      <div class="foot-brand">
-        <span class="foot-brand-main">
-          <span class="brand-dot" aria-hidden="true"></span>
-          <span class="foot-copy"><span data-zh>投机取巧 · specul.com</span><span data-en>Specul · specul.com</span></span>
-        </span><span class="sep foot-brand-sep" aria-hidden="true">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh>内容 CC BY 4.0</span><span data-en>Content CC BY 4.0</span></a><span class="sep" aria-hidden="true">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh>代码 MIT</span><span data-en>Code MIT</span></a><span class="sep" aria-hidden="true">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" target="_blank" rel="noopener"><span data-zh>源码</span><span data-en>Source</span></a></span>
-      </div>
-      <nav class="foot-sites" aria-label="Footer site links">
+<footer class="site-footer foot-single">
+<div class="container foot-line">
+<div class="foot-brand">
+<span class="foot-brand-main">
+<span aria-hidden="true" class="brand-dot"></span>
+<span class="foot-copy"><span data-zh="">投机取巧 · specul.com</span><span data-en="">Specul · specul.com</span></span>
+</span><span aria-hidden="true" class="sep foot-brand-sep">·</span><span class="foot-license"><a href="https://specul.com/LICENSE-CONTENT.txt"><span data-zh="">内容 CC BY 4.0</span><span data-en="">Content CC BY 4.0</span></a><span aria-hidden="true" class="sep">·</span><a href="https://specul.com/LICENSE.txt"><span data-zh="">代码 MIT</span><span data-en="">Code MIT</span></a><span aria-hidden="true" class="sep">·</span><a class="foot-source" href="https://github.com/speculcom/ai-handbook" rel="noopener" target="_blank"><span data-zh="">源码</span><span data-en="">Source</span></a></span>
+</div>
+<nav class="foot-sites" aria-label="Footer site links">
         <a class="site-link" href="https://specul.com/"><span data-zh>首页</span><span data-en>Home</span></a><span class="sep site-sep" aria-hidden="true">·</span>
         <a class="site-link" href="https://learn.specul.com/"><span data-zh>学 AI</span><span data-en>Learn</span></a><span class="sep site-sep" aria-hidden="true">·</span>
         <a class="site-link" href="https://tools.specul.com/"><span data-zh>工具</span><span data-en>Tools</span></a><span class="sep site-sep" aria-hidden="true">·</span>
@@ -121,12 +120,12 @@
         <a class="site-link" href="https://hardware.specul.com/"><span data-zh>算力</span><span data-en>Compute</span></a><span class="sep site-sep" aria-hidden="true">·</span>
         <a class="site-link" href="https://nav.specul.com/"><span data-zh>导航</span><span data-en>Directory</span></a>
       </nav>
-      <nav class="foot-legal" aria-label="Legal and privacy">
-        <a href="https://specul.com/legal.html"><span data-zh>法律</span><span data-en>Legal</span></a><span class="sep" aria-hidden="true">·</span>
-        <a href="https://specul.com/legal.html#s8"><span data-zh>隐私</span><span data-en>Privacy</span></a>
-      </nav>
-    </div>
-  </footer>
+<nav aria-label="Legal and privacy" class="foot-legal">
+<a href="https://specul.com/legal.html"><span data-zh="">法律</span><span data-en="">Legal</span></a><span aria-hidden="true" class="sep">·</span>
+<a href="https://specul.com/legal.html#s8"><span data-zh="">隐私</span><span data-en="">Privacy</span></a>
+</nav>
+</div>
+</footer>
 <nav class="nav-tabbar nav-tabbar-1row" aria-label="快捷导航">
     <a href="https://specul.com/"><span class="ti" aria-hidden="true">◎</span><span data-zh>首页</span><span data-en>Home</span></a>
     <a href="https://learn.specul.com/"><span class="ti" aria-hidden="true">▤</span><span data-zh>学AI</span><span data-en>Learn</span></a>
